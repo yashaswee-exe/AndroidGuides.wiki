@@ -12,7 +12,7 @@ Your integrity should be fixed now.
 ## OPTIONAL BUT RECOMMENDED:
 ### Some apps scan your installed app list for rooted apps and root managers you can setup Hide My App List:
 1. [Install LsPosed (https://github.com/mywalkb/LSPosed_mod/releases/download/v1.9.3_mod/LSPosed-v1.9.3_mod-7244-zygisk-release.zip).
-2. Install & enable Hide My App List (https://github.com/pumPCin/HMAL) in LSPosed and setup a blacklist template (https://github.com/mModule/guide_hma/blob/master/BlackList.md) including apps such as root manager, LSPosed modules, Shizuku etc that might get flagged by banking/payments app.
+2. Install & enable [Hide My App List] (https://github.com/pumPCin/HMAL) in LSPosed and setup a [blacklist template] (https://github.com/mModule/guide_hma/blob/master/BlackList.md) including apps such as root manager, LSPosed modules, Shizuku etc that might get flagged by banking/payments app.
 3. Go to HMAL > App manage > Select iMobile & other banking/payment app one by one > Enable Hide and select the template created in the previous step.
 4. Clear data of the apps that are failing, reboot, and try to setup again.
 
