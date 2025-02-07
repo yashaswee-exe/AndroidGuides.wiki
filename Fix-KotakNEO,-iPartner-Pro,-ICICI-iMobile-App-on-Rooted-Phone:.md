@@ -6,7 +6,7 @@
 ***
 
 
-1. Follow all the steps in this guide. And add iMobile package in target.txt as well.
+1. Follow all the steps in [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-fix-root-detection). And sure iMobile is added in IAmNotADeveloper.
 2. [Setup LsPosed](https://github.com/mywalkb/LSPosed_mod/releases/download/v1.9.3_mod/LSPosed-v1.9.3_mod-7244-zygisk-release.zip)
 3. Enable [Protecttai-Bypass](https://github.com/sidex15/Protecttai-Bypass/releases) in LSPosed and tick imobile.
 4. Enable Hide My App List in LSPosed and setup a blacklist template including apps such as root manager, LSPosed modules, Shizuku etc that might get flagged by banking/payments app.
