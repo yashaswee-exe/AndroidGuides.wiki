@@ -1,4 +1,3 @@
-## NOTE:
 * This guide is specifically for above mentioned 3 apps, won't work for other banking apps until & unless the Protecttai-Bypass module is updated and support is added for more apps.
 * For the rest of the apps, [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-fix-root-detection) is enough.
 
