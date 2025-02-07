@@ -10,23 +10,23 @@ Your integrity should be fixed now.
 
 
 ## OPTIONAL BUT RECOMMENDED:
-### Some apps scan your installed app list for root managers & "suspicious" apps that uses root, you can setup Hide My App List:
+### HMAL - Some apps scan your installed app list for root managers & "suspicious" apps that uses root, you can setup Hide My App List:
 1. Install [LsPosed](https://github.com/mywalkb/LSPosed_mod/releases/download/v1.9.3_mod/LSPosed-v1.9.3_mod-7244-zygisk-release.zip).
 2. Install & enable [Hide My App List](https://github.com/pumPCin/HMAL) in LSPosed and setup a [blacklist template](https://github.com/mModule/guide_hma/blob/master/BlackList.md) including apps such as root manager, LSPosed modules, Shizuku etc that might get flagged by banking/payments app.
 3. Go to HMAL > App manage > Select iMobile & other banking/payment app one by one > Enable Hide and select the template created in the previous step.
 4. Clear data of the apps that are failing, reboot, and try to setup again.
 
 
-### If apps are giving you warnings/errors about developer options, USB debugging mode or wireless debugging mode.
+### IAmNotADeveloper - If apps are giving you warnings/errors about developer options, USB debugging mode or wireless debugging mode.
 
 - Install [LsPosed](https://github.com/mywalkb/LSPosed_mod/releases).
 - Install [IAmNotADeveloper](https://github.com/Xposed-Modules-Repo/xyz.xfqlittlefan.notdeveloper) Lsposed module.
 - Go to LsPosed > IAmNotADeveloper  > Select the apps that are giving you such warnings.
 - Force stop the target apps and viola.
 
-### To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
+### ProtectaAi - To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
 
-### If some apps are still not working, you can try adding apps in target.txt
+### Tricky Store - If some apps are still not working, you can try adding apps in target.txt
 - Use a root file browser, navigate to 
 /data/adb/tricky_store/target.txt
 - Edit target.txt file and paste package names of the app that usually detects root, followed by an exclamation mark (❗️)
