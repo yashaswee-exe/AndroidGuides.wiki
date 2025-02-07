@@ -24,6 +24,8 @@ Your integrity should be fixed now.
 - Go to LsPosed > IAmNotADeveloper  > Select the apps that are giving you such warnings.
 - Force stop the target apps and viola.
 
+### To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
+
 ### If some apps are still not working, you can try adding apps in target.txt
 - Use a root file browser, navigate to 
 /data/adb/tricky_store/target.txt
