@@ -1,12 +1,19 @@
-# Install the following modules:
-• Zygisk Next (https://github.com/Dr-TSNG/ZygiskNext)
-• Zygisk A# Install the following modules:ssistant (https://github.com/snake-4/Zygisk-Assistant) 
-• Play Integrity Fix  (https://github.com/chiteroman/PlayIntegrityFix) 
-• Tricky Store (https://github.com/5ec1cff/TrickyStore)
+# ## Install the following modules:
+* Zygisk Next (https://github.com/Dr-TSNG/ZygiskNext)
+* Zygisk A# Install the following modules:ssistant (https://github.com/snake-4/Zygisk-Assistant) 
+* Play Integrity Fix  (https://github.com/chiteroman/PlayIntegrityFix) 
+* Tricky Store (https://github.com/5ec1cff/TrickyStore)
 Your integrity should be fixed now.
 
+***
+
+
 ## OPTIONAL BUT RECOMMENDED:
-### Some apps scan your installed app list for rooted apps and root managers you can setup Hide My App List (https://t.me/AlphaFilesRepo/159) and add KernelSU/Magisk Manager in a template.
+### Some apps scan your installed app list for rooted apps and root managers you can setup Hide My App List:
+1. Install LsPosed (https://github.com/mywalkb/LSPosed_mod/releases/download/v1.9.3_mod/LSPosed-v1.9.3_mod-7244-zygisk-release.zip).
+2. Install & enable Hide My App List (https://github.com/pumPCin/HMAL) in LSPosed and setup a blacklist template (https://github.com/mModule/guide_hma/blob/master/BlackList.md) including apps such as root manager, LSPosed modules, Shizuku etc that might get flagged by banking/payments app.
+3. Go to HMAL > App manage > Select iMobile & other banking/payment app one by one > Enable Hide and select the template created in the previous step.
+4. Clear data of the apps that are failing, reboot and try to setup again.
 
 
 ### If apps are giving you warning/errors about developer options, USB debugging mode or wireless debugging mode.
