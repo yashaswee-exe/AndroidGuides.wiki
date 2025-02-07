@@ -1,8 +1,8 @@
 # ## Install the following modules:
-* Zygisk Next (https://github.com/Dr-TSNG/ZygiskNext)
-* Zygisk A# Install the following modules:ssistant (https://github.com/snake-4/Zygisk-Assistant) 
-* Play Integrity Fix  (https://github.com/chiteroman/PlayIntegrityFix) 
-* Tricky Store (https://github.com/5ec1cff/TrickyStore)
+* [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext)
+* [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) 
+* [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix) 
+* [Tricky Store](https://github.com/5ec1cff/TrickyStore)
 Your integrity should be fixed now.
 
 ***
