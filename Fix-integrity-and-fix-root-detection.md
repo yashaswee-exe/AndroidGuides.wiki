@@ -34,4 +34,4 @@ Your integrity should be fixed now.
 `com.sbi.lotusintouch!`
 `com.csam.icici.bank.imobile!`
 `com.microsoft.teams!`
-- Save the file, force stop the app you are trying to fix, reboot & reinstall.
+- Save the file, force stop the app you are trying to fix, reboot & try again.
