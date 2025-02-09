@@ -5,7 +5,8 @@
 * [Tricky Store](https://github.com/5ec1cff/TrickyStore)
 
 Your integrity should be fixed now.
-If integrity is still failing, remove the above mentioned PIF module and install [this PIF module by osm0sis](https://github.com/osm0sis/PlayIntegrityFork/releases)
+
+_If integrity is still failing, remove the above mentioned PIF module and install [this PIF module by osm0sis](https://github.com/osm0sis/PlayIntegrityFork/releases)._
 
 ***
 
