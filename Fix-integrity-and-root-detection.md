@@ -28,7 +28,11 @@ _If integrity is still failing, remove the above mentioned PIF module and instal
 
 ### ProtectaAi - To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
 
-### Tricky Store - If some apps are still not working, you can try adding apps in target.txt
+
+***
+
+Above mentioned steps are enough to make most apps work after rooting, just in case if some apps are still failing, try this:
+### Tricky Store - Adding apps in target.txt
 - Use a root file browser, navigate to 
 /data/adb/tricky_store/target.txt
 - Edit target.txt file and paste package names of the app that usually detects root, followed by an exclamation mark (❗️)
