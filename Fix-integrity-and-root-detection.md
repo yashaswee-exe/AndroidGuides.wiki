@@ -2,7 +2,6 @@
 * [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext)
 * [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) 
 * [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix)
-* [Tricky Store](https://github.com/5ec1cff/TrickyStore)
 
 Your integrity should be fixed now.
 
@@ -33,6 +32,7 @@ _If integrity is still failing, remove the above mentioned PIF module and instal
 
 Above mentioned steps are enough to make most apps work after rooting, just in case if some apps are still failing, try this:
 ### Tricky Store - Adding apps in target.txt
+- Install [Tricky Store](https://github.com/5ec1cff/TrickyStore)
 - Use a root file browser, navigate to 
 /data/adb/tricky_store/target.txt
 - Edit target.txt file and paste package names of the app that usually detects root, followed by an exclamation mark (❗️)
