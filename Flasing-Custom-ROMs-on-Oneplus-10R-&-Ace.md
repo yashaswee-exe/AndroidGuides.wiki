@@ -5,7 +5,7 @@ If you have OnePlus Ace with OxygenOS installed, you need to follow the below me
 * Download OOS rollback zip from the [support chat's](https://t.me/OnePlus10ROfficial) notes.
 * Once you are on OOS12, download COS12 zip from [here](https://yun.daxiaamu.com/OnePlus_Roms/%E4%B8%80%E5%8A%A0OnePlus%20Ace/)] and to switch to ColorOS, follow this [instruction](https://www.droidwin.com/how-to-install-indian-rom-on-chinese-oneplus-10-pro/) | [Video Tutorial](https://youtu.be/qEVnZ-S8ilc)]
 * After you have installed ColorOS 12 then lock the bootloader.
-* Update to ColorOS 14 and unlock bootloader again.
+* Update to the latest ColorOS 14 and unlock bootloader again.
 * Now you have a fully working bootloader.
 > All necessary instructions and files can be found in the group OnePlus 10R/ACE
 
