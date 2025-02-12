@@ -16,15 +16,15 @@ The latest Android 14 firmware (CPH2423/2411 14.0.0.640(EX01)  ), an [unlocked b
 ***
 
 ## Let's start
-* Reboot to bootloader
+* Reboot to bootloader <br/>
 `adb reboot bootloader`
 
-* Flash LineageOS recovery
-`fastboot flash --slot=all boot boot.img`
-`fastboot flash --slot=all dtbo dtbo.img`
+* Flash LineageOS recovery<br/>
+`fastboot flash --slot=all boot boot.img`<br/>
+`fastboot flash --slot=all dtbo dtbo.img`<br/>
 `fastboot flash --slot=all vendor_boot vendor_boot.img`
 
-* Reboot to recovery
+* Reboot to recovery <br/>
 `fastboot reboot recovery`
 
 * Do a factory reset: Factory Reset > Format data / factory reset
