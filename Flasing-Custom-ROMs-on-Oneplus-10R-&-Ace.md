@@ -20,9 +20,9 @@ The latest Android 14 firmware (CPH2423/2411 14.0.0.640(EX01)  ), an [unlocked b
 `adb reboot bootloader`
 
 * Flash LineageOS recovery
-> `fastboot flash --slot=all boot boot.img`
-> `fastboot flash --slot=all dtbo dtbo.img`
-> `fastboot flash --slot=all vendor_boot vendor_boot.img`
+* * `fastboot flash --slot=all boot boot.img`
+`fastboot flash --slot=all dtbo dtbo.img`
+`fastboot flash --slot=all vendor_boot vendor_boot.img`
 
 * Reboot to recovery
 `fastboot reboot recovery`
