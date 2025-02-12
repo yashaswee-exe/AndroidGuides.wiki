@@ -10,7 +10,7 @@ If you have OnePlus Ace with OxygenOS installed, you need to follow the below me
 > All necessary instructions and files can be found in the group [OnePlus 10R/ACE](https://t.me/OnePlus10ROfficial)
 
 ### OnePlus 10R (80W and 150W)
-The latest Android 14 firmware (CPH2423/2411 14.0.0.640(EX01)  ), an [unlocked bootloader](https://service.oneplus.com/in/search/search-detail?id=op588) (Skip all steps related to get an unlock_token.bin and use fastboot flashing unlock) and USB debugging enabled from developer options. The latest LineageOS.zip package and boot, dtbo.img and vendor_boot.img files for pickle available [here](https://github.com/Oneplus-10R/releases/releases). The latest version of [Google's platform-tools](https://developer.android.com/tools/releases/platform-tools?hl=en#downloads) and a computer.
+The latest Android 14 firmware `CPH2423/CPH2411 14.0.0.640(EX01)`, an [unlocked bootloader](https://service.oneplus.com/in/search/search-detail?id=op588) (Skip all steps related to get an unlock_token.bin and use fastboot flashing unlock) and USB debugging enabled from developer options. The latest LineageOS.zip package and boot, dtbo.img and vendor_boot.img files for pickle available [here](https://github.com/Oneplus-10R/releases/releases). The latest version of [Google's platform-tools](https://developer.android.com/tools/releases/platform-tools?hl=en#downloads) and a computer.
 
 
 ***
