@@ -16,7 +16,7 @@ The latest OxygenOS 14 firmware `CPH2423/CPH2411 14.0.0.640(EX01) or above` inst
 ***
 
 
-### Unlocking the bootloader
+## Unlocking the bootloader
 
 > Make sure you have removed your google account & PIN/password.
 
