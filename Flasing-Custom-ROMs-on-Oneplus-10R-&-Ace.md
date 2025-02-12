@@ -11,13 +11,13 @@ If you have OnePlus Ace with OxygenOS installed, you need to follow the below me
 ### OnePlus 10R (80W and 150W)
 The latest OxygenOS 14 firmware `CPH2423/CPH2411 14.0.0.640(EX01) or above` installed.
 
-### Requirements
-* Unlocked bootloader and USB debugging enabled from the developer options. 
-* `latest ROM.zip`, `boot.img`, `dtbo.img`, `vendor_boot.img` for 10R/Ace available [here](https://t.me/Updates10R).
 
-> Make sure you have removed your google account & PIN/password.
+***
+
 
 ### Unlocking the bootloader
+
+> Make sure you have removed your google account & PIN/password.
 
 1. Download [Google's platform-tools](https://developer.android.com/tools/releases/platform-tools?hl=en#downloads), extract it in C drive.
 2. Enable OEM Unlocking & UBB debugging from phone's developers options.
@@ -34,6 +34,12 @@ If the command is not giving any output/ is waiting for device then you need to 
 ***
 
 ## Let's start
+### Requirements
+* Unlocked bootloader and USB debugging enabled from the developer options. 
+* `latest ROM.zip`, `boot.img`, `dtbo.img`, `vendor_boot.img` for 10R/Ace available [here](https://t.me/Updates10R).
+
+## Flashing steps:
+> Make sure you have removed your google account & PIN/password.
 * Reboot to bootloader <br/>
 `adb reboot bootloader`
 
