@@ -32,3 +32,5 @@ The latest Android 14 firmware (CPH2423/2411 14.0.0.640(EX01)  ), an [unlocked b
 `adb sideload lineage-packagename.zip`
 
 * Reboot to System
+
+***
