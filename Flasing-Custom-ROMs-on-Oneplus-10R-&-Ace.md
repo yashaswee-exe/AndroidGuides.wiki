@@ -1,5 +1,18 @@
 ## Requirements
-The latest Android 14 firmware (14.0.0.640(EX01)+ ), an [unlocked bootloader](https://service.oneplus.com/in/search/search-detail?id=op588) (Skip all steps related to get an unlock_token.bin and use fastboot flashing unlock) and USB debugging enabled from developer options. The latest LineageOS.zip package and boot, dtbo and vendor_boot .img files for pickle available [here](https://github.com/Oneplus-10R/releases/releases). The latest version of [Google's platform-tools](https://developer.android.com/tools/releases/platform-tools?hl=en#downloads) and a computer.
+### OnePlus Ace
+If you have OnePlus Ace with OxygenOS installed, you need to follow the below mentioned steps before you flash the custom ROM.
+* If you have OxygenOS 14, then you need to rollback to OxyegnOS 12 and switch back to ColorOS 12.
+* > Download OOS rollback zip from the support chat's notes.
+* > Once you are on OOS12, downlod COS12 zip and follow this [instrction](https://www.droidwin.com/how-to-install-indian-rom-on-chinese-oneplus-10-pro/) | [Video Tutorial(https://youtu.be/qEVnZ-S8ilc)]
+
+* After you have installed ColorOS 12 then lock the bootloader.
+* Update to ColorOS 14 and unlock bootloader again.
+* Now you have a fully working bootloader
+
+All necessary instructions and files can be found in the group OnePlus 10R/ACE
+
+### OnePlus 10R (80W and 150W)
+The latest Android 14 firmware (CPH2423/2411 14.0.0.640(EX01)  ), an [unlocked bootloader](https://service.oneplus.com/in/search/search-detail?id=op588) (Skip all steps related to get an unlock_token.bin and use fastboot flashing unlock) and USB debugging enabled from developer options. The latest LineageOS.zip package and boot, dtbo and vendor_boot .img files for pickle available [here](https://github.com/Oneplus-10R/releases/releases). The latest version of [Google's platform-tools](https://developer.android.com/tools/releases/platform-tools?hl=en#downloads) and a computer.
 
 
 ***
