@@ -9,7 +9,7 @@ If you have OnePlus Ace with OxygenOS installed, you need to follow the below me
 > All necessary instructions and files can be found in the group [OnePlus 10R/ACE](https://t.me/OnePlus10ROfficial)
 
 ### OnePlus 10R (80W and 150W)
-The latest OxygenOS 14 firmware `CPH2423/CPH2411 14.0.0.640(EX01)` installed.
+The latest OxygenOS 14 firmware `CPH2423/CPH2411 14.0.0.640(EX01) or above` installed.
 
 ### Requirements
 * Unlocked bootloader and USB debugging enabled from the developer options. 
