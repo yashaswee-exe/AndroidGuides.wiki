@@ -33,7 +33,7 @@ The latest OxygenOS 14 firmware `CPH2423/CPH2411 14.0.0.640(EX01) or above` inst
 * Reboot to recovery <br/>
 `fastboot reboot recovery`
 
-* Do a factory reset: Factory Reset > Format data / factory reset
+* Skip this if you are dirty flashing. Do a factory reset: Factory Reset > Format data / factory reset
 * Sideload the LineageOS.zip package: (Apply Update -> Apply from ADB)
 `adb sideload lineage-packagename.zip`
 
