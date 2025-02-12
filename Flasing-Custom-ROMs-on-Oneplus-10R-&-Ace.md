@@ -1,4 +1,3 @@
-## Requirements
 ### OnePlus Ace
 If you have OnePlus Ace with OxygenOS installed, you need to follow the below mentioned steps before you flash the custom ROM.
 * If you have OxygenOS 14/13, then you need to rollback to OxyegnOS 12 and switch back to ColorOS 12.
@@ -10,7 +9,14 @@ If you have OnePlus Ace with OxygenOS installed, you need to follow the below me
 > All necessary instructions and files can be found in the group [OnePlus 10R/ACE](https://t.me/OnePlus10ROfficial)
 
 ### OnePlus 10R (80W and 150W)
-The latest Android 14 firmware `CPH2423/CPH2411 14.0.0.640(EX01)`, an [unlocked bootloader](https://service.oneplus.com/in/search/search-detail?id=op588) (Skip all steps related to get an unlock_token.bin and use fastboot flashing unlock) and USB debugging enabled from developer options. The latest LineageOS.zip package and boot, dtbo.img and vendor_boot.img files for pickle available [here](https://github.com/Oneplus-10R/releases/releases). The latest version of [Google's platform-tools](https://developer.android.com/tools/releases/platform-tools?hl=en#downloads) and a computer.
+The latest OxygenOS 14 firmware `CPH2423/CPH2411 14.0.0.640(EX01)` installed.
+
+### Requirements
+* Unlocked bootloader and USB debugging enabled from the developer options. 
+* `latest ROM.zip`, `boot.img`, `dtbo.img`, `vendor_boot.img` for 10R/Ace available [here](https://t.me/Updates10R).
+* The latest version of [Google's platform-tools](https://developer.android.com/tools/releases/platform-tools?hl=en#downloads) and a computer.
+
+> Make sure you have removed your google account & PIN/password.
 
 
 ***
