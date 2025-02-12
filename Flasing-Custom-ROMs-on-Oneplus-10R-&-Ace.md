@@ -14,9 +14,21 @@ The latest OxygenOS 14 firmware `CPH2423/CPH2411 14.0.0.640(EX01) or above` inst
 ### Requirements
 * Unlocked bootloader and USB debugging enabled from the developer options. 
 * `latest ROM.zip`, `boot.img`, `dtbo.img`, `vendor_boot.img` for 10R/Ace available [here](https://t.me/Updates10R).
-* The latest version of [Google's platform-tools](https://developer.android.com/tools/releases/platform-tools?hl=en#downloads) and a computer.
 
 > Make sure you have removed your google account & PIN/password.
+
+### Unlocking the bootloader
+
+1. Download [Google's platform-tools](https://developer.android.com/tools/releases/platform-tools?hl=en#downloads), extract it in C drive.
+2. Enable OEM Unlocking & UBB debugging from phone's developers options.
+3. Connect your device to PC, and open cmd in the platform tools folder by typing cmd in the address bar.
+4. Run the following command and approve USB debugging prompt on your device. [If you are not getting an output then update your adb drivers] <br/> `adb devices`
+5. Run the below command to boot your phone into fastboot mode. After running the command you'll see a black screen with fastboot mode written in very small font.<br/> `adb reboot bootloader`
+6. Run the below command to check if your device is getting detected in fastboot mode or not. <br/> `fastboot devices`
+If the command is not giving any output/ is waiting for device then you need to [update your fastboot drivers](https://t.me/fix_fastboot_drivers) 
+7. Run the below command to unlock the bootloader. <br/> `fastboot flashing unlock`
+8. Run the below command to reboot your device after unlocking <br/> `fastboot reboot`
+9. Setup the device and perform the above Step2 again.
 
 
 ***
