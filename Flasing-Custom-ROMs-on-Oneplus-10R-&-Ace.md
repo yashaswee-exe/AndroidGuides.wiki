@@ -1,5 +1,7 @@
 ## Prerequisites
 ### OnePlus Ace
+> You should have latest ColorOS (and not OxygenOS).
+
 If you have OnePlus Ace with OxygenOS installed, you need to follow the below mentioned steps before you flash the custom ROM. If you have OxygenOS 14/13, then you need to rollback to OxyegnOS 12 and switch back to ColorOS 12.
 * Download OOS rollback zip from the [support chat's](https://t.me/OnePlus10ROfficial) notes.
 * Once you are on OOS12, download COS12 zip from [here](https://gauss-opexcostauto-cn.allawnfs.com/remove-ba833e98d1f98b42e7e8713491e0b395/component-ota/22/04/26/fe4523b04cb8425fa808272e320cd5a6.zip) (copy-paste the link in some downloader, directly you wont be able to download) and to switch to ColorOS, follow this [instruction](https://www.droidwin.com/how-to-install-indian-rom-on-chinese-oneplus-10-pro/) | [Video Tutorial](https://youtu.be/qEVnZ-S8ilc)
@@ -9,7 +11,7 @@ If you have OnePlus Ace with OxygenOS installed, you need to follow the below me
 > All necessary instructions and files can be found in the group [OnePlus 10R/ACE](https://t.me/OnePlus10ROfficial)
 
 ### OnePlus 10R (80W and 150W)
-The latest OxygenOS 14 firmware `CPH2423/CPH2411 14.0.0.640(EX01) or above` installed.
+> The latest OxygenOS 14 firmware `CPH2423/CPH2411 14.0.0.640(EX01) or above` installed.
 
 
 ***
