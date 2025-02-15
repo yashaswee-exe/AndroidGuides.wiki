@@ -22,6 +22,7 @@ If not listed, find your firmware [here](https://firmwarefile.com/).
 * In login and password field just type anything random and hit Login.
 * Tool is ready to unbrick.
 
-### [Video Tutorial](https://t.me/c/2293479274/61) 
+### Video Tutorial
+[Find it here](https://t.me/Updates10R/45?single) 
 
 
