@@ -5,7 +5,7 @@
 
 Your integrity should be fixed now.
 
-_If integrity is still failing, remove the above mentioned PIF module and install [this PIF module by osm0sis](https://github.com/osm0sis/PlayIntegrityFork/releases)._
+> _If integrity is still failing, remove the above mentioned PIF module and install [this PIF module by osm0sis](https://github.com/osm0sis/PlayIntegrityFork/releases)._
 
 ***
 
