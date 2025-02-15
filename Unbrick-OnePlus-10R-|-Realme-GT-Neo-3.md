@@ -1,6 +1,6 @@
 ## Free Unbrick tool (Might not work Everytime)
 
-* [Unbrick OTP Group Link](t.me/+Piou8K9_0rI5NDNl)  <br/>
+* [Unbrick OTP Group Link](https://t.me/+Piou8K9_0rI5NDNl)  <br/>
 Paste the OTP you found in the Group link [here](https://flash.realme.us.kg/)
 * Firmware link: <br/> 
 [Realme Gt Neo3](https://rms01.realme.net/sw/RMX3561export_11_13.1.0.800EX01_2023120421240113.zip) <br/>
