@@ -9,10 +9,9 @@ Paste the OTP you found in the Group link [here](https://flash.realme.us.kg/)
 Ace-PKM10
 
 ## Programs Required
-* QDLoader: [64 Bit](https://www.androidfilehost.com/?fid=2188818919693747001)
-* [32 Bit](https://www.androidfilehost.com/?fid=2188818919693747000)
-Use the first Option while installing the QDLoader and do a PC Restart
-Video Tutorial - https://t.me/c/2293479274/61
+* Use the first option while installing the QDLoader and do a PC Restart.[Video Tutorial](https://t.me/c/2293479274/61)  <br/>
+[64 Bit](https://www.androidfilehost.com/?fid=2188818919693747001) | [32 Bit](https://www.androidfilehost.com/?fid=2188818919693747000)
+
 Steps- 
 Activate codes there
 get otp, activate it 
