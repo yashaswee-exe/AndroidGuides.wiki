@@ -62,7 +62,7 @@ If the command is not giving any output/ is waiting for device then you need to 
 
 * Use the boot.img that you used for the ROM installation.
 
-* Patch the boot.img using KSU app by clicking on "Install".
+* Patch the boot.img using KSU app by clicking on "Click to install".
 
 * Move the patched boot.img to PC and flash the patched it from fastboot, using the following commands: <br/>
 `fastboot flash --slot=all boot boot.img`<br/>
