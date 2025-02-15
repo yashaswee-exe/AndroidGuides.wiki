@@ -6,11 +6,12 @@ Paste the OTP you found in the Group link [here](https://flash.realme.us.kg/)
 [Realme Gt Neo3](https://rms01.realme.net/sw/RMX3561export_11_13.1.0.800EX01_2023120421240113.zip) <br/>
 [10R-80W-CPH2423](https://firmwarefile.com/oneplus-10r-cph2423) <br/>
 10R-150W-CPH2411  <br/>
-Ace-PKM10
+Ace-PKGM10  <br/>
+If not listed, find your firmware [here](https://firmwarefile.com/).
 
 ### Programs Required
 * Flashing tool. [Download here](https://drive.google.com/file/d/1LlSWWuf9j65M19MlhalRZZ4cOY4xQwxn/view)
-* QDLoader: Use the first option while installing the QDLoader and do a PC Restart.[Video Tutorial](https://t.me/c/2293479274/61)  <br/>
+* QDLoader: Use the first option while installing the QDLoader and do a PC Restart. <br/>
 [64 Bit](https://www.androidfilehost.com/?fid=2188818919693747001) | [32 Bit](https://www.androidfilehost.com/?fid=2188818919693747000)
 
 ### Steps
@@ -20,4 +21,7 @@ Ace-PKM10
 " In program choose o+support.
 * In login and password field just type anything random and hit Login.
 * Tool is ready to unbrick.
+
+### [Video Tutorial](https://t.me/c/2293479274/61) 
+
 
