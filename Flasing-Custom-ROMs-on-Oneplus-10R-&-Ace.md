@@ -57,4 +57,18 @@ If the command is not giving any output/ is waiting for device then you need to 
 
 * Reboot to System
 
+### Rooting & hiding root
+* Download & install KernelSU apk from [here](https://github.com/tiann/KernelSU/releases).
+
+* Use the boot.img that you used for the ROM installation.
+
+* Patch the boot.img using KSU app by clicking on "Install".
+
+* Move the patched boot.img to PC and flash the patched it from fastboot, using the following commands: <br/>
+`fastboot flash --slot=all boot boot.img`<br/>
+
+* `fastboot reboot` to boot back to the system and you are rooted.
+
+> If fix integrity and fix root detection follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
+
 ***
