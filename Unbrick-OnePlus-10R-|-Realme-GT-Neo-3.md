@@ -9,10 +9,15 @@ Paste the OTP you found in the Group link [here](https://flash.realme.us.kg/)
 Ace-PKM10
 
 ### Programs Required
-* Use the first option while installing the QDLoader and do a PC Restart.[Video Tutorial](https://t.me/c/2293479274/61)  <br/>
+* Flashing tool. [Download here](https://drive.google.com/file/d/1LlSWWuf9j65M19MlhalRZZ4cOY4xQwxn/view)
+* QDLoader: Use the first option while installing the QDLoader and do a PC Restart.[Video Tutorial](https://t.me/c/2293479274/61)  <br/>
 [64 Bit](https://www.androidfilehost.com/?fid=2188818919693747001) | [32 Bit](https://www.androidfilehost.com/?fid=2188818919693747000)
 
 ### Steps
-Activate codes there
-get otp, activate it 
-in program choose o+support and in login and pass just type random shit
+* Get free OTPs [here](https://flash.realme.us.kg/public-otp?page=4) or [here](http://t.me/+Piou8K9_0rI5NDNl). If all OTPs says used, wait until next day.
+* Activate codes [here](https://flash.realme.us.kg/)
+* Navigate to the Flashing tool. Run `FTGUIDev`
+" In program choose o+support.
+* In login and password field just type anything random and hit Login.
+* Tool is ready to unbrick.
+
