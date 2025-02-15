@@ -1,4 +1,4 @@
-> Free Unbrick tool (Might not work Everytime)
+> Free Unbrick tool (Might not work everytime). All credit goes to the channel posting the free OTPs and [Frostmines](https://t.me/Frostmines) for the detailed guide.
 
 * You get some OTPs for free daily in the mentioned group. [Unbrick OTP Group Link](https://t.me/+Piou8K9_0rI5NDNl)
 * Firmware link: <br/> 
