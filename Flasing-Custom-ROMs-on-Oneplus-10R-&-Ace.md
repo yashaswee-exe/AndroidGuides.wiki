@@ -69,6 +69,6 @@ If the command is not giving any output/ is waiting for device then you need to 
 
 * `fastboot reboot` to boot back to the system and you are rooted.
 
-> If fix integrity and fix root detection follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
+> To fix integrity and/or fix root detection follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
 
 ***
