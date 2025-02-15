@@ -20,6 +20,8 @@ If not listed, find your firmware [here](https://firmwarefile.com/).
 " In program choose o+support.
 * In login and password field just type anything random and hit Login.
 * Tool is ready to unbrick.
+* Simultaneously press both volume up and down & connect the cable to the phone. 
+* Once detected in the tool, load the firmware and start flashing.
 
 ### Video Tutorial
 [Find it here](https://t.me/Updates10R/45?single) 
