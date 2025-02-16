@@ -18,7 +18,7 @@ If not listed, find your firmware [here](https://firmwarefile.com/).
 * Activate codes [here](https://flash.realme.us.kg/)
 * Navigate to the Flashing tool. Run `FTGUIDev`
 * In program choose o+support.
-* In login and password field just type anything random and hit Login.
+* In `login field type anything random` and in `password field paste the OTP` and hit Login.
 * Tool is ready to unbrick.
 * Simultaneously press both volume up and down & connect the cable to the phone. 
 * Once detected in the tool, load the firmware and start flashing.
