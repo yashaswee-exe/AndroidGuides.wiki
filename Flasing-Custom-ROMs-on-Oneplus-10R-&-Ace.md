@@ -38,12 +38,13 @@ If the command is not giving any output/ is waiting for device then you need to 
 ## Let's start
 ### Requirements
 * Unlocked bootloader and USB debugging enabled from the developer options. 
-* `latest ROM.zip`, `boot.img`, `dtbo.img`, `vendor_boot.img` for 10R/Ace available [here](https://t.me/Updates10R).
+* `latest ROM.zip` for 10R/Ace available [here](https://t.me/Updates10R).
 
 ### Flashing steps:
 > Make sure you have removed your google account & PIN/password.
 
 #### Method #1: Via a flashing tool
+
 * Connect the phone in the fastboot mode: <br/>
 `adb reboot bootloader`  <br/>
 
@@ -51,7 +52,8 @@ If the command is not giving any output/ is waiting for device then you need to 
 * Verify that your device is recognized in fastboot by checking for its serial number. <br/>
 `fastboot devices`
 
-* Download and set up the flashing tool from here.
+* Download and set up the flashing tool from [here](https://devuploads.com/zwmrmymn74kn
+).
 
 * Open the tool and navigate to the `Firmware Unpacker` section.
 
@@ -69,7 +71,7 @@ If the command is not giving any output/ is waiting for device then you need to 
 * Reboot and you are done.
 
 #### Method #02: Manual process via adb sideload 
-
+* If not already provided, dump ROM.zip using payload dumper or MT File Manager to get `boot.img`, `dtbo.img`, `vendor_boot.img` 
 * Reboot to bootloader <br/>
 `adb reboot bootloader`
 
