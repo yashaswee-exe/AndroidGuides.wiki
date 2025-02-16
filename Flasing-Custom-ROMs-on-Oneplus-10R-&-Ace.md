@@ -43,7 +43,7 @@ If the command is not giving any output/ is waiting for device then you need to 
 ### Flashing steps:
 > Make sure you have removed your google account & PIN/password.
 
-#### Method #1:
+#### Method #1: Via a flashing tool
 * Connect the phone in the fastboot mode: <br/>
 `adb reboot bootloader`  <br/>
 
@@ -58,19 +58,17 @@ If the command is not giving any output/ is waiting for device then you need to 
 
 * Select the custom ROM zip / full stock ROM ZIP file (not an incremental update) that you want to flash.
 
-In the Mode section, select Full, and then click Press to Unpack to extract the firmware.
+* In the Mode section, select Full, and then click Press to Unpack to extract the firmware.
 
+* After unpacking, go to the `Firmware Flasher` section.
 
-4. Flash the Firmware:
-After unpacking, go to the Firmware Flasher section.
+* Click on Press to Flash and carefully follow the on-screen instructions during the flashing process.
 
-Click on Press to Flash and carefully follow the on-screen instructions during the flashing process.
+* In the `Flashing Complete` prompt, select based on if you are doing a clean flash or dirty flash.
 
-5. Complete and Revert to Stock ROM:
-Once the flashing process is complete, your phone will revert to the stock ROM
+* Reboot and you are done.
 
-
-#### Method #02
+#### Method #02: Manual process via adb sideload 
 
 * Reboot to bootloader <br/>
 `adb reboot bootloader`
