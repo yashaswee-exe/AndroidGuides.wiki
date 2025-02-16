@@ -45,7 +45,7 @@ If the command is not giving any output/ is waiting for device then you need to 
 
 #### Method #1: Via a flashing tool
 
-![](https://devuploads.com/6nugkk0ios8o)
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250217-015522.png)
 
 * Connect the phone in the fastboot mode: <br/>
 `adb reboot bootloader`  <br/>
