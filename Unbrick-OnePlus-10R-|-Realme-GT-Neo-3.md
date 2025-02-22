@@ -14,7 +14,7 @@ If not listed, find your firmware [here](https://firmwarefile.com/).
 [64 Bit](https://www.androidfilehost.com/?fid=2188818919693747001) | [32 Bit](https://www.androidfilehost.com/?fid=2188818919693747000)
 
 ### Steps
-* Get free OTPs [here](https://flash.realme.us.kg/public-otp?page=4) or [here](http://t.me/+Piou8K9_0rI5NDNl). If all OTPs says `Used`, wait until the next day.
+* Get free OTPs [here](https://flash.realme.ip-ddns.com/public-otp) or [here](http://t.me/+Piou8K9_0rI5NDNl). If all OTPs says `Used`, wait until the next day.
 * Activate codes [here](https://flash.realme.us.kg/)
 * Navigate to the Flashing tool. Run `FTGUIDev`
 * In program choose o+support.
