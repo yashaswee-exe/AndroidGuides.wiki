@@ -15,7 +15,7 @@ If not listed, find your firmware [here](https://firmwarefile.com/).
 
 ### Steps
 * Get free OTPs [here](https://flash.realme.ip-ddns.com/public-otp) or [here](http://t.me/+Piou8K9_0rI5NDNl). If all OTPs says `Used`, wait until the next day.
-* Activate codes [here](https://flash.realme.us.kg/)
+* Activate codes [here](https://flash.realme.ip-ddns.com/).
 * Navigate to the Flashing tool. Run `FTGUIDev`
 * In program choose o+support.
 * In `login field type anything random` and in `password field paste the OTP` and hit Login.
