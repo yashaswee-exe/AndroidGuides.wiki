@@ -33,7 +33,7 @@ Your integrity should be fixed now.
 Above mentioned steps are enough to make most apps work after rooting, just in case if some apps are still failing, try this:
 ### Tricky Store - Adding apps in target.txt
 - Install [Tricky Store](https://github.com/5ec1cff/TrickyStore)
-- Use a root file browser, navigate to 
+- Use a root file browser (like MT or Solid File Manager), navigate to 
 /data/adb/tricky_store/target.txt
 - Edit target.txt file and paste package names of the app that usually detects root, followed by an exclamation mark (❗️)
 - For example, I added the following in the target.txt file.
