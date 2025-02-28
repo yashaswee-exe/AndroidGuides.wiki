@@ -7,10 +7,21 @@ Your integrity should be fixed now.
 
 > _If integrity is still failing, remove the above mentioned PIF module and install [this PIF module by osm0sis](https://github.com/osm0sis/PlayIntegrityFork/releases)._
 
+### Follow following steps to hide root detection:
+
+* Go to Zygisk Next and enable `Enfore Denylist`
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_404.jpg)
+
+* Go to KernelSU settings and disable `Unmount modules by default`
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_753.jpg)
+
+* In KernelSU now search for all the apps that detects root. Click on `Custom` and then enable `Unmount module`.
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_649.jpg)
+
 ***
 
 
-## OPTIONAL BUT RECOMMENDED:
+## OPTIONAL BUT RECOMMENDED, IF APPS ARE STILL CRASHING/DETECTING ROOT:
 ### HMAL - Some apps scan your installed app list for root managers & "suspicious" apps that uses root, you can setup Hide My App List:
 1. Install [LsPosed](https://github.com/mywalkb/LSPosed_mod/releases/download/v1.9.3_mod/LSPosed-v1.9.3_mod-7244-zygisk-release.zip).
 2. Install & enable [Hide My App List](https://github.com/pumPCin/HMAL) in LSPosed and setup a [blacklist template](https://github.com/mModule/guide_hma/blob/master/BlackList.md) including apps such as root manager, LSPosed modules, Shizuku etc that might get flagged by banking/payments app.
