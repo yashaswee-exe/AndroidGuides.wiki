@@ -1,3 +1,5 @@
+> Works with KernelSU.
+
 ## Install the following modules:
 * [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext)
 * [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) 
