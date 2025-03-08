@@ -68,7 +68,9 @@ If the command is not giving any output/ is waiting for device then you need to 
 
 * Click on Press to Flash and carefully follow the on-screen instructions during the flashing process.
 
-* In the `Flashing Complete` prompt, select based on if you are doing a clean flash or dirty flash.
+* You should see a `Flashing Complete` prompt.
+
+* If you are doing a dirty flash(updating ROM), click on the reboot button. If you are doing a clean flash, on your phone select English and format data.
 
 * Reboot and you are done.
 
