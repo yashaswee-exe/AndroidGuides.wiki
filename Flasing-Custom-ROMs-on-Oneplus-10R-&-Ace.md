@@ -124,7 +124,7 @@ adb sideload lineage-packagename.zip
 
 * Reboot to System
 
-### Rooting & hiding root
+## Rooting & hiding root
 * Download & install KernelSU apk from [here](https://github.com/tiann/KernelSU/releases).
 
 * Use the boot.img that you used for the ROM installation.
