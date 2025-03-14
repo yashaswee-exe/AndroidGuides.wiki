@@ -40,7 +40,6 @@ If the command is not giving any output/ is waiting for device then you need to 
 * Unlocked bootloader and USB debugging enabled from the developer options. 
 * `latest ROM.zip` for 10R/Ace available [here](https://t.me/Updates10R).
 
-### Flashing steps:
 > Make sure you have removed your google account & PIN/password.
 
 #### Method #1: Via a flashing tool
