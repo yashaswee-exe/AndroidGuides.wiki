@@ -141,8 +141,6 @@ fastboot flash --slot=all boot boot.img
 fastboot reboot 
 ```
 
-***
 
 ## To fix integrity and/or fix root detection follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
 
-***
