@@ -24,12 +24,28 @@ If you have OnePlus Ace with OxygenOS installed, you need to follow the below me
 1. Download [Google's platform-tools](https://developer.android.com/tools/releases/platform-tools?hl=en#downloads), extract it in C drive.
 2. Enable OEM Unlocking & UBB debugging from phone's developers options.
 3. Connect your device to PC, and open cmd in the platform tools folder by typing cmd in the address bar.
-4. Run the following command and approve USB debugging prompt on your device. [If you are not getting an output then update your adb drivers] <br/> `adb devices`
-5. Run the below command to boot your phone into fastboot mode. After running the command you'll see a black screen with fastboot mode written in very small font.<br/> `adb reboot bootloader`
-6. Run the below command to check if your device is getting detected in fastboot mode or not. <br/> `fastboot devices` <br/>
+4. Run the following command and approve USB debugging prompt on your device. [If you are not getting an output then update your adb drivers]
+```bash
+adb devices
+```
+
+5. Run the below command to boot your phone into fastboot mode. After running the command you'll see a black screen with fastboot mode written in very small font.
+``` bash
+adb reboot bootloader
+```
+6. Run the below command to check if your device is getting detected in fastboot mode or not.
+``` bash
+fastboot devices
+```
 If the command is not giving any output/ is waiting for device then you need to [update your fastboot drivers](https://t.me/fix_fastboot_drivers) 
-7. Run the below command to unlock the bootloader. <br/> `fastboot flashing unlock`
-8. Run the below command to reboot your device after unlocking <br/> `fastboot reboot`
+7. Run the below command to unlock the bootloader.
+``` bash
+fastboot flashing unlock
+```
+8. Run the below command to reboot your device after unlocking.
+``` bash
+fastboot reboot
+```
 9. Setup the device and perform the above Step2 again.
 
 
@@ -46,12 +62,16 @@ If the command is not giving any output/ is waiting for device then you need to 
 
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250217_021417_780.jpg)
 
-* Connect the phone in the fastboot mode: <br/>
-`adb reboot bootloader`  <br/>
+* Connect the phone in the fastboot mode:
+``` bash
+adb reboot bootloader
+```
 
 
-* Verify that your device is recognized in fastboot by checking for its serial number. <br/>
-`fastboot devices`
+* Verify that your device is recognized in fastboot by checking for its serial number.
+``` bash
+fastboot devices
+```
 
 * Download and set up the flashing tool from [here](https://devuploads.com/zwmrmymn74kn
 ).
@@ -76,19 +96,31 @@ If the command is not giving any output/ is waiting for device then you need to 
 #### Method #02: Manual process via adb sideload 
 * If not already provided, dump ROM.zip using payload dumper or MT File Manager to get `boot.img`, `dtbo.img`, `vendor_boot.img` 
 * Reboot to bootloader <br/>
-`adb reboot bootloader`
+``` bash
+adb reboot bootloader
+```
 
 * Flash LineageOS recovery<br/>
-`fastboot flash --slot=all boot boot.img`<br/>
-`fastboot flash --slot=all dtbo dtbo.img`<br/>
-`fastboot flash --slot=all vendor_boot vendor_boot.img`
+``` bash
+fastboot flash --slot=all boot boot.img
+```
+``` bash
+fastboot flash --slot=all dtbo dtbo.img
+```
+``` bash
+fastboot flash --slot=all vendor_boot vendor_boot.img
+```
 
-* Reboot to recovery <br/>
-`fastboot reboot recovery`
+* Reboot to recovery
+``` bash
+fastboot reboot recovery
+```
 
 * Skip this if you are dirty flashing. Do a factory reset: Factory Reset > Format data / factory reset
 * Sideload the LineageOS.zip package: (Apply Update -> Apply from ADB)
-`adb sideload lineage-packagename.zip`
+``` bash
+adb sideload lineage-packagename.zip
+```
 
 * Reboot to System
 
@@ -100,10 +132,17 @@ If the command is not giving any output/ is waiting for device then you need to 
 * Patch the boot.img using KSU app by clicking on "Click to install".
 
 * Move the patched boot.img to PC and flash the patched it from fastboot, using the following commands: <br/>
-`fastboot flash --slot=all boot boot.img`<br/>
+``` bash
+fastboot flash --slot=all boot boot.img
+```
 
-* `fastboot reboot` to boot back to the system and you are rooted.
+* To boot back to the system and you are rooted.
+``` bash
+fastboot reboot 
+```
 
-> To fix integrity and/or fix root detection follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
+***
+
+## To fix integrity and/or fix root detection follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
 
 ***
