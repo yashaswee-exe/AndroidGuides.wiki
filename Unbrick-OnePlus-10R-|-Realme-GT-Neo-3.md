@@ -1,11 +1,13 @@
-> Free Unbrick tool (Might not work everytime). All credit goes to the channel posting the free OTPs and [Frostmines](https://t.me/Frostmines) for the detailed guide.
+**Free Unbrick tool (Might not work everytime). All credit goes to the channel posting the free OTPs and [Frostmines](https://t.me/Frostmines) for the detailed guide.**
+
+***
 
 ### Firmware link: <br/> 
 * [Realme Gt Neo3](https://rms01.realme.net/sw/RMX3561export_11_13.1.0.800EX01_2023120421240113.zip) <br/>
 * [10R-80W-CPH2423](https://firmwarefile.com/oneplus-10r-cph2423) <br/>
 * 10R-150W-CPH2411  <br/>
-* Ace-PKGM10  <br/>
-This is not normal OTA firmware zip. If not listed above, find your firmware [here](https://firmwarefile.com/).
+* Ace-PKGM10
+> This is not normal OTA firmware zip. If not listed above, find your firmware [here](https://firmwarefile.com/).
 
 ### Programs Required
 * Flashing tool. [Download here](https://drive.google.com/file/d/1LlSWWuf9j65M19MlhalRZZ4cOY4xQwxn/view)
