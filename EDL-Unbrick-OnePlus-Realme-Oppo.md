@@ -1,4 +1,4 @@
-**Free Unbrick tool (Might not work everytime). All credit goes to the channel posting the free OTPs and [Frostmines](https://t.me/Frostmines) for the detailed guide.**
+**Free Unbrick tool (Might not work everytime or for all the models). All credit goes to the channel posting the free OTPs and [Frostmines](https://t.me/Frostmines) for the detailed guide.**
 
 ***
 
