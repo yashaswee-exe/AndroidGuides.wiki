@@ -1,12 +1,11 @@
 > Free Unbrick tool (Might not work everytime). All credit goes to the channel posting the free OTPs and [Frostmines](https://t.me/Frostmines) for the detailed guide.
 
-* You get some OTPs for free daily in the mentioned group. [Unbrick OTP Group Link](https://t.me/+Piou8K9_0rI5NDNl)
-* Firmware link: <br/> 
-[Realme Gt Neo3](https://rms01.realme.net/sw/RMX3561export_11_13.1.0.800EX01_2023120421240113.zip) <br/>
-[10R-80W-CPH2423](https://firmwarefile.com/oneplus-10r-cph2423) <br/>
-10R-150W-CPH2411  <br/>
-Ace-PKGM10  <br/>
-If not listed, find your firmware [here](https://firmwarefile.com/).
+### Firmware link: <br/> 
+* [Realme Gt Neo3](https://rms01.realme.net/sw/RMX3561export_11_13.1.0.800EX01_2023120421240113.zip) <br/>
+* [10R-80W-CPH2423](https://firmwarefile.com/oneplus-10r-cph2423) <br/>
+* 10R-150W-CPH2411  <br/>
+* Ace-PKGM10  <br/>
+This is not normal OTA firmware zip. If not listed above, find your firmware [here](https://firmwarefile.com/).
 
 ### Programs Required
 * Flashing tool. [Download here](https://drive.google.com/file/d/1LlSWWuf9j65M19MlhalRZZ4cOY4xQwxn/view)
@@ -15,7 +14,7 @@ If not listed, find your firmware [here](https://firmwarefile.com/).
 
 ### Steps
 * Get free OTPs [here](https://flash.realme.ip-ddns.com/public-otp) or [here](http://t.me/+Piou8K9_0rI5NDNl). If all OTPs says `Used`, wait until the next day.
-* Activate codes [here](https://flash.realme.ip-ddns.com/).
+* Activate codes [here](https://flash.realme.ip-ddns.com/). You will have 30mins before the code expires.
 * Navigate to the Flashing tool. Run `FTGUIDev`
 * In program choose o+support.
 * In `login field type anything random` and in `password field paste the OTP` and hit Login.
