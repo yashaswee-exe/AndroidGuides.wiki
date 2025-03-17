@@ -1,7 +1,7 @@
 > Works with KernelSU.
 
 ## Install the following modules:
-* [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext)
+* [ReZygisk](https://github.com/PerformanC/ReZygisk/releases) (Alternative to Zygisk Next)
 * [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) 
 * [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix)
 
@@ -11,7 +11,7 @@ Your integrity should be fixed now.
 
 ### Follow following steps to hide root detection:
 
-* Go to Zygisk Next and enable `Enfore Denylist`
+* `Skip this if using ReZygisk, if using Zygisk Next` Go to Zygisk Next and enable `Enfore Denylist`
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_404.jpg)
 
 * Go to KernelSU settings and disable `Unmount modules by default`
@@ -41,9 +41,6 @@ Your integrity should be fixed now.
 - Go to LsPosed > IAmNotADeveloper  > Select the apps that are giving you such warnings.
 - Force stop the target apps and viola.
 
-### ProtectaAi - To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
-
-
 ### Tricky Store - Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
 > Helps with WhatsApp.
 - Install [Tricky Store](https://github.com/5ec1cff/TrickyStore)
@@ -55,3 +52,6 @@ Your integrity should be fixed now.
 `com.csam.icici.bank.imobile!`
 `com.microsoft.teams!`
 - Save the file, force stop the app you are trying to fix, reboot & try again.
+
+
+### ProtectaAi - To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
