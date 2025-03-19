@@ -11,14 +11,14 @@ Your integrity should be fixed now.
 
 ### Follow following steps to hide root detection:
 
-* `Skip this if using ReZygisk, if using Zygisk Next` Go to Zygisk Next and enable `Enfore Denylist`
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_404.jpg)
-
 * Go to KernelSU settings and disable `Unmount modules by default`
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_753.jpg)
 
 * In KernelSU now search for all the apps that detects root. Click on `Custom` and then enable `Unmount module`.
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_649.jpg)
+
+* `Skip this if using ReZygisk, if using Zygisk Next` Go to Zygisk Next and enable `Enfore Denylist`
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_404.jpg)
 
 ***
 
