@@ -1,4 +1,6 @@
-> Recommended with KernelSU but should also work with
+> Recommended with KernelSU but tricks like HMAL, Tricky Store, IAmNotADeveloper and ProtectaAi should work with Magisk too as these as LsPosed Modules.
+
+***
 
 ## Install the following modules:
 * [ReZygisk](https://github.com/PerformanC/ReZygisk/releases) (Alternative to Zygisk Next)
