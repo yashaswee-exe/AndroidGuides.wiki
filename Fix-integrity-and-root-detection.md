@@ -48,10 +48,14 @@ Your integrity should be fixed now.
 /data/adb/tricky_store/target.txt
 - Edit target.txt file and paste package names of the app that usually detects root, followed by an exclamation mark (❗️)
 - For example, I added the following in the target.txt file.
-`com.sbi.lotusintouch!`
-`com.csam.icici.bank.imobile!`
-`com.microsoft.teams!`
-- Save the file, force stop the app you are trying to fix, reboot & try again.
+``` bash
+com.sbi.lotusintouch!
+com.csam.icici.bank.imobile!
+com.microsoft.teams!
+com.axis.mobile!
+com.whatsapp!
+```
+- Save the file, clear data of the app you are trying to fix, reboot & try again.
 
 
 ### ProtectaAi - To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
