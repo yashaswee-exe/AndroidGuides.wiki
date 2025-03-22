@@ -1,4 +1,4 @@
-> Works with KernelSU.
+> Recommended with KernelSU but should also work with
 
 ## Install the following modules:
 * [ReZygisk](https://github.com/PerformanC/ReZygisk/releases) (Alternative to Zygisk Next)
@@ -33,15 +33,6 @@ Your integrity should be fixed now.
 3. Go to HMAL > App manage > Select iMobile & other banking/payment app one by one > Enable Hide and select the template created in the previous step.
 4. Clear data of the apps that are failing, reboot, and try to setup again.
 
-
-### IAmNotADeveloper - If apps are giving you warnings/errors about developer options, USB debugging mode or wireless debugging mode.
-> NOTE: Only use this if you are seeing above mentioned warning/error or else skip it.
-
-- Install [LsPosed](https://github.com/mywalkb/LSPosed_mod/releases).
-- Install [IAmNotADeveloper](https://github.com/Xposed-Modules-Repo/xyz.xfqlittlefan.notdeveloper) Lsposed module.
-- Go to LsPosed > IAmNotADeveloper  > Select the apps that are giving you such warnings.
-- Force stop the target apps and viola.
-
 ### Tricky Store - Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
 > Helps with WhatsApp, Axis Bank.
 - Install [Tricky Store](https://github.com/5ec1cff/TrickyStore)
@@ -60,3 +51,11 @@ com.whatsapp!
 
 
 ### ProtectaAi - To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
+
+### IAmNotADeveloper - If apps are giving you warnings/errors about developer options, USB debugging mode or wireless debugging mode.
+> NOTE: Only use this if you are seeing above mentioned warning/error or else skip it.
+
+- Install [LsPosed](https://github.com/mywalkb/LSPosed_mod/releases).
+- Install [IAmNotADeveloper](https://github.com/Xposed-Modules-Repo/xyz.xfqlittlefan.notdeveloper) Lsposed module.
+- Go to LsPosed > IAmNotADeveloper  > Select the apps that are giving you such warnings.
+- Force stop the target apps and viola.
