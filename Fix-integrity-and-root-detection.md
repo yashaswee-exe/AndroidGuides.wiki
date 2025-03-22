@@ -35,6 +35,7 @@ Your integrity should be fixed now.
 
 
 ### IAmNotADeveloper - If apps are giving you warnings/errors about developer options, USB debugging mode or wireless debugging mode.
+> NOTE: Only use this if you are seeing above mentioned warning/error or else skip it.
 
 - Install [LsPosed](https://github.com/mywalkb/LSPosed_mod/releases).
 - Install [IAmNotADeveloper](https://github.com/Xposed-Modules-Repo/xyz.xfqlittlefan.notdeveloper) Lsposed module.
@@ -42,7 +43,7 @@ Your integrity should be fixed now.
 - Force stop the target apps and viola.
 
 ### Tricky Store - Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
-> Helps with WhatsApp.
+> Helps with WhatsApp, Axis Bank.
 - Install [Tricky Store](https://github.com/5ec1cff/TrickyStore)
 - Use a root file browser (like MT or Solid File Manager), navigate to 
 /data/adb/tricky_store/target.txt
