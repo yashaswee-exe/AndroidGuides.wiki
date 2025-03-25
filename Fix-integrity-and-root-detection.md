@@ -1,4 +1,4 @@
-> Recommended with KernelSU but tricks like HMAL, Tricky Store, IAmNotADeveloper and ProtectaAi should work with Magisk too as these as LsPosed Modules.
+> Recommended with KernelSU but tricks like HMAL, Tricky Store, IAmNotADeveloper and ProtectaAi should work with Magisk too as these are LsPosed Modules.
 
 ***
 
