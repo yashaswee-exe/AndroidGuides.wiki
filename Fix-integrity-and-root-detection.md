@@ -11,7 +11,7 @@ Your integrity should be fixed now.
 
 > _If integrity is still failing, remove the above mentioned PIF module and install [this PIF module by osm0sis](https://github.com/osm0sis/PlayIntegrityFork/releases)._
 
-### Follow following steps to hide root detection:
+## Hiding root detection:
 
 * Go to KernelSU settings and disable `Unmount modules by default`
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_753.jpg)
@@ -21,8 +21,6 @@ Your integrity should be fixed now.
 
 * `Skip this if using ReZygisk, if using Zygisk Next` Go to Zygisk Next and enable `Enfore Denylist`
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_404.jpg)
-
-***
 
 
 ## OPTIONAL BUT RECOMMENDED, IF APPS ARE STILL CRASHING/DETECTING ROOT:
@@ -34,6 +32,10 @@ Your integrity should be fixed now.
 2. Install & enable [Hide My App List](https://github.com/pumPCin/HMAL) in LSPosed and setup a [blacklist template](https://github.com/mModule/guide_hma/blob/master/BlackList.md) including apps such as root manager, LSPosed modules, Shizuku etc that might get flagged by banking/payments app.
 3. Go to HMAL > App manage > Select iMobile & other banking/payment app one by one > Enable Hide and select the template created in the previous step.
 4. Clear data of the apps that are failing, reboot, and try to setup again.
+
+
+***
+
 
 ### Tricky Store - Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
 > Helps with WhatsApp, Axis Bank.
@@ -51,13 +53,22 @@ com.whatsapp!
 ```
 - Save the file, clear data of the app you are trying to fix, reboot & try again.
 
+***
+
+### If you are unable to setup WhatsApp, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-WhatsApp-after-root-or-unlocking-bootloader).
 
 ### ProtectaAi - To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
 
+***
+
 ### IAmNotADeveloper - If apps are giving you warnings/errors about developer options, USB debugging mode or wireless debugging mode.
 > NOTE: Only use this if you are seeing above mentioned warning/error or else skip it.
+
+***
 
 - Install [LsPosed](https://github.com/mywalkb/LSPosed_mod/releases).
 - Install [IAmNotADeveloper](https://github.com/Xposed-Modules-Repo/xyz.xfqlittlefan.notdeveloper) Lsposed module.
 - Go to LsPosed > IAmNotADeveloper  > Select the apps that are giving you such warnings.
 - Force stop the target apps and viola.
+
+***
