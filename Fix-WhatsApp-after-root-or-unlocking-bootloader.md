@@ -1,9 +1,13 @@
-> Assuming you have atleast basic integrity and have HMAL to hide KernelSU manager or you have renamed Magsik manager package name.
-
 > You can fix this WhatsApp issue using other modules like WA Enhancer etc, but I personally don't recommend using mods on WhatsApp since they are very strict about it.
+
+## Prerequisites:
+- Root. If you only have an unlocked bootloader, you need root to fix this issue.
+- Atleast basic Integrity. If not, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
+- HMAL to hide KernelSU Manager or if using Magisk, change Magisk Manager package name from Magisk settings.
 
 ***
 
+## Instructions to fix WhatsApp.
 1. Install [Tricky Store ](https://github.com/5ec1cff/TrickyStore) module.
 2. Navigate to `/data/adb/tricky_store/target.txt`
 3. Add the following in target.txt
