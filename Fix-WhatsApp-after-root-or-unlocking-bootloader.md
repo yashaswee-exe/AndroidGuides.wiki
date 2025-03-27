@@ -3,7 +3,7 @@
 ## Prerequisites:
 - Root. If you only have an unlocked bootloader, you need root to fix this issue.
 - Atleast basic Integrity. If not, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
-- HMAL to hide KernelSU Manager or if using Magisk, change Magisk Manager package name from Magisk settings.
+- [HMAL](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection#hmal---some-apps-scan-your-installed-app-list-for-root-managers--suspicious-apps-that-uses-root-you-can-setup-hide-my-app-list) to hide KernelSU Manager or if using Magisk, change Magisk Manager package name from Magisk settings.
 
 ***
 
