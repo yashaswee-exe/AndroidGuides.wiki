@@ -7,7 +7,7 @@
 
 ***
 
-## Instructions to fix WhatsApp.
+## Instructions to fix WhatsApp by spoofing the bootloader unlocked status:
 1. Install [Tricky Store ](https://github.com/5ec1cff/TrickyStore) module.
 2. Navigate to `/data/adb/tricky_store/target.txt`
 3. Add the following in target.txt
@@ -18,7 +18,7 @@ com.whatsapp!
 5. Install [this older version of WhatsApp ](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp/whatsapp-messenger-2-25-6-14-release/).
 6. Try to setup WhatsApp now.
 
-> Once setup successfully you can update WhatsApp from the playstore as usual 
+> Once setup successfully you can update WhatsApp from the playstore as usual.
 
 
 ***
