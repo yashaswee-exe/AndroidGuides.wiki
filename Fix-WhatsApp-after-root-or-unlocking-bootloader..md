@@ -15,7 +15,7 @@ com.whatsapp!
 
 
 ``` bash
-Other version working after spoofing bootloader unlocked status:
+Other versions working after spoofing bootloader unlocked status:
 WhatsApp: [2.25.1.xx, 2.25.2.xx, 2.25.3.xx, 2.25.4.xx, 2.25.5.xx, 2.25.6.xx]
 
 Business: [2.25.1.xx, 2.25.2.xx, 2.25.3.xx, 2.25.4.xx, 2.25.5.xx, 2.25.6.xx]
