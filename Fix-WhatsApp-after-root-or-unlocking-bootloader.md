@@ -2,7 +2,7 @@
 > You can fix this WhatsApp issue using other modules like WA Enhancer etc, but I personally don't recommend using mods on WhatsApp since they are very strict about it.
 
 ## Prerequisites:
-- Root. If you only have an unlocked bootloader, you need root to fix this issue.
+- Root.
 - Atleast basic Integrity. If not, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
 - Uninstall KernelSU manager for this process OR [HMAL](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection#hmal---some-apps-scan-your-installed-app-list-for-root-managers--suspicious-apps-that-uses-root-you-can-setup-hide-my-app-list) to hide KernelSU Manager. If using Magisk, change Magisk Manager package name from Magisk settings.
 
