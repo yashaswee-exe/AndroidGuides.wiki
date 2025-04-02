@@ -6,6 +6,8 @@
 * Download & install KernelSU apk from [here](https://github.com/tiann/KernelSU/releases).
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250402_160541_917.jpg)
 
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250402_160543_524.jpg)
+
 
 * Get the boot.img of your current custom/stock ROM.
 
