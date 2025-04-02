@@ -1,4 +1,8 @@
+## Prerequisites
+* Make sure your bootloader is unlocked.
+* If you are facing issues while executing adb/fastboot commands, try updating the respective drivers.
 
+## Let's start
 * Download & install KernelSU apk from [here](https://github.com/tiann/KernelSU/releases).
 
 
