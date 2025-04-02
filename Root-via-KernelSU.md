@@ -13,7 +13,9 @@
 
 * Patch the boot.img using KSU app by clicking on "Click to install".
 
-* Move the patched boot.img to PC and flash the patched it from fastboot, using the following commands: <br/>
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250402_161310_982.jpg)
+
+* Move the patched boot.img from `Downloads` folder to PC and flash the patched it from fastboot, using the following commands: <br/>
 ``` bash
 fastboot flash boot boot.img
 ```
