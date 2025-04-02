@@ -125,24 +125,3 @@ adb sideload lineage-packagename.zip
 ```
 
 * Reboot to System
-
-## Rooting with KernelSU
-* Download & install KernelSU apk from [here](https://github.com/tiann/KernelSU/releases).
-
-* Get the boot.img of your current custom/stock ROM.
-
-* Patch the boot.img using KSU app by clicking on "Click to install".
-
-* Move the patched boot.img to PC and flash the patched it from fastboot, using the following commands: <br/>
-``` bash
-fastboot flash boot boot.img
-```
-
-* To boot back to the system and you are rooted.
-``` bash
-fastboot reboot 
-```
-
-
-## To fix integrity and/or fix root detection follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
-
