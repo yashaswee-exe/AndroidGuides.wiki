@@ -19,11 +19,11 @@ Your integrity should be fixed now.
 * In KernelSU now search for all the apps that detects root. Click on `Custom` and then enable `Unmount module`.
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_649.jpg)
 
-* `Skip this if using ReZygisk, if using Zygisk Next` Go to Zygisk Next and enable `Enfore Denylist`
+* `Skip this if using ReZygisk, but if using Zygisk Next` Go to Zygisk Next and enable `Enfore Denylist`
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_404.jpg)
 
 
-## OPTIONAL BUT RECOMMENDED, IF APPS ARE STILL CRASHING/DETECTING ROOT:
+## OPTIONAL BUT RECOMMENDED, IF APPS ARE STILL DETECTING ROOT/CRASHING:
 ### HMAL - Some apps scan your installed app list for root managers & "suspicious" apps that uses root, you can setup Hide My App List:
 
 > If using Magisk, you can skip this and instead just rename the Magisk Manager package name from Magisk settings.
