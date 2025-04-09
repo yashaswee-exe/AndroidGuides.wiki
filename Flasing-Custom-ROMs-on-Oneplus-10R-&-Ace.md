@@ -78,8 +78,9 @@ fastboot devices
 * Download and set up the flashing tool from [here](https://devuploads.com/zwmrmymn74kn
 ).
 
-* Open the tool and navigate to the `Firmware Unpacker` section.
+> Video Tutorial: Here(https://t.me/Updates10R/101)
 
+* Open the tool and navigate to the `Firmware Unpacker` section.
 
 * Select the custom ROM zip / full stock ROM ZIP file (not an incremental update) that you want to flash.
 
