@@ -2,4 +2,4 @@
 | ------------- | ------------- |
 | Content Cell  | Content Cell 
 | Abcd | xyz |
-| Content Cell  | Content Cell  |
+| CPH2411_15.0.0 .700 | CPH2423_15.0.0 .700  |
