@@ -40,7 +40,8 @@ Your integrity should be fixed now.
 ### Tricky Store - Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
 > Helps with WhatsApp, Axis Bank.
 - Install [Tricky Store](https://github.com/5ec1cff/TrickyStore)
-- Use a root file browser (like MT or Solid File Manager), navigate to 
+- Use a root file browser (like MT or Solid File Manager) and give it root access.
+- Navigate to 
 /data/adb/tricky_store/target.txt
 - Edit target.txt file and paste package names of the app that usually detects root, followed by an exclamation mark (❗️)
 - For example, I added the following in the target.txt file.
