@@ -17,3 +17,7 @@ adb shell pm grant com.android.geto android.permission.WRITE_SECURE_SETTINGS
 * Hit "Add".
 
 * Force stop the target app and done!
+
+***
+
+> If you have root, you can use IAmNotADeveloper LsPosed Module instead. [Here is the guide for it.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection#iamnotadeveloper---if-apps-are-giving-you-warningserrors-about-developer-options-usb-debugging-mode-or-wireless-debugging-mode)
