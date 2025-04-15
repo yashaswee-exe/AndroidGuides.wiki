@@ -3,9 +3,13 @@
 ``` bash
 adb shell pm grant com.android.geto android.permission.WRITE_SECURE_SETTINGS
 ```
-> You can also give the above permission using Shizuku and ashell app as well.
+> You can also give the above permission using Shizuku and [ashell](https://github.com/yashaswee-exe/AndroidGuides/blob/main/aShell.You.v3.7.0.apk) app as well.
 
-* Go to Geto, search & tap the apps those are giving to warning/error regarding developer options.
+* Go to Geto, search & tap the app that is giving warning/error regarding enabled developer options.
 
 * Tap the 2nd "gear" icon on the bottom and add the entries as mentioned in the below screenshot:
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250416_022700.jpg)
 
+* Hit "Add".
+
+* Force stop the target app and done!
