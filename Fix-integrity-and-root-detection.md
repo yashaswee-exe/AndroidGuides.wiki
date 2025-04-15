@@ -4,7 +4,7 @@
 
 ## Fixing integrity:
 * [ReZygisk](https://github.com/PerformanC/ReZygisk/releases) (Alternative to Zygisk Next)
-* [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) 
+* [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) (OPTIONAL)
 * [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix)
 
 Your integrity should be fixed now.
