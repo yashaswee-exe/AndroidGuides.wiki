@@ -46,7 +46,7 @@ Rest of you, follow the following steps:
 - Use a root file browser (like MT or Solid File Manager) and give it root access.
 - Navigate to 
 /data/adb/tricky_store/target.txt
-- Edit target.txt file and paste package names of the app that usually detects root, followed by an exclamation mark (❗️)
+- Edit target.txt file and paste [package names](https://play.google.com/store/apps/details?id=com.csdroid.pkg) of the app that usually detects root, followed by an exclamation mark (❗️)
 - For example, I added the following in the target.txt file.
 ``` bash
 com.sbi.lotusintouch!
