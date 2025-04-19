@@ -9,7 +9,9 @@
 
 Your integrity should be fixed now.
 
-> _If integrity is still failing, remove the above mentioned PIF module and install [this PIF module by osm0sis](https://github.com/osm0sis/PlayIntegrityFork/releases)._
+> If integrity is still failing, 
+>- Press the action button on the PIF module from KernelSU.
+>- Or, remove the above mentioned PIF module and install [this PIF module by osm0sis](https://github.com/osm0sis/PlayIntegrityFork/releases)._
 
 ## Hiding root detection:
 
@@ -46,7 +48,7 @@ Rest of you, follow the following steps:
 - Use a root file browser (like MT or Solid File Manager) and give it root access.
 - Navigate to 
 /data/adb/tricky_store/target.txt
-- Edit target.txt file and paste [package names](https://play.google.com/store/apps/details?id=com.csdroid.pkg) of the app that usually detects root, followed by an exclamation mark (❗️)
+- Edit target.txt file and paste [package names](https://play.google.com/store/apps/details?id=com.csdroid.pkg) of the app that usually detects root, _followed by an exclamation mark (❗️)_
 - For example, I added the following in the target.txt file.
 ``` bash
 com.sbi.lotusintouch!
