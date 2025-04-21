@@ -42,8 +42,7 @@ Your integrity should be fixed now. You can check integrity using [this app](htt
 * `Skip this if using ReZygisk, but if using Zygisk Next` Go to Zygisk Next and enable `Enfore Denylist`
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_404.jpg)
 
-
-### OPTIONAL BUT RECOMMENDED, IF APPS ARE STILL DETECTING ROOT/CRASHING:
+**OPTIONAL BUT RECOMMENDED, IF APPS ARE STILL DETECTING ROOT/CRASHING**
 ### HMAL - Some apps scan your installed app list for root managers & "suspicious" apps that uses root, you can setup Hide My App List:
 
 > If using Magisk, you can skip this and instead just rename the Magisk Manager package name from Magisk settings.
