@@ -42,8 +42,9 @@ Your integrity should be fixed now. You can check integrity using [this app](htt
 * `Skip this if using ReZygisk, but if using Zygisk Next` Go to Zygisk Next and enable `Enfore Denylist`
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_404.jpg)
 
-> OPTIONAL BUT RECOMMENDED, IF APPS ARE STILL DETECTING ROOT/CRASHING
-### HMAL - Some apps scan your installed app list for root managers & "suspicious" apps that uses root, you can setup Hide My App List:
+## IF APPS ARE STILL DETECTING ROOT/CRASHING
+### HideMyAppList 
+> Some apps scan your installed app list for root managers & "suspicious" apps that uses root, you can setup Hide My App List:
 
 > If using Magisk, you can skip this and instead just rename the Magisk Manager package name from Magisk settings.
 
@@ -59,8 +60,9 @@ Rest of you, follow the following steps:
 ***
 
 
-### Spoofing unlocked bootloader status - Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
-> Helps with WhatsApp, Axis Bank.
+### Spoofing unlocked bootloader status
+> Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
+> Helps with WhatsApp, Axis Bank etc.
 - Install [Tricky Store](https://github.com/5ec1cff/TrickyStore)
 - Use a root file browser (like MT or Solid File Manager) and give it root access.
 - Navigate to 
@@ -83,11 +85,13 @@ com.whatsapp!
 
 ***
 
-### ProtectaAi - To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
+### ProtectaAi
+> To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
 
 ***
 
-### IAmNotADeveloper - If apps are giving you warnings/errors about developer options, USB debugging mode or wireless debugging mode.
+### IAmNotADeveloper
+> If apps are giving you warnings/errors about developer options, USB debugging mode or wireless debugging mode.
 > NOTE: Only use this if you are seeing above mentioned warning/error or else skip it.
 
 - Install [LsPosed](https://github.com/mywalkb/LSPosed_mod/releases).
