@@ -93,6 +93,7 @@ com.whatsapp!
 
 ### IAmNotADeveloper
 > If apps are giving you warnings/errors about developer options, USB debugging mode or wireless debugging mode.
+
 > NOTE: Only use this if you are seeing above mentioned warning/error or else skip it.
 
 - Install [LsPosed](https://github.com/mywalkb/LSPosed_mod/releases).
