@@ -1,17 +1,35 @@
 > Recommended with KernelSU but tricks like HMAL, Tricky Store, IAmNotADeveloper and ProtectaAi should work with Magisk too as these are LsPosed Modules.
 
 ***
-
-## Fixing integrity:
+## Fixing Integrity 
+### Installing required modules:
 * [ReZygisk](https://github.com/PerformanC/ReZygisk/releases) (Alternative to Zygisk Next)
 * [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) (OPTIONAL)
 * [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix)
+* [Tricky Store](https://github.com/5ec1cff/TrickyStore) 
 
-Your integrity should be fixed now.
+### Configure PlayIntegrityFix
+* Open Modules tab in KernelSU manager.
+* On the PIF module, tap `Fetch pif.json` to retrieve the config file.
 
-> If integrity is still failing, 
->- Press the action button on the PIF module from KernelSU.
->- Or, remove the above mentioned PIF module and install [this PIF module by osm0sis](https://github.com/osm0sis/PlayIntegrityFork/releases)._
+### Configure TrickyStore
+* Open Modules tab in KernelSU manager.
+* Tap the Action button (bottom right).
+* Tap the menu and select:
+   - Select All
+   - Deselect Unnecessary
+   - Set Valid Keybox
+
+### Set Security Patch Date
+* Tap the menu again.
+* Select Set Security Patch.
+* Tap Get Security Patch Date.
+* Then tap Save.
+
+>If you are using any custom ROMs, make sure to disable any integrity fix spoof that comes with the ROM (if any).
+
+Your integrity should be fixed now. You can check integrity using [this app](https://play.google.com/store/apps/details?id=gr.nikolasspyr.integritycheck). You should see atleast 2 ticks in the legacy tab.
+
 
 ## Hiding root detection:
 
@@ -25,7 +43,7 @@ Your integrity should be fixed now.
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_404.jpg)
 
 
-## OPTIONAL BUT RECOMMENDED, IF APPS ARE STILL DETECTING ROOT/CRASHING:
+### OPTIONAL BUT RECOMMENDED, IF APPS ARE STILL DETECTING ROOT/CRASHING:
 ### HMAL - Some apps scan your installed app list for root managers & "suspicious" apps that uses root, you can setup Hide My App List:
 
 > If using Magisk, you can skip this and instead just rename the Magisk Manager package name from Magisk settings.
@@ -42,7 +60,7 @@ Rest of you, follow the following steps:
 ***
 
 
-### Tricky Store - Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
+### Spoofing unlocked bootloader status - Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
 > Helps with WhatsApp, Axis Bank.
 - Install [Tricky Store](https://github.com/5ec1cff/TrickyStore)
 - Use a root file browser (like MT or Solid File Manager) and give it root access.
