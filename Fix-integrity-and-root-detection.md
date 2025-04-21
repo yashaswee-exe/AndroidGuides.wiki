@@ -14,6 +14,7 @@
 
 ### Configure TrickyStore
 * Open Modules tab in KernelSU manager.
+* Find tricky store in the modules list.
 * Tap the Action button (bottom right).
 * Tap the menu and select:
    - Select All
