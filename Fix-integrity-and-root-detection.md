@@ -15,14 +15,14 @@
 ### Configure TrickyStore
 * Open Modules tab in KernelSU manager.
 * Find tricky store in the modules list.
-* Tap the Action button (bottom right).
+* Tap the Action/Open button.
 * Tap the menu and select:
    - Select All
    - Deselect Unnecessary
    - Set Valid Keybox
 
 ### Set Security Patch Date
-* Tap the menu again.
+* Tap the above menu again.
 * Select Set Security Patch.
 * Tap Get Security Patch Date.
 * Then tap Save.
