@@ -4,7 +4,6 @@
 ## Fixing Integrity 
 ### Installing required modules:
 * [ReZygisk](https://github.com/PerformanC/ReZygisk/releases) (Alternative to Zygisk Next)
-* [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) (OPTIONAL)
 * [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix)
 * [Tricky Store](https://github.com/5ec1cff/TrickyStore) 
 
