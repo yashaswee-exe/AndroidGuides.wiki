@@ -3,7 +3,7 @@
 ***
 ## Fixing Integrity 
 ### Installing required modules:
-* [ReZygisk](https://github.com/PerformanC/ReZygisk/releases) (If using KernelSU, Magisk has Zygisk by default, so skip this)
+* [ReZygisk](https://github.com/PerformanC/ReZygisk/releases) (If using KernelSU, Magisk has Zygisk by default)
 * [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix)
 * [Tricky Store](https://github.com/5ec1cff/TrickyStore) 
 
