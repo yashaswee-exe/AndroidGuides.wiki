@@ -8,12 +8,12 @@
 * [Tricky Store](https://github.com/5ec1cff/TrickyStore) 
 
 ### Configure PlayIntegrityFix
-* Open Modules tab in KernelSU manager.
+* Open Modules tab in KernelSU/Magisk manager.
 * On the PIF module, tap `Fetch pif.json` to retrieve the config file.
 
 ### Configure TrickyStore
-* Flash [this ](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) module.
-* Open Modules tab in KernelSU manager.
+* Flash [this ](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) module if you don't see an action/open button on Tricky Store.
+* Open Modules tab in KernelSU/Magisk manager.
 * Find tricky store in the modules list.
 * Tap the Action/Open button.
 * Tap the menu and select:
@@ -32,7 +32,7 @@
 Your integrity should be fixed now. You can check integrity using [this app](https://play.google.com/store/apps/details?id=gr.nikolasspyr.integritycheck). You should see atleast 2 ticks in the legacy tab.
 
 
-## Hiding root detection:
+## Hiding root detection (Only for KernelSU):
 
 * Go to KernelSU settings and disable `Unmount modules by default`
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_753.jpg)
