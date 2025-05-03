@@ -31,7 +31,7 @@
 Your integrity should be fixed now. You can check integrity using [this app](https://play.google.com/store/apps/details?id=gr.nikolasspyr.integritycheck). You should see atleast 2 ticks in the legacy tab.
 
 
-## Hiding root detection (Only for KernelSU):
+## Hiding root detection:
 ### Magisk Users
 * Go to Magisk settings.
 * Enable Denylist.
