@@ -1,4 +1,3 @@
-> Recommended with KernelSU but tricks like HMAL, Tricky Store, IAmNotADeveloper and ProtectaAi should work with Magisk too as these are LsPosed Modules.
 
 ***
 ## Fixing Integrity 
@@ -33,7 +32,13 @@ Your integrity should be fixed now. You can check integrity using [this app](htt
 
 
 ## Hiding root detection (Only for KernelSU):
+### Magisk Users
+* Go to Magisk settings.
+* Enable Denylist.
+* add apps to the Denylist.
+> You MUST select `Google Play Store`, `Google Services Framework` and `Google Play Services`.
 
+### KernelSU Users
 * Go to KernelSU settings and disable `Unmount modules by default`
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_753.jpg)
 
