@@ -12,8 +12,8 @@
 * On the PIF module, tap `Fetch pif.json` to retrieve the config file.
 
 ### Configure TrickyStore
-* Flash [this ](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) module if you don't see an action/open button on Tricky Store.
 * Open Modules tab in KernelSU/Magisk manager.
+* Flash [this ](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) module if you don't see an action/open button on Tricky Store.
 * Find tricky store in the modules list.
 * Tap the Action/Open button.
 * Tap the menu and select:
