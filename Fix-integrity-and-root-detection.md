@@ -52,7 +52,7 @@ Your integrity should be fixed now. You can check integrity using [this app](htt
 ### HideMyAppList 
 > Some apps scan your installed app list for root managers & "suspicious" apps that uses root, you can setup Hide My App List:
 
-> If using Magisk, you can skip this and instead just rename the Magisk Manager package name from Magisk settings.
+> If using Magisk, you can skip this step and instead from Magisk settings use `Hide the Magisk App` option, choose any unrelated name.
 
 > If you are using OxygenOS/ColorOS/RealmeUI, add KernelSU Manager in "Hide Apps" and this should hide it from all other apps.
 
