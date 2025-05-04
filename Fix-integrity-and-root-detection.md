@@ -35,8 +35,8 @@ Your integrity should be fixed now. You can check integrity using [this app](htt
 ### Magisk Users
 * Go to Magisk settings.
 * Enable Denylist.
-* add apps to the Denylist.
-> You MUST select `Google Play Store`, `Google Services Framework` and `Google Play Services`.
+* Add affected apps to the Denylist.
+> You MUST select the following in Denylist: `Google Play Store`, `Google Services Framework` and `Google Play Services`.
 
 ### KernelSU Users
 * Go to KernelSU settings and disable `Unmount modules by default`
