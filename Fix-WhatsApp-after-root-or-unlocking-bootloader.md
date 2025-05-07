@@ -3,7 +3,7 @@
 
 ## Prerequisites:
 - Root.
-- Atleast basic Integrity. If not, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
+- Atleast device Integrity. If not, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
 - Uninstall KernelSU manager for this process OR [HMAL](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection#hmal---some-apps-scan-your-installed-app-list-for-root-managers--suspicious-apps-that-uses-root-you-can-setup-hide-my-app-list) to hide KernelSU Manager. If using Magisk, change Magisk Manager package name from Magisk settings.
 
 ***
