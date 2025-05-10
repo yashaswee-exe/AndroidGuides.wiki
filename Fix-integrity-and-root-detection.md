@@ -32,13 +32,13 @@ Your integrity should be fixed now. You can check integrity using [this app](htt
 
 
 ## Hiding root detection:
-### Magisk Users
+### Magisk
 * Go to Magisk settings.
 * Enable Denylist.
 * Add affected apps to the Denylist.
 > You MUST select the following in Denylist: `Google Play Store`, `Google Services Framework` and `Google Play Services`.
 
-### KernelSU Users
+### KernelSU
 * Go to KernelSU settings and disable `Unmount modules by default`
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_753.jpg)
 
@@ -57,7 +57,7 @@ Your integrity should be fixed now. You can check integrity using [this app](htt
 > If you are using OxygenOS/ColorOS/RealmeUI, add KernelSU Manager in "Hide Apps" and this should hide it from all other apps.
 
 Rest of you, follow the following steps:
-1. Install [LsPosed](https://github.com/mywalkb/LSPosed_mod/releases/download/v1.9.3_mod/LSPosed-v1.9.3_mod-7244-zygisk-release.zip).
+1. Install [LsPosed](https://github.com/JingMatrix/LSPosed/releases).
 2. Install & enable [Hide My App List](https://github.com/pumPCin/HMAL) in LSPosed and setup a [blacklist template](https://github.com/mModule/guide_hma/blob/master/BlackList.md) including apps such as root manager, LSPosed modules, Shizuku etc that might get flagged by banking/payments app.
 3. Go to HMAL > App manage > Select iMobile & other banking/payment app one by one > Enable Hide and select the template created in the previous step.
 4. Clear data of the apps that are failing, reboot, and try to setup again.
@@ -101,7 +101,7 @@ com.whatsapp!
 
 > NOTE: Only use this if you are seeing above mentioned warning/error or else skip it.
 
-- Install [LsPosed](https://github.com/mywalkb/LSPosed_mod/releases).
+- Install [LsPosed](https://github.com/JingMatrix/LSPosed/releases).
 - Install [IAmNotADeveloper](https://github.com/Xposed-Modules-Repo/xyz.xfqlittlefan.notdeveloper) Lsposed module.
 - Go to LsPosed > IAmNotADeveloper  > Select the apps that are giving you such warnings.
 - Force stop the target apps and viola.
