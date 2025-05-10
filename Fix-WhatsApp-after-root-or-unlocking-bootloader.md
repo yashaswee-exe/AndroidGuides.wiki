@@ -10,7 +10,7 @@
 
 ## Instructions to fix WhatsApp by spoofing the bootloader unlocked status:
 1. Install [Tricky Store ](https://github.com/5ec1cff/TrickyStore) module.
-2. Navigate to `/data/adb/tricky_store/target.txt`
+2. Navigate to `/data/adb/tricky_store/target.txt` using root file explorer like (Solid or MT File Manager).
 3. Add the following in target.txt
 ``` bash
 com.whatsapp!
@@ -19,8 +19,9 @@ com.whatsapp.w4b!
 4. Uninstall KernelSU manager or setup [HAML](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection#hmal---some-apps-scan-your-installed-app-list-for-root-managers--suspicious-apps-that-uses-root-you-can-setup-hide-my-app-list).
 5. Clear Play Store and Play Services data.
 6. Reboot once.
-7. Install older version of WhatsApp [this](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp/whatsapp-messenger-2-25-5-74-release/) | [or this](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp/whatsapp-messenger-2-25-3-76-release/whatsapp-messenger-2-25-3-76-android-apk-download/download/?key=6665b92d42a7f91df2abaec9bfb591a74649c8d5&forcebaseapk=true) | [ or this version of WA Business ](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp-business/whatsapp-business-2-25-4-75-release/)
-7. Try to setup WhatsApp now.😎
+7. Install older version of WhatsApp.
+- [this](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp/whatsapp-messenger-2-25-5-74-release/) | [or this](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp/whatsapp-messenger-2-25-3-76-release/whatsapp-messenger-2-25-3-76-android-apk-download/download/?key=6665b92d42a7f91df2abaec9bfb591a74649c8d5&forcebaseapk=true) | [ or this version of WA Business ](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp-business/whatsapp-business-2-25-4-75-release/)
+8. Try to setup WhatsApp now.😎
 
 > Once setup successfully you can update WhatsApp from the playstore as usual.
 
