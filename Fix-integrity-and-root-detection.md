@@ -15,10 +15,8 @@
 * Find tricky store in the modules list.
 * Flash [this ](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) module, if you don't see an action/open button on Tricky Store.
 * Tap the Action/Open button.
-* Tap the menu and select:
-   - Select All
-   - Deselect Unnecessary
-   - Set Valid Keybox
+* Tap the menu and select `Set Valid Keybox`.
+* Hit save.
 
 ### Set Security Patch Date
 * Tap the above menu again.
