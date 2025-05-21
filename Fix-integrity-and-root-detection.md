@@ -6,7 +6,7 @@
 * [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix) (PIF is dead, skip for now)
 * [Tricky Store](https://github.com/5ec1cff/TrickyStore) 
 
-### Configure PlayIntegrityFix
+### (Skip) Configure PlayIntegrityFix
 * Open Modules tab in KernelSU/Magisk manager.
 * On the PIF module, tap `Fetch pif.json` to retrieve the config file.
 
