@@ -15,8 +15,14 @@
 * Find tricky store in the modules list.
 * Flash [this ](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) module, if you don't see an action/open button on Tricky Store.
 * Tap the Action/Open button.
-* Tap the menu and select `Set Valid Keybox`.
-* Hit save.
+* Click menu
+``` bash
+1. Select All > Save
+2. Deselect Unecessary > Save
+3. Set Valid Keybox
+4. Set Security Patch > get security patch date.
+```
+* Done ✅
 
 ### Set Security Patch Date
 * Tap the above menu again.
