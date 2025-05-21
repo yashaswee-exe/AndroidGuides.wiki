@@ -67,20 +67,11 @@ Rest of you, follow the following steps:
 ### Spoofing unlocked bootloader status
 > Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
 > Helps with WhatsApp, Axis Bank etc.
-- Install [Tricky Store](https://github.com/5ec1cff/TrickyStore)
-- Use a root file browser (like MT or Solid File Manager) and give it root access.
-- Navigate to 
-/data/adb/tricky_store/target.txt
-- Edit target.txt file and paste [package names](https://play.google.com/store/apps/details?id=com.csdroid.pkg) of the app that are breaking, _followed by an exclamation mark (❗️)_
-- For example, I added the following in the target.txt file.
-``` bash
-com.sbi.lotusintouch!
-com.csam.icici.bank.imobile!
-com.microsoft.teams!
-com.axis.mobile!
-com.whatsapp!
-```
-- Save the file, clear data of the app you are trying to fix, reboot & try again.
+- Open tricky store add-on. 
+(If you don't know what that means check `Configure PlayIntegrityFix` above.)
+- Find the target app (let's say WhatsApp).
+- Make sure it's ticked, now long press on the app name and select the green tick.
+- Hit save.
 
 ***
 
