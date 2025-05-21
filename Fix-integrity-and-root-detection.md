@@ -24,12 +24,6 @@
 ```
 * Done ✅
 
-### Set Security Patch Date
-* Tap the above menu again.
-* Select Set Security Patch.
-* Tap Get Security Patch Date.
-* Then tap Save.
-
 >If you are using any custom ROMs, make sure to disable any integrity fix spoof that comes with the ROM (if any).
 
 Your integrity should be fixed now. You can check integrity using [this app](https://play.google.com/store/apps/details?id=gr.nikolasspyr.integritycheck). You should see atleast 2 ticks in the legacy tab.
