@@ -8,7 +8,7 @@
 ### Configure TrickyStore:
 * Open Modules tab in KernelSU/Magisk manager.
 * Find Tricky Store in the modules list.
-* Tap on Open button.
+* Tap on Open/Action button.
 * Click on menu
 ``` bash
 1. Select All > Save
