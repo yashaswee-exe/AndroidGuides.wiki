@@ -5,7 +5,7 @@
 * [Tricky Store](https://github.com/5ec1cff/TrickyStore)
 * [Tricky Store Add-on](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) 
 
-### Configure TrickyStore:
+### Configuring TrickyStore:
 * Open Modules tab in KernelSU/Magisk manager.
 * Find Tricky Store in the modules list.
 * Tap on Open/Action button.
