@@ -2,20 +2,14 @@
 ***
 ## Fixing Integrity 
 ### Installing required modules:
-* [ReZygisk](https://github.com/PerformanC/ReZygisk/releases) (If using KernelSU, Magisk has Zygisk by default)
-* [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix) (PIF is dead, skip for now)
-* [Tricky Store](https://github.com/5ec1cff/TrickyStore) 
+* [Tricky Store](https://github.com/5ec1cff/TrickyStore)
+* [Tricky Store Add-on](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) 
 
-### (Skip) Configure PlayIntegrityFix
+### Configure TrickyStore:
 * Open Modules tab in KernelSU/Magisk manager.
-* On the PIF module, tap `Fetch pif.json` to retrieve the config file.
-
-### Configure TrickyStore
-* Open Modules tab in KernelSU/Magisk manager.
-* Find tricky store in the modules list.
-* Flash [this ](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) module, if you don't see an action/open button on Tricky Store.
-* Tap the Action/Open button.
-* Click menu
+* Find Tricky Store in the modules list.
+* Tap on Open button.
+* Click on menu
 ``` bash
 1. Select All > Save
 2. Deselect Unecessary > Save
@@ -37,6 +31,7 @@ Your integrity should be fixed now. You can check integrity using [this app](htt
 > You MUST select the following in Denylist: `Google Play Store`, `Google Services Framework` and `Google Play Services`.
 
 ### KernelSU
+*  Install [ReZygisk](https://github.com/PerformanC/ReZygisk/releases).
 * Go to KernelSU settings and disable `Unmount modules by default`
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_753.jpg)
 
