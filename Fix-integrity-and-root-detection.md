@@ -64,7 +64,7 @@ Rest of you, follow the following steps:
 - Open tricky store add-on. 
 (If you don't know what that means check `Configure PlayIntegrityFix` above.)
 - Find the target app (let's say WhatsApp).
-- Make sure it's ticked, now long press on the app name and select the green tick.
+- Make sure it's ticked, now long press on the app name and select the green exclamation mark.
 - Hit save.
 
 ***
