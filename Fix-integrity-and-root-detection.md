@@ -62,7 +62,7 @@ Rest of you, follow the following steps:
 > Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
 > Helps with WhatsApp, Axis Bank etc.
 - Open tricky store add-on. 
-(If you don't know what that means check `Configure PlayIntegrityFix` above.)
+(If you don't know what this means check `Configure Tricky Store` steps above.)
 - Find the target app (let's say WhatsApp).
 - Make sure it's ticked, now long press on the app name and select the green exclamation mark.
 - Hit save.
