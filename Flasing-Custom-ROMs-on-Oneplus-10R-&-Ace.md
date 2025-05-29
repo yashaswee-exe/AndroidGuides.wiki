@@ -1,6 +1,6 @@
 ## Prerequisites
 ### OnePlus Ace
-> You should have latest ColorOS (and not OxygenOS).
+> You should have latest ColorOS 14(and not OxygenOS).
 
 If you have OnePlus Ace with OxygenOS installed, you need to follow the below mentioned steps before you flash the custom ROM. If you have OxygenOS 14/13, then you need to rollback to OxyegnOS 12 and switch back to ColorOS 12.
 * Download OOS12 rollback zip from [here](https://devuploads.com/chz4li9olmjw) | [Support Chat](https://t.me/OnePlus10ROfficial)
