@@ -9,15 +9,19 @@
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250402_160543_524.jpg)
 
 
-* Get the boot.img of your current custom/stock ROM.
+* Get the boot.img or init_boot.img of your current custom/stock ROM.
 
-* Patch the boot.img using KSU app by clicking on "Click to install".
+* Patch the boot.img using KSU app by clicking on "Click to install" and select the boot/init_boot.img.
 
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250402_161310_982.jpg)
 
 * Move the patched boot.img from `Downloads` folder to PC and flash the patched it from fastboot, using the following commands: <br/>
 ``` bash
-fastboot flash boot boot.img
+fastboot flash boot patched_boot.img
+```
+OR
+``` bash
+fastboot flash init_boot patched_init_boot.img
 ```
 
 * To boot back to the system:
