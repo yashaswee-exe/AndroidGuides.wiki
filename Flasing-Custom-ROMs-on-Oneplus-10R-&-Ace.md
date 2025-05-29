@@ -4,7 +4,7 @@
 
 If you have OnePlus Ace with OxygenOS installed, you need to follow the below mentioned steps before you flash the custom ROM. If you have OxygenOS 14/13, then you need to rollback to OxyegnOS 12 and switch back to ColorOS 12.
 * Download OOS12 rollback zip from [here](https://devuploads.com/chz4li9olmjw) | [Support Chat](https://t.me/OnePlus10ROfficial)
-* Once you are on OOS12, download COS12 zip from [here](https://gauss-opexcostauto-cn.allawnfs.com/remove-ba833e98d1f98b42e7e8713491e0b395/component-ota/22/04/26/fe4523b04cb8425fa808272e320cd5a6.zip) | [mirror](https://disk.yandex.ru/d/27nxrCYcPfiDbw/Rollback_2411_2423_PGKM10/PGKM10_Rollback_to_COS12.zip) and to switch to ColorOS, follow this [instructions](https://www.droidwin.com/how-to-install-indian-rom-on-chinese-oneplus-10-pro/).
+* Once you are on OOS12, download COS12 zip from [here](https://gauss-opexcostauto-cn.allawnfs.com/remove-ba833e98d1f98b42e7e8713491e0b395/component-ota/22/04/26/fe4523b04cb8425fa808272e320cd5a6.zip) | [mirror](https://disk.yandex.ru/d/27nxrCYcPfiDbw/Rollback_2411_2423_PGKM10/PGKM10_Rollback_to_COS12.zip) and to switch to ColorOS, follow these [instructions](https://www.droidwin.com/how-to-install-indian-rom-on-chinese-oneplus-10-pro/).
 * After you have installed ColorOS 12 then lock the bootloader.
 * Update to the latest ColorOS 14 and unlock bootloader again.
 * Now you have a fully working bootloader.
