@@ -58,7 +58,7 @@ fastboot reboot
 * Make sure you have removed your google account & PIN/password.
 
 #### Method #1: Via a flashing tool
-> NOTE: Skip this note if flashing a custom ROM, if reverting back to stock OS. Use the following firmware to switch.
+> If reverting back to stock OS. Use the following firmware to switch.
 > * OxygenOS: Download the latest firmware available from [Oxygen Updater ](https://play.google.com/store/apps/details?id=com.arjanvlek.oxygenupdater) app.
 > * ColorOS: Download the COS15 firmware from [this mirror link](https://disk.yandex.ru/d/27nxrCYcPfiDbw/Color%20OS%20%20PGKM10/(Color%20OS%2015)%209dc2d5c5e1c04607ac3ffb83c1f255b0.zip).
 
