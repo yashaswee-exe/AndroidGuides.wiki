@@ -11,19 +11,14 @@
 ***
 
 ## Instructions to fix WhatsApp by spoofing the bootloader unlocked status:
-1. Install [Tricky Store ](https://github.com/5ec1cff/TrickyStore) module.
-2. Navigate to `/data/adb/tricky_store/target.txt` using root file explorer like (Solid or MT File Manager).
-3. Add the following in target.txt
-``` bash
-com.whatsapp!
-com.whatsapp.w4b!
-```
-4. Uninstall KernelSU manager or setup [HAML](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection#hmal---some-apps-scan-your-installed-app-list-for-root-managers--suspicious-apps-that-uses-root-you-can-setup-hide-my-app-list).
-5. Clear Play Store and Play Services data.
-6. Reboot once.
-7. Install older [this older version of WhatsApp](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp/whatsapp-messenger-2-25-7-73-release/whatsapp-messenger-2-25-7-73-android-apk-download/?redirected=thank_you_invalid_nonce) | [ or this version of WA Business ](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp-business/whatsapp-business-2-25-4-75-release/).
+1. Install Tricky Store & Tricky Store Add-On module.
+2. Open Tricky Store Add-On module and make sure WhatsApp has a green exclamation mark tick.
+3. Uninstall KernelSU manager or setup [HAML](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection#hmal---some-apps-scan-your-installed-app-list-for-root-managers--suspicious-apps-that-uses-root-you-can-setup-hide-my-app-list).
+4. Clear Play Store and Play Services data.
+5. Reboot once.
+6. Install older [this older version of WhatsApp](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp/whatsapp-messenger-2-25-7-73-release/whatsapp-messenger-2-25-7-73-android-apk-download/?redirected=thank_you_invalid_nonce) | [ or this version of WA Business ](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp-business/whatsapp-business-2-25-4-75-release/).
 > If these versions are saying to "update WhatsApp", then try the next version from Apkmirror.
-8. Try to setup WhatsApp now.😎
+7. Try to setup WhatsApp now.😎
 
 > Once setup successfully you can update WhatsApp from the playstore as usual.
 
