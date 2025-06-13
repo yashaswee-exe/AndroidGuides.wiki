@@ -11,7 +11,7 @@
 ***
 
 ## Instructions to fix WhatsApp by spoofing the bootloader unlocked status:
-1. Install Tricky Store & Tricky Store Add-On module.
+1. Make sure you have Tricky Store & Tricky Store Add-On module.
 2. Open Tricky Store Add-On module and make sure WhatsApp has a green exclamation mark tick.
 3. Uninstall KernelSU manager or setup [HAML](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection#hmal---some-apps-scan-your-installed-app-list-for-root-managers--suspicious-apps-that-uses-root-you-can-setup-hide-my-app-list).
 4. Clear Play Store and Play Services data.
