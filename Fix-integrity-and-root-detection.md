@@ -3,7 +3,7 @@
 ## Fixing Integrity 
 ### Installing required modules:
 * [ReZygisk](https://github.com/PerformanC/ReZygisk/releases)
-* [Play Integrity Fix by chiteroman](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Chiteroman-PlayIntegrityFix_v3.3-inject.zip)
+* [Play Integrity Fix by chiteroman](https://github.com/yashaswee-exe/AndroidGuides/raw/refs/heads/main/Chiteroman-PlayIntegrityFix_v3.3-inject.zip)
 * [Tricky Store](https://github.com/5ec1cff/TrickyStore)
 * [Tricky Store Add-on](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) 
 
