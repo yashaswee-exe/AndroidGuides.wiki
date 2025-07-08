@@ -3,9 +3,9 @@
 ## Fixing Integrity 
 ### Installing required modules:
 * [ReZygisk](https://github.com/PerformanC/ReZygisk/releases)
-* [Play Integrity Fix Fork](https://github.com/EricInacio01/PlayIntegrityFix-NEXT/releases)
 * [Tricky Store](https://github.com/5ec1cff/TrickyStore)
-* [Tricky Store Add-on](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) 
+* [Tricky Store Add-on](https://github.com/KOWX712/Tricky-Addon-Update-Target-List)
+* [Play Integrity Fix Fork](https://github.com/EricInacio01/PlayIntegrityFix-NEXT/releases)
 
 
 ### Configuring PlayIntegrityFix
