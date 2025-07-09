@@ -7,13 +7,14 @@
 * [Tricky Store Add-on](https://github.com/KOWX712/Tricky-Addon-Update-Target-List)
 * [Play Integrity Fix Fork](https://github.com/EricInacio01/PlayIntegrityFix-NEXT/releases)
 
-
 ### Configuring PlayIntegrityFix
 * Open Modules tab in KernelSU/Magisk manager.
 * On the PIF module, tap Fetch pif.json to retrieve the config file.
 
+> Check integrity now, of you still don't have atleast 2 green ticks aka device integrity, follow the below Configuring TrickyStore steps.
+
 ### Configuring TrickyStore:
-> Skip this step if the PIF module is updating keybox.xml
+> Skip this step if the PIF module is updating keybox.xml already.
 * Open Modules tab in KernelSU/Magisk manager.
 * Find Tricky Store in the modules list.
 * Tap on Open/Action button.
