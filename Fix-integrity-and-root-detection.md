@@ -13,6 +13,7 @@
 * On the PIF module, tap Fetch pif.json to retrieve the config file.
 
 ### Configuring TrickyStore:
+> Skip this step if the PIF module is updating keybox.xml
 * Open Modules tab in KernelSU/Magisk manager.
 * Find Tricky Store in the modules list.
 * Tap on Open/Action button.
