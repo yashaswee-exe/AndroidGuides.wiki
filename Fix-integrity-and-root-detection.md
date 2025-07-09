@@ -11,7 +11,7 @@
 * Open Modules tab in KernelSU/Magisk manager.
 * On the PIF module, tap Fetch pif.json to retrieve the config file.
 
-> Check integrity now, of you still don't have atleast 2 green ticks aka device integrity, follow the below Configuring TrickyStore steps.
+> Check integrity now, if you still don't have atleast 2 green ticks aka device integrity, follow the below Configuring TrickyStore steps.
 
 ### Configuring TrickyStore:
 > Skip this step if the PIF module is updating keybox.xml already.
