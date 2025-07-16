@@ -50,14 +50,14 @@ Your integrity should be fixed now. You can check integrity using [this app](htt
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_404.jpg)
 
 ## IF APPS ARE STILL DETECTING ROOT/CRASHING
-### HideMyAppList 
-> Some apps scan your installed app list for root managers & "suspicious" apps that uses root, you can setup Hide My App List:
+### Hide your root manager & other root related apps 
+Some apps scan your installed app list for root managers & "suspicious" apps that uses root, you can setup Hide My App List:
 
 > If using Magisk, you can skip this step and instead from Magisk settings use `Hide the Magisk App` option, choose any unrelated name.
 
-> If you are using OxygenOS/ColorOS/RealmeUI, add KernelSU Manager in "Hide Apps" and this should hide it from all other apps.
+> If you are using OxygenOS/ColorOS/RealmeUI or latest version of NothingOS, add KernelSU Manager/other root related apps into "Hide Apps" (search in phone settings) and doing this should hide it from all other apps.
 
-Rest of you, follow the following steps:
+Rest of you, follow the following steps to setup HideMyAppList LsPosed Module:
 1. Install [LsPosed](https://github.com/JingMatrix/LSPosed/releases).
 2. Install & enable [Hide My App List](https://github.com/pumPCin/HMAL) in LSPosed and setup a [blacklist template](https://github.com/mModule/guide_hma/blob/master/BlackList.md) including apps such as root manager, LSPosed modules, Shizuku etc that might get flagged by banking/payments app.
 3. Go to HMAL > App manage > Select iMobile & other banking/payment app one by one > Enable Hide and select the template created in the previous step.
@@ -68,7 +68,7 @@ Rest of you, follow the following steps:
 
 
 ### Spoofing unlocked bootloader status
-> Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
+Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
 > Helps with WhatsApp, Axis Bank etc.
 - Open tricky store add-on. 
 (If you don't know what this means check `Configure Tricky Store` steps above.)
@@ -83,7 +83,7 @@ Rest of you, follow the following steps:
 
 ***
 
-### ProtectaAi
+### ProtectaAi 
 > To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
 
 ***
