@@ -7,10 +7,10 @@
 
 ## Getting started
 * Download super flasher: [Oneplus 13R](https://roms.danielspringer.at/index.php?dir=Oneplus+13R%2FSuper+Flashers) | [Ace5](https://roms.danielspringer.at/index.php?dir=Oneplus+Ace+5%2FSuper+Flashers)
-* If your device is not getting detected, update drivers.
+* At any point if it's saying "waiting for devices", you need to update your drivers.
 
 ## Lets start
-1. Extract the zip file from the super flasher zip. 
+1. Extract the super flasher zip. 
 
 2. Reboot your phone into Fastboot mode:
 ```bash
