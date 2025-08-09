@@ -10,29 +10,29 @@
 * If your device is not getting detected, update drivers.
 
 ## Lets start
-> 1. Extract the zip file from the super flasher zip. 
+1. Extract the zip file from the super flasher zip. 
 
-> 2. Reboot your phone into Fastboot mode:
+2. Reboot your phone into Fastboot mode:
 ```bash
 fastboot reboot bootloader
 ```
-> 3. Run the bat file Super_Flasher13R.bat
+3. Run the bat file Super_Flasher13R.bat
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250809_155832_881.jpg)
 
-> 4. When Prompted select "English" as the language on phone, do not press any button after that.
+4. When Prompted select "English" as the language on phone, do not press any button after that.
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-154127-display-18.png)
 
-> 5. Hit enter on the terminal screen to continue flashing and wait for the flasher to finish installation.
+5. Hit enter on the terminal screen to continue flashing and wait for the flasher to finish installation.
 
-> 6. Select "Format" when prompted to format the device
+6. Select "Format" when prompted to format the device
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-154643-display-18.png)
 
-> 7. Reboot the device.
+7. Reboot the device.
 
-> [OPTIONAL] Lock bootloader if required.
+8. [OPTIONAL] Lock bootloader if required.
 ```bash
 fastboot flashing lock
 ```
