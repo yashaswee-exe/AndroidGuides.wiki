@@ -17,13 +17,19 @@
 fastboot reboot bootloader
 ```
 > Run the bat file Super_Flasher13R.bat
+
+Something like this
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-153608-display-18.png)
 
 > When Prompted select "English" as the language on phone, do not press any button after that.
 
-> Press enter on the terminal screen and wait for the flasher to finish installation
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-154127-display-18.png)
+
+> Press enter on the terminal screen to continue flashing and wait for the flasher to finish installation.
 
 > Select format when prompted to format the device
+
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-154643-display-18.png)
 
 > Reboot the device.
 
