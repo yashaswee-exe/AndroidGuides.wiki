@@ -30,7 +30,7 @@ fastboot reboot bootloader
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-154643-display-18.png)
 
-7. Reboot the device.
+7. Wait for the flasher to do it's job, and your phone should reboot on its own.
 
 8. [OPTIONAL] Lock bootloader if required.
 ```bash
