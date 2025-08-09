@@ -18,8 +18,7 @@ fastboot reboot bootloader
 ```
 > 3. Run the bat file Super_Flasher13R.bat
 
-Something like this
-![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-153608-display-18.png)
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250809_155832_881.jpg)
 
 > 4. When Prompted select "English" as the language on phone, do not press any button after that.
 
