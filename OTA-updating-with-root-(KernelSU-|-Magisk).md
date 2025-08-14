@@ -12,10 +12,10 @@
 ## Let's start
 	1. Make sure all the modules are disabled from the root manager.
 	2. Download the FULL OTA update.zip
-		a. Either via phone's built updater. (You shgould see full update size here by default, approx 5-6GB)
+		a. Either via phone's built updater. (You should see full update size here by default, approx 5-6GB)
 		b. Or downloading the *full* update using Oxygen Updater or direct download links.
-	3. Download and Install or select the manually downloaded zip Local Install option, based on how to are updating, until you see an Restart option. 
-	4. DO NOT HIT RESTART.
+	3. Download and Install or select the manually downloaded zip Local Install option (based on how you are updating).
+	4. You should see a Restart button. DO NOT HIT RESTART.
 	5. Go to your root manager:
 		a. Install
 		b. Install to inactive slot (after OTA update)
