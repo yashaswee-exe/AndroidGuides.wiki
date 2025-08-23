@@ -5,30 +5,21 @@
 
 ## Prerequisites:
 - Root.
-- Atleast device Integrity. If not, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
-- Uninstall KernelSU manager for this process OR [HMAL](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection#hmal---some-apps-scan-your-installed-app-list-for-root-managers--suspicious-apps-that-uses-root-you-can-setup-hide-my-app-list) to hide KernelSU Manager. If using Magisk, change Magisk Manager package name from Magisk settings.
+- Atleast device integrity.
+- Root manager hidden.
+- Unlocked bootloader status spoofed.
+
+If not, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
 
 ***
 
-## Instructions to fix WhatsApp by spoofing the bootloader unlocked status:
-1. Make sure you have Tricky Store & Tricky Store Add-On module.
-2. Open Tricky Store Add-On module and make sure WhatsApp has a green exclamation mark tick.
-3. Uninstall KernelSU manager or setup [HAML](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection#hmal---some-apps-scan-your-installed-app-list-for-root-managers--suspicious-apps-that-uses-root-you-can-setup-hide-my-app-list).
-4. Clear Play Store and Play Services data.
-5. Reboot once.
-6. Install [this older version of WhatsApp](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp/whatsapp-messenger-2-25-16-82-release/) | [ or this version of WA Business ](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp-business/whatsapp-business-2-25-4-75-release/).
+## Let's start
+1. Make sure you have done all the things mentioned above.
+2. Clear Play Store and Play Services data.
+3. Reboot once.
+4. Uninstall your current WhatsApp.
+5. Install [this older version of WhatsApp](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp/whatsapp-messenger-2-25-16-82-release/) | [ or this version of WA Business ](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp-business/whatsapp-business-2-25-4-75-release/).
 > If these versions are saying to "update WhatsApp", then try the next version from Apkmirror.
-7. Try to setup WhatsApp now.😎
+6. Try to setup WhatsApp now.😎
 
 > Once setup successfully you can update WhatsApp from the playstore as usual.
-
-
-***
-
-
-``` bash
-Other versions working after spoofing bootloader unlocked status:
-WhatsApp: [2.25.1.xx, 2.25.2.xx, 2.25.3.xx, 2.25.4.xx, 2.25.5.xx, 2.25.6.xx]
-
-Business: [2.25.1.xx, 2.25.2.xx, 2.25.3.xx, 2.25.4.xx, 2.25.5.xx, 2.25.6.xx]
-```
