@@ -16,7 +16,7 @@
 3. Uninstall KernelSU manager or setup [HAML](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection#hmal---some-apps-scan-your-installed-app-list-for-root-managers--suspicious-apps-that-uses-root-you-can-setup-hide-my-app-list).
 4. Clear Play Store and Play Services data.
 5. Reboot once.
-6. Install older [this older version of WhatsApp](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp/whatsapp-messenger-2-25-7-73-release/whatsapp-messenger-2-25-7-73-android-apk-download/?redirected=thank_you_invalid_nonce) | [ or this version of WA Business ](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp-business/whatsapp-business-2-25-4-75-release/).
+6. Install older [this older version of WhatsApp](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp/whatsapp-messenger-2-25-16-82-release/) | [ or this version of WA Business ](https://www.apkmirror.com/apk/whatsapp-inc/whatsapp-business/whatsapp-business-2-25-4-75-release/).
 > If these versions are saying to "update WhatsApp", then try the next version from Apkmirror.
 7. Try to setup WhatsApp now.😎
 
