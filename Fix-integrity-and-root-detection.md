@@ -1,6 +1,6 @@
 
 ***
-## Fixing Integrity 
+## FIXING INTEGRITY
 ### Installing required modules:
 * [ReZygisk](https://github.com/PerformanC/ReZygisk/releases)
 * [Tricky Store](https://github.com/5ec1cff/TrickyStore)
@@ -31,7 +31,7 @@
 
 Your integrity should be fixed now. You can check integrity using [this app](https://play.google.com/store/apps/details?id=gr.nikolasspyr.integritycheck).
 
-## Hiding root detection:
+## HIDING ROOT DETECTIONS
 ### Magisk
 * Go to Magisk settings.
 * Enable Denylist.
@@ -63,9 +63,7 @@ Rest of you, follow the following steps to setup HideMyAppList LsPosed Module:
 3. Go to HMAL > App manage > Select iMobile & other banking/payment app one by one > Enable Hide and select the template created in the previous step.
 4. Clear data of the apps that are failing, reboot, and try to setup again.
 
-
 ***
-
 
 ### Spoofing unlocked bootloader status
 Some apps also looks for unlocked bootloader status, adding apps in target.txt helps with this.
@@ -78,8 +76,21 @@ Some apps also looks for unlocked bootloader status, adding apps in target.txt h
 
 ***
 
-### If you are unable to setup WhatsApp, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-WhatsApp-after-root-or-unlocking-bootloader).
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/12bedfb5eb2427fff7bf5.jpg)
+### Changing device id
+> Many apps ban the device id as soon as root/modifications are detected
+So, even after doing all the steps described above the app is not working you can try changing the device id.
+Use this module: https://github.com/sidex15/deviceidchanger
+
+***
+
+### IAmNotADeveloper Lsposed Module
+> If apps are giving you warnings/errors about developer options, USB debugging mode or wireless debugging mode.
+> NOTE: Only use this if you are absolutely not able to access the app with developer options enabled or else skip it.
+
+- Install [LsPosed](https://github.com/JingMatrix/LSPosed/releases).
+- Install [IAmNotADeveloper](https://github.com/Xposed-Modules-Repo/xyz.xfqlittlefan.notdeveloper) Lsposed module.
+- Go to LsPosed > IAmNotADeveloper  > Select the apps that are giving you such warnings.
+- Force stop the target apps and viola.
 
 ***
 
@@ -88,14 +99,7 @@ Some apps also looks for unlocked bootloader status, adding apps in target.txt h
 
 ***
 
-### IAmNotADeveloper
-> If apps are giving you warnings/errors about developer options, USB debugging mode or wireless debugging mode.
-
-> NOTE: Only use this if you are seeing above mentioned warning/error or else skip it.
-
-- Install [LsPosed](https://github.com/JingMatrix/LSPosed/releases).
-- Install [IAmNotADeveloper](https://github.com/Xposed-Modules-Repo/xyz.xfqlittlefan.notdeveloper) Lsposed module.
-- Go to LsPosed > IAmNotADeveloper  > Select the apps that are giving you such warnings.
-- Force stop the target apps and viola.
+### If you are unable to setup WhatsApp, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-WhatsApp-after-root-or-unlocking-bootloader).
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/12bedfb5eb2427fff7bf5.jpg)
 
 ***
