@@ -83,7 +83,7 @@ Some apps also looks for unlocked bootloader status, adding apps in target.txt h
 
 ***
 
-### ProtectaAi 
+### [Outdated] ProtectaAi 
 > To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
 
 ***
