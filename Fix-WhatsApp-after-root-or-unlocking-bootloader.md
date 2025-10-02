@@ -7,7 +7,7 @@
 - Root.
 - Atleast device integrity.
 - Root manager hidden.
-- Unlocked bootloader status spoofed.
+- Unlocked bootloader status spoofed for Whatsapp.
 
 If not, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
 
