@@ -4,8 +4,7 @@
 ### Installing required modules:
 * [ReZygisk](https://github.com/PerformanC/ReZygisk/releases)
 * [Tricky Store](https://github.com/5ec1cff/TrickyStore)
-* [Tricky Store Add-on](https://github.com/KOWX712/Tricky-Addon-Update-Target-List)
-* [Play Integrity Fix Fork](https://github.com/EricInacio01/PlayIntegrityFix-NEXT/releases)
+* [Tricky Store Add-on](https://github.com/KOWX712/PlayIntegrityFix/releases)
 
 ### Configuring PlayIntegrityFix
 * Open Modules tab in KernelSU/Magisk manager.
