@@ -1,4 +1,4 @@
-# HIDING ROOT DETECTIONS
+
 ## Magisk
 * Go to Magisk settings.
 * Enable Denylist.
