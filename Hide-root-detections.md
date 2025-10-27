@@ -35,8 +35,7 @@ Rest of you, follow the following steps to setup HideMyAppList LsPosed Module:
 ## Spoofing unlocked bootloader status
 Some apps also look for unlocked bootloader status; adding apps in target.txt helps with this.
 > Helps with WhatsApp, Axis Bank, etc.
-- Open tricky store add-on. 
-(If you don't know what this means, check `the Configure Tricky Store` steps above.)
+- Install and open [tricky store add-on](https://github.com/KOWX712/Tricky-Addon-Update-Target-List/releases). 
 - Find the target app (let's say WhatsApp).
 - Make sure it's ticked, now long-press on the app name and select the green exclamation mark.
 - Hit save.
