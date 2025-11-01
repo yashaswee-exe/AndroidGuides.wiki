@@ -60,12 +60,15 @@ Use this module: https://github.com/sidex15/deviceidchanger
 
 ***
 
+## Other app specific issues 
+### WhatsApp 
+If you are unable to setup WhatsApp, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-WhatsApp-after-root-or-unlocking-bootloader).
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/12bedfb5eb2427fff7bf5.jpg)
+
+### Rail One / IRCTC
+Make sure you have done all the above steps and then add `*.appsec.cris.org.in/` to your dns filter
+
 ## [Outdated] ProtectaAi 
 > To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
-
-***
-
-## If you are unable to setup WhatsApp, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-WhatsApp-after-root-or-unlocking-bootloader).
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/12bedfb5eb2427fff7bf5.jpg)
 
 ***
