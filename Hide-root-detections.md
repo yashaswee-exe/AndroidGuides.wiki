@@ -1,11 +1,11 @@
-
-## Magisk
+## 1. Add apps to Denylist:
+### Magisk
 * Go to Magisk settings.
 * Enable Denylist.
 * Add affected apps to the Denylist.
 > You MUST select the following in Denylist: `Google Play Store`, `Google Services Framework` and `Google Play Services`.
 
-## KernelSU
+### KernelSU
 *  Install [ReZygisk](https://github.com/PerformanC/ReZygisk/releases).
 * Go to KernelSU settings and disable `Unmount modules by default`
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_753.jpg)
@@ -16,8 +16,9 @@
 * `Skip this if using ReZygisk, but if using Zygisk Next` Go to Zygisk Next and enable `Enfore Denylist`
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_404.jpg)
 
-# IF APPS ARE STILL DETECTING ROOT/CRASHING
-## Hide your root manager & other root related apps 
+***
+
+## 2. Hide your root manager & other root related apps:
 Some apps scan your installed app list for root managers & "suspicious" apps that uses root, you can setup Hide My App List:
 
 > If using Magisk, you can skip this step and instead, from Magisk settings, use `Hide the Magisk App` option, choose any unrelated name.
@@ -32,7 +33,7 @@ Rest of you, follow the following steps to setup HideMyAppList LsPosed Module:
 
 ***
 
-## Spoofing unlocked bootloader status
+## 3. Spoofing unlocked bootloader status:
 Some apps also look for unlocked bootloader status; adding apps in target.txt helps with this.
 > Helps with WhatsApp, Axis Bank, etc.
 - Install and open [tricky store add-on](https://github.com/KOWX712/Tricky-Addon-Update-Target-List/releases). 
@@ -42,14 +43,7 @@ Some apps also look for unlocked bootloader status; adding apps in target.txt he
 
 ***
 
-## Changing device ID
-> Many apps ban the device ID as soon as root/modifications are detected
-So, even after doing all the steps described above, the app is not working. You can try changing the device ID.
-Use this module: https://github.com/sidex15/deviceidchanger
-
-***
-
-## IAmNotADeveloper Lsposed Module
+## 4. IAmNotADeveloper Lsposed Module
 > If apps are giving you warnings/errors about developer options, USB debugging mode, or wireless debugging mode.
 > NOTE: Only use this if you are absolutely not able to access the app with developer options enabled, or else skip it.
 
@@ -60,13 +54,22 @@ Use this module: https://github.com/sidex15/deviceidchanger
 
 ***
 
-## Other app specific issues 
+## 5. Changing device ID:
+> Many apps ban the device ID as soon as root/modifications are detected
+So, even after doing all the steps described above, the app is not working. You can try changing the device ID.
+Use this module: https://github.com/sidex15/deviceidchanger
+
+***
+
+## 6. Other app specific issues detections:
 ### WhatsApp 
 If you are unable to setup WhatsApp, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-WhatsApp-after-root-or-unlocking-bootloader).
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/12bedfb5eb2427fff7bf5.jpg)
 
 ### Rail One / IRCTC
 Make sure you have done all the above steps and then add `*.appsec.cris.org.in/` to your dns filter
+
+***
 
 ## [Outdated] ProtectaAi 
 > To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
