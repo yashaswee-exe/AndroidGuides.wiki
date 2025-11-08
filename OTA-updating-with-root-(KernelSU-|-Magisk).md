@@ -13,9 +13,9 @@
 Here's how to do it:
 1. First off, make sure your root manager has all its modules disabled.
 
-2. Next, you need to grab the FULL OTA update.zip file.
-(a) You can do this right through your phone's built-in updater. You should see the full update size there, probably around 5-6GB.
-(b) Or, you can download the whole update using an app like Oxygen Updater or by finding direct download links.
+2. 
+(a) If updating via phone's settings: You should see the full update size there, probably around 5-6GB+
+(b) Or, you can download the full ota update zip using an app like Oxygen Updater or by finding direct download links.
 
 3. Once you have it, either install it directly or choose the "Local Install" option if you downloaded the zip manually (depends on how you're updating).
 
