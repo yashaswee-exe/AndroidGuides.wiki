@@ -34,3 +34,5 @@ Your integrity should be fixed now. You can check integrity using [this app](htt
 ***
 
 ### Follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Hide-root-detections) to hide root detections/ modifications.
+
+***
