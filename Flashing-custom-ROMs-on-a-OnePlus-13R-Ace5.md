@@ -39,7 +39,7 @@
 * fastboot update -w <drag-&-drop-rom.zip>
 5. The phone should reboot into the OS when the installation is done.
 
-## OTA updating/ Dirty flashing:
+## ⚙️ OTA updating/ Dirty flashing:
 > If the custom ROM supports local install, you can do that from Settings > System Update > local install.
 
 If not,
