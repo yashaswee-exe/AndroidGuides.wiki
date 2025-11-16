@@ -1,5 +1,5 @@
 ## Prerequisites 
-1. Backup all your data to any external source.
+1. Backup all your data to any external source. 🚨 All your data will be wiped.
 2. If you are coming from OOS/COS you need to use regional/super flasher (here) to flash oos/cos on both slots. If you are not comfortable with this, local install the current firmware version.
 3. Download the custom rom.zip.
 4. Dump the zip to get the individual img files, if not already provided by the developer.
@@ -24,15 +24,16 @@
 10. After Installation Complete, Reboot to System.
 
 ## Fastboot Builds
-1. Download the fastboot ROM zip
+### Fresh install/ Clean flashing:
+1. Download the fastboot ROM zip.
 2. Reboot into fastboot (NOT fastbootd)
-3. Flash the following images from the fastboot update zip:
+3. Get the boot, init_boot, vendor_boot and recovery.img (& super_empty for Ace5 users) from the dumped img files and flash:
 * fastboot flash boot boot.img
 * fastboot flash vendor_boot vendor_boot.img
 * fastboot flash init_boot init_boot.img
 * fastboot flash recovery recovery.img
 * fastboot flash super_empty super_empty.img (Ace5 only)
-4. Flash the ROM (THIS WILL WIPE USER DATA):
+4. Flash the ROM zip (THIS WILL WIPE USER DATA):
 * fastboot update -w <package name>.zip
 5. The phone should reboot into the OS when the installation is done.
 
@@ -45,4 +46,6 @@ If not,
 3. Open command prompt & sideload rom using command
 *adb sideload <drag-&-drop-rom.zip>
 4. Reboot.
+
+***
 
