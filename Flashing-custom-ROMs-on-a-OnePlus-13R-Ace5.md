@@ -1,10 +1,10 @@
 ## Prerequisites 
-1. Backup all your data to any external source. 🚨 All your data will be wiped.
+1. 🚨 Backup all your data to any external source. All your data will be wiped.
 2. If you are coming from OOS/COS you need to use regional/super flasher (here) to flash oos/cos on both slots. If you are not comfortable with this, local install the current firmware version.
 3. Download the custom rom.zip.
 4. Dump the zip to get the individual img files, if not already provided by the developer.
 
-## Recovery Builds
+## ⚠️ Recovery Builds
 ### Fresh install/ Clean flashing:
 1. Get the boot, init_boot, vendor_boot and recovery.img (& super_empty for Ace5 users) from the dumped img files.
 2. Connect to PC.
@@ -23,7 +23,7 @@
 9. Select Wipe Data/factory Reset & Confirm
 10. After Installation Complete, Reboot to System.
 
-## Fastboot Builds
+## ⚠️ Fastboot Builds
 ### Fresh install/ Clean flashing:
 1. Download the fastboot ROM zip.
 2. Reboot into fastboot (NOT fastbootd)
