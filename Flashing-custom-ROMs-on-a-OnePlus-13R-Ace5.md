@@ -33,7 +33,7 @@
 * fastboot flash init_boot init_boot.img
 * fastboot flash recovery recovery.img
 * fastboot flash super_empty super_empty.img (Ace5 only)
-4. Flash the ROM zip (THIS WILL WIPE USER DATA):
+4. Flash the ROM using:
 * fastboot update -w <drag-&-drop-rom.zip>
 5. The phone should reboot into the OS when the installation is done.
 
@@ -48,4 +48,3 @@ If not,
 4. Reboot.
 
 ***
-
