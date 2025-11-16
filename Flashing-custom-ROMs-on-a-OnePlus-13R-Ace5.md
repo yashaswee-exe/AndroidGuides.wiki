@@ -1,5 +1,7 @@
-## Prerequisites 
-1. 🚨 Backup all your data to any external source. All your data will be wiped.
+## Prerequisites
+> I or the ROM developers are not responsible if you brick your device. You are solely responsible. ✌️
+
+1. 🚨 Backup all your data to an external source. All your data will be wiped.
 2. If you are coming from OOS/COS you need to use regional/super flasher (here) to flash oos/cos on both slots. If you are not comfortable with this, local install the current firmware version.
 3. Download the custom rom.zip.
 4. Dump the zip to get the individual img files, if not already provided by the developer.
