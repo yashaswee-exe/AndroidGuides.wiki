@@ -4,9 +4,7 @@
 3. Download the custom rom.zip.
 4. Dump the zip to get the individual img files, if not already provided by the developer.
 
-<details>
-<summary> Recovery Builds </summary>
-
+## Recovery Builds
 ### Fresh install/ Clean flashing:
 1. Get the boot, init_boot, vendor_boot and recovery.img (& super_empty for Ace5 users) from the dumped img files.
 2. Connect to PC.
@@ -23,9 +21,7 @@
 7. Select 'apply Update' From Adb
 8. adb sideload <drag-&-drop-rom.zip>
 9. Select Wipe Data/factory Reset & Confirm
-10. After Installation Complete, Reboot System
-</details>
-
+10. After Installation Complete, Reboot to System.
 
 ## Fastboot Builds
 1. Download the fastboot ROM zip
