@@ -44,8 +44,8 @@ Some apps also look for unlocked bootloader status; adding apps in target.txt he
 ***
 
 ## 4. IAmNotADeveloper Lsposed Module
-> If apps are giving you warnings/errors about developer options, USB debugging mode, or wireless debugging mode.
-> NOTE: Only use this if you are absolutely not able to access the app with developer options enabled, or else skip it.
+If apps are giving you warnings/errors about developer options, USB debugging mode, or wireless debugging mode.
+> ⚠️ Only use this if you are absolutely not able to access the app with developer options enabled, or else skip it.
 
 - Install [LsPosed](https://github.com/JingMatrix/LSPosed/releases).
 - Install [IAmNotADeveloper](https://github.com/Xposed-Modules-Repo/xyz.xfqlittlefan.notdeveloper) Lsposed module.
