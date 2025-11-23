@@ -9,9 +9,9 @@
 
 ## ⚠️ Recovery Builds
 ### Fresh install/ Clean flashing:
-1. Get the boot, init_boot, vendor_boot and recovery.img (& super_empty for Ace5 users) from the dumped img files.
+1. Get the boot, init_boot, vendor_boot and recovery.img (& super_empty for Ace5 users - [here](https://sourceforge.net/projects/giulia/files/images/super_empty.img/download)) from the dumped img files.
 2. Connect to PC.
-3. Reboot to Fastboot - Press Both Power_button_key +Vol_down_key
+3. Reboot to Fastboot - Press Both Power_button_key + Vol_down_key
 4. Flash the following partitions one by one:
 * >fastboot flash boot boot.img
 * >fastboot flash vendor_boot vendor_boot.img
@@ -30,7 +30,7 @@
 ### Fresh install/ Clean flashing:
 1. Download the fastboot ROM zip.
 2. Reboot into fastboot (NOT fastbootd)
-3. Get the boot, init_boot, vendor_boot and recovery.img (& super_empty for Ace5 users) from the dumped img files and flash:
+3. Get the boot, init_boot, vendor_boot and recovery.img (& super_empty for Ace5 users - [here](https://sourceforge.net/projects/giulia/files/images/super_empty.img/download)) from the dumped img files and flash:
 * >fastboot flash boot boot.img
 * >fastboot flash vendor_boot vendor_boot.img
 * >fastboot flash init_boot init_boot.img
