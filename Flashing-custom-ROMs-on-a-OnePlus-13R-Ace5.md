@@ -13,16 +13,16 @@
 2. Connect to PC.
 3. Reboot to Fastboot - Press Both Power_button_key +Vol_down_key
 4. Flash the following partitions one by one:
-* fastboot flash boot boot.img
-* fastboot flash vendor_boot vendor_boot.img
-* fastboot flash init_boot init_boot.img
-* fastboot flash recovery recovery.img
-* fastboot flash super_empty super_empty.img (Ace5 only)
+* >fastboot flash boot boot.img
+* >fastboot flash vendor_boot vendor_boot.img
+* >fastboot flash init_boot init_boot.img
+* >fastboot flash recovery recovery.img
+* >fastboot flash super_empty super_empty.img (Ace5 only)
 
 5. Reboot to recovery using "fastboot reboot recovery"
 6. Select Wipe Data/factory Reset & Confirm
 7. Select 'apply Update' From Adb
-8. adb sideload <drag-&-drop-rom.zip>
+8. >adb sideload <drag-&-drop-rom.zip>
 9. Select Wipe Data/factory Reset & Confirm
 10. After Installation Complete, Reboot to System.
 
@@ -31,13 +31,13 @@
 1. Download the fastboot ROM zip.
 2. Reboot into fastboot (NOT fastbootd)
 3. Get the boot, init_boot, vendor_boot and recovery.img (& super_empty for Ace5 users) from the dumped img files and flash:
-* fastboot flash boot boot.img
-* fastboot flash vendor_boot vendor_boot.img
-* fastboot flash init_boot init_boot.img
-* fastboot flash recovery recovery.img
-* fastboot flash super_empty super_empty.img (Ace5 only)
+* >fastboot flash boot boot.img
+* >fastboot flash vendor_boot vendor_boot.img
+* >fastboot flash init_boot init_boot.img
+* >fastboot flash recovery recovery.img
+* >fastboot flash super_empty super_empty.img (Ace5 only)
 4. Flash the ROM using:
-* fastboot update -w <drag-&-drop-rom.zip>
+* >fastboot update -w <drag-&-drop-rom.zip>
 5. The phone should reboot into the OS when the installation is done.
 
 ## ⚙️ OTA updating/ Dirty flashing:
@@ -46,8 +46,8 @@
 If not,
 1. Reboot to recovery
 2. Apply update > Apply from ADB
-3. Open command prompt & sideload rom using command
-*adb sideload <drag-&-drop-rom.zip>
+3. Open command prompt & sideload rom using command <br/>
+* >adb sideload <drag-&-drop-rom.zip>
 4. Reboot.
 
 ***
