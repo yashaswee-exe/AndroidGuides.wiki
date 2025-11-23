@@ -17,7 +17,7 @@
 * >fastboot flash vendor_boot vendor_boot.img
 * >fastboot flash init_boot init_boot.img
 * >fastboot flash recovery recovery.img
-* >fastboot flash super_empty super_empty.img (Ace5 only)
+* >fastboot wipe-super super_empty.img
 
 5. Reboot to recovery using "fastboot reboot recovery"
 6. Select Wipe Data/factory Reset & Confirm
@@ -35,7 +35,7 @@
 * >fastboot flash vendor_boot vendor_boot.img
 * >fastboot flash init_boot init_boot.img
 * >fastboot flash recovery recovery.img
-* >fastboot flash super_empty super_empty.img (Ace5 only)
+* >fastboot wipe-super super_empty.img
 4. Flash the ROM using:
 * >fastboot update -w <drag-&-drop-rom.zip>
 5. The phone should reboot into the OS when the installation is done.
