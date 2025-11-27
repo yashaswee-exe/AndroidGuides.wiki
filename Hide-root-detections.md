@@ -69,9 +69,8 @@ If you are unable to setup WhatsApp, follow [this guide](https://github.com/yash
 ### Rail One / IRCTC
 Make sure you have done all the above steps and then add `*.appsec.cris.org.in/` to your dns filter
 
-***
-
-## [Outdated] ProtectaAi 
-> To fix root detection on KotakNEO, iPartner Pro, ICICI iMobile App follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:)
+### KotakNEO, iPartner Pro, ICICI iMobile App
+Follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:).
+> Might be outdated now, but you can try.
 
 ***
