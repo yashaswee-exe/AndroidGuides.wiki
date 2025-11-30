@@ -6,6 +6,7 @@
 3. Download the custom rom.zip.
 4. Dump the zip to get the individual img files, if not already provided by the developer.
 * >If it's a fastboot ROM, you can just extract the zip and get the img files directly but if it's a recovery ROM you need to extract the zip and dump the payload.bin > [follow this guide](https://xdaforums.com/t/guide-how-to-extract-img-boot-img-etc-from-payload-bin-using-payload-dumper-go.4468781/).
+5. Make sure you are using the [latest platform tools](https://developer.android.com/tools/releases/platform-tools) for running adb/fastboot commands.
 
 ## ⚠️ Recovery Builds
 ### Fresh install/ Clean flashing:
