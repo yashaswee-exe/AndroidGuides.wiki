@@ -2,7 +2,7 @@
 > I or the ROM developers are not responsible if you brick your device. You are solely responsible. ✌️
 
 1. Backup all your data to an external source. All your data will be wiped.
-2. If you are coming from OOS/COS you need to use regional/super flasher (here) to flash oos/cos on both slots. If you are not comfortable with this, local install the current firmware version.
+2. If you are coming from OOS/COS you need to use regional/super flasher [here](https://github.com/yashaswee-exe/AndroidGuides/wiki/SuperFlasher-script-for-OP13R-%7C-Ace5) to flash oos/cos on both slots. If you are not comfortable with this, local install the current firmware version.
 3. Download the custom rom.zip.
 4. Dump the zip to get the individual img files, if not already provided by the developer.
 * >If it's a fastboot ROM, you can just extract the zip and get the img files directly but if it's a recovery ROM you need to extract the zip and dump the payload.bin > [follow this guide](https://xdaforums.com/t/guide-how-to-extract-img-boot-img-etc-from-payload-bin-using-payload-dumper-go.4468781/).
