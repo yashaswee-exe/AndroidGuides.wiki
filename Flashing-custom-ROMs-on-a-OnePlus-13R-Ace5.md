@@ -67,6 +67,15 @@ fastboot update -w <drag-&-drop-rom.zip>
 ```
 5. The phone should reboot into the OS when the installation is done.
 
+#### Troubleshooting:
+1. If You Get A Fastboot Flash Error:
+Try the fastboot update again.
+
+2. IF YOU GET A FASTBOOT FLASH ERROR AND A BLACK SCREEN:
+* Unplug your phone.
+* Hold the power button + volume UP + volume DOWN for ~20 seconds, until your phone reboots into fastboot
+* Try the fastboot update once again.
+
 ## ⚙️ OTA updating/ Dirty flashing:
 > If the custom ROM supports local install, you can do that from Settings > System Update > local install.
 
