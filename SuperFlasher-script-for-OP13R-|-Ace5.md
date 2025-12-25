@@ -7,7 +7,7 @@
 
 ## Getting started
 * Download super flasher: [Oneplus 13R](https://roms.danielspringer.at/index.php?dir=Oneplus+13R%2FSuper+Flashers) | [Ace5](https://roms.danielspringer.at/index.php?dir=Oneplus+Ace+5%2FSuper+Flashers)
-* If you want to switch ColorOS to OxygenOS on Ace 5 download [this super flasher] instead.(https://roms.danielspringer.at/index.php?dir=Oneplus+Ace+5%2FOxygenOS%2FSuper+Flashers)
+* If you want to switch ColorOS to OxygenOS on Ace 5 download [this super flasher](https://roms.danielspringer.at/index.php?dir=Oneplus+Ace+5%2FOxygenOS%2FSuper+Flashers) instead.
 * At any point if it's saying "waiting for devices", you need to update your drivers.
 
 ## Lets start
