@@ -15,7 +15,7 @@
 
 2. Reboot your phone into Fastboot mode:
 ```bash
-fastboot reboot bootloader
+adb reboot bootloader
 ```
 3. Run the bat file Super_Flasher13R.bat
 
