@@ -33,6 +33,7 @@ adb devices
 ``` bash
 adb reboot bootloader
 ```
+
 6. Run the below command to check if your device is getting detected in fastboot mode or not.
 ``` bash
 fastboot devices
@@ -62,38 +63,39 @@ fastboot reboot
 > * OxygenOS: Download the latest firmware available from [Oxygen Updater ](https://play.google.com/store/apps/details?id=com.arjanvlek.oxygenupdater) app.
 > * ColorOS: Download the COS15 firmware from [this mirror link](https://disk.yandex.ru/d/27nxrCYcPfiDbw/Color%20OS%20%20PGKM10/(Color%20OS%2015)%209dc2d5c5e1c04607ac3ffb83c1f255b0.zip).
 
+* Download and set up the flashing tool from [here](https://t.me/gt3neo5hub/521/358384) OR [here](https://devuploads.com/zwmrmymn74kn)
+
+* Video Tutorial: [Here](https://youtu.be/A64FokEjBmo?si=8ebX7RUUFYqlUT2v)
+
+* Video Tutorial in Hindi: [Here](https://youtu.be/SPYDUkDz078?si=Ynk2BYH5--Gt8Wan)
+
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250217_021417_780.jpg)
 
-* Connect the phone in the fastboot mode:
+1. Connect the phone in the fastboot mode:
 ``` bash
 adb reboot bootloader
 ```
 
-
-* Verify that your device is recognized in fastboot by checking for its serial number.
+2. Verify that your device is recognized in fastboot by checking for its serial number.
 ``` bash
 fastboot devices
 ```
 
-* Download and set up the flashing tool from [here](https://t.me/gt3neo5hub/521/358384) OR [here](https://devuploads.com/zwmrmymn74kn)
-* Video Tutorial: [Here](https://youtu.be/A64FokEjBmo?si=8ebX7RUUFYqlUT2v)
-* Video Tutorial in Hindi: [Here](https://youtu.be/SPYDUkDz078?si=Ynk2BYH5--Gt8Wan)
+3. Open the tool and navigate to the `Firmware Unpacker` section.
 
-* Open the tool and navigate to the `Firmware Unpacker` section.
+4. Select the custom ROM zip / full stock ROM ZIP file (not an incremental update) that you want to flash.
 
-* Select the custom ROM zip / full stock ROM ZIP file (not an incremental update) that you want to flash.
+5. In the Mode section, select Full, and then click Press to Unpack to extract the firmware.
 
-* In the Mode section, select Full, and then click Press to Unpack to extract the firmware.
+6. After unpacking, go to the `Firmware Flasher` section.
 
-* After unpacking, go to the `Firmware Flasher` section.
+7. Click on Press to Flash and carefully follow the on-screen instructions during the flashing process.
 
-* Click on Press to Flash and carefully follow the on-screen instructions during the flashing process.
+8. You should see a `Flashing Complete` prompt.
 
-* You should see a `Flashing Complete` prompt.
+9. If you are doing a dirty flash(updating ROM), click on the reboot button. If you are doing a clean flash, on your phone select English and format data.
 
-* If you are doing a dirty flash(updating ROM), click on the reboot button. If you are doing a clean flash, on your phone select English and format data.
-
-* Reboot and you are done.
+10. Reboot and you are done.
 
 #### Method #02: Manual process via adb sideload 
 * If not already provided, dump ROM.zip using payload dumper or MT File Manager to get `boot.img`, `dtbo.img`, `vendor_boot.img` 
