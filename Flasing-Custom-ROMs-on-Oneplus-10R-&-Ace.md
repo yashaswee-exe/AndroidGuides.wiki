@@ -75,10 +75,9 @@ adb reboot bootloader
 fastboot devices
 ```
 
-* Download and set up the flashing tool from [here](https://devuploads.com/zwmrmymn74kn
-).
-
-> Video Tutorial: Here(https://t.me/Updates10R/101)
+* Download and set up the flashing tool from [here](https://t.me/gt3neo5hub/521/358384) OR [here](https://devuploads.com/zwmrmymn74kn)
+* Video Tutorial: [Here](https://youtu.be/A64FokEjBmo?si=8ebX7RUUFYqlUT2v)
+* Video Tutorial in Hindi: [Here](https://youtu.be/SPYDUkDz078?si=Ynk2BYH5--Gt8Wan)
 
 * Open the tool and navigate to the `Firmware Unpacker` section.
 
