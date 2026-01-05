@@ -3,6 +3,8 @@
 * Go to Magisk settings.
 * Enable Denylist.
 * Add affected apps to the Denylist.
+
+> [!IMPORTANT]
 > You MUST select the following in Denylist: `Google Play Store`, `Google Services Framework` and `Google Play Services`.
 
 ### KernelSU
@@ -13,7 +15,9 @@
 * In KernelSU now search for all the apps that detect root. Click on `Custom` and then enable `Unmount module`.
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_649.jpg)
 
-* `Skip this if using ReZygisk, but if using Zygisk Next` Go to Zygisk Next and enable `Enfore Denylist`
+> [!Note]
+> `Skip this if using ReZygisk, but if using Zygisk Next` Go to Zygisk Next and enable `Enfore Denylist` 
+
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_404.jpg)
 
 ***
@@ -45,7 +49,8 @@ Some apps also look for unlocked bootloader status; adding apps in target.txt he
 
 ## 4. IAmNotADeveloper Lsposed Module
 If apps are giving you warnings/errors about developer options, USB debugging mode, or wireless debugging mode.
-> ⚠️ Only use this if you are absolutely not able to access the app with developer options enabled, or else skip it.
+> [!Important]
+> Only use this if you are absolutely not able to access the app with developer options enabled, or else skip it.
 
 - Install [LsPosed](https://github.com/JingMatrix/LSPosed/releases).
 - Install [IAmNotADeveloper](https://github.com/Xposed-Modules-Repo/xyz.xfqlittlefan.notdeveloper) Lsposed module.
