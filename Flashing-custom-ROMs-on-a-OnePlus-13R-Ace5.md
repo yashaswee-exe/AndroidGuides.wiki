@@ -1,4 +1,5 @@
 ## 🚨 Prerequisites
+> [!Important]
 > I or the ROM developers are not responsible if you brick your device. You are solely responsible. ✌️
 
 1. Backup all your data to an external source. All your data will be wiped.
