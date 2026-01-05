@@ -11,6 +11,7 @@
 * Open Modules tab in KernelSU/Magisk manager.
 * On the PIF module, tap Fetch pif.json to retrieve the config file.
 
+> [!Note]
 > Check integrity now, if you already have atleast 2 green ticks aka device integrity, you can skip the below "Configuring TrickyStore" steps.
 
 ### Configuring TrickyStore:
@@ -27,7 +28,8 @@
 ```
 * Done ✅
 
->If you are using any custom ROMs, make sure to disable any integrity fix spoof that comes with the ROM (if any).
+> [!Important]
+> If you are using any custom ROMs, make sure to disable any integrity fix spoof that comes with the ROM (if any).
 
 Your integrity should be fixed now. You can check integrity using [this app](https://play.google.com/store/apps/details?id=gr.nikolasspyr.integritycheck).
 
