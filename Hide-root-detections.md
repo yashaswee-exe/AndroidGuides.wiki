@@ -1,3 +1,6 @@
+> [!Note]
+> Having susfs beforehand would be helpful.
+
 ## 1. Add apps to Denylist:
 ### Magisk
 * Go to Magisk settings.
