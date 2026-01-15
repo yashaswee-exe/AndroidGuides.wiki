@@ -28,8 +28,10 @@
 ## 2. Hide your root manager & other root related apps:
 Some apps scan your installed app list for root managers & "suspicious" apps that uses root, you can setup Hide My App List:
 
+> [!Note]
 > If using Magisk, you can skip this step and instead, from Magisk settings, use `Hide the Magisk App` option, choose any unrelated name.
 
+> [!Note]
 > If you are using OxygenOS/ColorOS/RealmeUI or the latest version of NothingOS, add KernelSU Manager/other root related apps into "Hide Apps" (search in phone settings), and doing this should hide it from all other apps.
 
 Rest of you, follow the following steps to setup HideMyAppList LsPosed Module:
