@@ -2,7 +2,7 @@
 > All credits goes to Jonas/docnok63/danielspringer.
 
 ## Notes
-* You can use the super flasher to restore the system in case of a bootloop or a corrupt system.
+* You can use the super flasher to restore the system in case of a bootloop.
 * You can also use this to revert back to Stock ROM from a custom /international ROM.
 
 ## Getting started
