@@ -33,7 +33,8 @@ adb reboot bootloader
 
 7. Wait for the flasher to do it's job, and your phone should reboot on its own.
 
-8. [OPTIONAL] Lock bootloader if required.
+> [!Important]
+> If you are planning to lock the bootloader, make sure to local install the exact same version after booting into system. Then only run the following command:
 ```bash
 fastboot flashing lock
 ```
