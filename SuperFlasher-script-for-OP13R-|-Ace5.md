@@ -3,7 +3,7 @@
 
 ## Notes
 * You can use the super flasher to restore the system in case of a bootloop or a corrupt system.
-* You can also use this to revert back to Stock ROM from a custom ROM.
+* You can also use this to revert back to Stock ROM from a custom ROM/international.
 
 ## Getting started
 * Download super flasher: [Oneplus 13R](https://roms.danielspringer.at/index.php?dir=Oneplus+13R%2FSuper+Flashers) | [Ace5](https://roms.danielspringer.at/index.php?dir=Oneplus+Ace+5%2FSuper+Flashers)
