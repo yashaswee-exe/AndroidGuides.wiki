@@ -39,8 +39,6 @@ This method provides:
 - OTA updates may remove root.
 - Always keep firmware backups
 
----
-
 ## 📌 Requirements
 
 ### Device Requirements
