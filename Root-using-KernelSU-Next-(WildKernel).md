@@ -36,13 +36,20 @@ This method provides:
 
 ## 📌 Requirements
 
+### 🔐 Notes
+
+- Only works on OxygenOS
+- OTA updates may remove root.
+- Always keep firmware backups
+
+---
 ### Device Requirements
 - OxygenOS (**Required**), No support for ColorOS as of now.
 - Unlocked bootloader.
-- USB debugging enabled
+- USB debugging enabled.
 
 ### PC Requirements
-- ADB & Fastboot installed
+- ADB & Fastboot installed.
 
 ### Files Required
 - KernelSU Next APK
@@ -185,14 +192,5 @@ If this guide helped you:
 - Star the repository
 - Share with the community
 - Report enhancements or suggestions.
-
----
-
-## 🔐 Notes
-
-- Only works on OxygenOS
-- OTA updates may remove root
-- Always keep firmware backups
-- KernelSU provides kernel-level root management
 
 ---
