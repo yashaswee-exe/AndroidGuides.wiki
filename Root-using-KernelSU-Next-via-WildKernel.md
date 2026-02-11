@@ -167,13 +167,6 @@ Recommended: **Enabled**
 
 ---
 
-#### ✅ Hide GApps
-Hides Google Apps from detection.
-
-⚠️ If Google services fail, toggle this option.
-
----
-
 ## 🧪 Advanced SUSFS Configuration
 
 Advanced users can manually hide or unmount system paths.
