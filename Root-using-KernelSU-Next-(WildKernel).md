@@ -1,10 +1,10 @@
 # 🌿 WildKernel Root Guide (KernelSU Next + SUSFS)
 
 ![Platform](https://img.shields.io/badge/Platform-OxygenOS-blue)
-![Root Method](https://img.shields.io/badge/Root-KernelSU-green)
+![Root Method](https://img.shields.io/badge/Root-KernelSuNext-green)
 ![Kernel](https://img.shields.io/badge/Kernel-WildKernel-purple)
 ![Module](https://img.shields.io/badge/Module-SUSFS-orange)
-![Requirement](https://img.shields.io/badge/Risk-Unlock%20Bootloader-red)
+![Requirement](https://img.shields.io/badge/Requirement-Unlocked%20Bootloader-red)
 
 ## ⚠️ Disclaimer
 
