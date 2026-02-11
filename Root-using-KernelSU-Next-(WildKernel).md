@@ -170,19 +170,20 @@ Advanced users can manually hide or unmount system paths.
 
 ## Fix integrity and hide root detections
 👉 https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection
+
 👉 https://github.com/yashaswee-exe/AndroidGuides/wiki/Hide-root-detections
 
 ---
 
 ## 📚 Credits
 
-### KernelSU Next
+- KernelSU Next
 https://github.com/KernelSU-Next
 
-### WildKernel
+- WildKernel
 https://github.com/WildKernels
 
-### SUSFS Module
+- SUSFS Module
 https://github.com/sidex15
 
 ---
