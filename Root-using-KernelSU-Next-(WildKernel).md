@@ -15,9 +15,9 @@ Rooting your device may:
 - Cause bootloops or bricks
 - Trip safety protections and banking app detection
 
-👉 Proceed only if you understand the risks  
-👉 Always keep firmware backups.
-
+> [!Important]
+> Proceed only if you understand the risks. 
+> Always keep firmware backups.
 
 ## 📖 Overview
 
