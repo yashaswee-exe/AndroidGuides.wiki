@@ -33,16 +33,16 @@ This method provides:
 ✅ Kernel-based root (more stealth than Magisk in some cases)  
 ✅ Advanced detection bypass via SUSFS  
 
-
-## 📌 Requirements
-
-### 🔐 Notes
+## 🔐 Notes
 
 - Only works on OxygenOS
 - OTA updates may remove root.
 - Always keep firmware backups
 
 ---
+
+## 📌 Requirements
+
 ### Device Requirements
 - OxygenOS (**Required**), No support for ColorOS as of now.
 - Unlocked bootloader.
