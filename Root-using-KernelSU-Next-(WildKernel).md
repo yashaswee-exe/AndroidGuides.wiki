@@ -123,8 +123,6 @@ Reboot after installation.
 
 ## ⚙️ Configuring SUSFS
 
----
-
 ### Open SUSFS Settings
 
 1. Open **KernelSU App**
