@@ -1,4 +1,4 @@
-# 🌿 WildKernel Root Guide (KernelSU + SUSFS)
+# 🌿 WildKernel Root Guide (KernelSU Next + SUSFS)
 
 ![Platform](https://img.shields.io/badge/Platform-OxygenOS-blue)
 ![Root Method](https://img.shields.io/badge/Root-KernelSU-green)
@@ -55,19 +55,18 @@ This method provides:
 # 📌 Requirements
 
 ### Device Requirements
-- OxygenOS (**Required**)
-- Unlocked bootloader
-- Correct firmware installed
+- OxygenOS (**Required**), No support for ColorOS as of now.
+- Unlocked bootloader.
+- USB debugging enabled
 
 ### PC Requirements
 - ADB & Fastboot installed
-- USB debugging enabled
 
 ### Files Required
 - KernelSU Next APK
 - WildKernel build for your device
 - SUSFS module
-- Matching `init_boot.img`
+-`init_boot.img` of your current firmware
 
 ---
 
