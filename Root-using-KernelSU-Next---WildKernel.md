@@ -18,21 +18,7 @@ Rooting your device may:
 - Trip safety protections and banking app detection
 
 👉 Proceed only if you understand the risks  
-👉 Always keep firmware backups  
-
----
-
-# 📑 Table of Contents
-
-- [Overview](#-overview)
-- [Requirements](#-requirements)
-- [Reverting to Stock](#-reverting-to-stock)
-- [Rooting Steps](#-rooting-steps)
-- [Configuring SUSFS](#-configuring-susfs)
-- [Advanced SUSFS Configuration](#-advanced-susfs-configuration)
-- [Verification](#-verification)
-- [Troubleshooting](#-troubleshooting)
-- [Credits](#-credits)
+👉 Always keep firmware backups.
 
 ---
 
@@ -72,4 +58,4 @@ This method provides:
 
 # 🔄 Reverting to Stock
 
-If you want to remove root or fix boot issues, flash:
+If you want to remove root or fix boot issues, flash stock boot.img and init_boot.img.
