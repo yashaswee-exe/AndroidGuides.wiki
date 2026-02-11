@@ -4,7 +4,7 @@
 ![Root Method](https://img.shields.io/badge/Root-KernelSU-green)
 ![Kernel](https://img.shields.io/badge/Kernel-WildKernel-purple)
 ![Module](https://img.shields.io/badge/Module-SUSFS-orange)
-![Risk](https://img.shields.io/badge/Risk-Unlock%20Bootloader-red)
+![Requirement](https://img.shields.io/badge/Risk-Unlock%20Bootloader-red)
 
 ## ⚠️ Disclaimer
 
