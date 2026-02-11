@@ -22,7 +22,7 @@ Rooting your device may:
 
 ---
 
-# 📖 Overview
+## 📖 Overview
 
 This guide explains how to root **OxygenOS devices** using:
 
@@ -38,7 +38,7 @@ This method provides:
 
 ---
 
-# 📌 Requirements
+## 📌 Requirements
 
 ### Device Requirements
 - OxygenOS (**Required**), No support for ColorOS as of now.
@@ -56,41 +56,43 @@ This method provides:
 
 ---
 
-# 🔄 Reverting to Stock
+## 🔄 Reverting to Stock
 
 If you want to remove root or fix boot issues, flash stock boot.img and init_boot.img.
 
 ---
 
-# 🚀 Rooting Steps
+## 🚀 Rooting Steps
 
 ---
 
-## Step 1 – Obtain `init_boot.img`
+### Step 1 – Obtain `init_boot.img`
 
 You must obtain the `init_boot.img` matching your exact OxygenOS version.
 
 ---
 
-## Step 2 – Install KernelSU Next
+### Step 2 – Install KernelSU Next
 
 Download latest release:
+
 👉 https://github.com/KernelSU-Next/KernelSU-Next/releases
 
 ---
 
-## Step 3 – Patch & Flash init_boot
+### Step 3 – Patch & Flash init_boot
 
-### Patch Image
+#### Patch Image
 
 1. Open **KernelSU Next**
 2. Select **Patch Boot Image**
 3. Choose `init_boot.img`
 4. Wait for patched file creation
+5. Rename to patched_init_boot.img
 
 ---
 
-### Flash Patched Image
+#### Flash Patched Image
 
 Reboot device to bootloader:
 ```
@@ -101,7 +103,7 @@ Reboot device.
 
 ---
 
-## Step 4 – Download WildKernel
+### Step 4 – Download WildKernel
 
 Download correct kernel for your device:
 
@@ -109,18 +111,18 @@ Download correct kernel for your device:
 
 ---
 
-## Step 5 – Flash WildKernel
+### Step 5 – Flash WildKernel
 
 Flash using any kernel flasher.
 
-### Option A – Any Kernel Flasher
-Use your preferred tool.
+#### Option A – Horizon Kernel Flasher
+👉 https://github.com/libxzr/HorizonKernelFlasher
 
-### Option B – Horizon Kernel Flasher (Recommended)
+#### Option B - TWRP/Ofox
 
 ---
 
-## Step 6 – Flash SUSFS Module
+### Step 6 – Flash SUSFS Module
 
 Download module:
 
@@ -132,11 +134,11 @@ Reboot after installation.
 
 ---
 
-# ⚙️ Configuring SUSFS
+## ⚙️ Configuring SUSFS
 
 ---
 
-## Open SUSFS Settings
+### Open SUSFS Settings
 
 1. Open **KernelSU App**
 2. Navigate to **Modules**
@@ -144,50 +146,48 @@ Reboot after installation.
 
 ---
 
-## Enable Core Options
+### Enable Core Options
 
-### ✅ Enable Hide
+#### ✅ Enable Hide
 Activates primary root hiding functionality.
 
 ---
 
-### ✅ Hide when SC Policy
+#### ✅ Hide when SC Policy
 Used to bypass advanced detection.
 
 Recommended: **Enabled**
 
 ---
 
-### ✅ Spoof Kernel Build
+#### ✅ Spoof Kernel Build
 Fakes kernel version to prevent custom kernel detection.
 
 Recommended: **Enabled**
 
 ---
 
-### ✅ Hide GApps
+#### ✅ Hide GApps
 Hides Google Apps from detection.
 
 ⚠️ If Google services fail, toggle this option.
 
 ---
 
-# 🧪 Advanced SUSFS Configuration
+## 🧪 Advanced SUSFS Configuration
 
 Advanced users can manually hide or unmount system paths.
 
-### Custom Path Files
 ---
 
-## ❌ Kernel Not Flashing
+### ❌ Not booting after flashing Kernel
 
 - Verify device compatibility
-- Use Horizon Kernel Flasher
-- Ensure correct kernel build
+- Ensure correct kernel build, check OOS15/16 compatibility and download accordingly.
 
 ---
 
-# 📚 Credits
+## 📚 Credits
 
 ### KernelSU Next
 https://github.com/KernelSU-Next
@@ -200,17 +200,17 @@ https://github.com/sidex15
 
 ---
 
-# ⭐ Support
+## ⭐ Support
 
 If this guide helped you:
 
 - Star the repository
 - Share with the community
-- Report issues if found
+- Report enhancements or suggestions.
 
 ---
 
-# 🔐 Notes
+## 🔐 Notes
 
 - Only works on OxygenOS
 - OTA updates may remove root
@@ -218,5 +218,3 @@ If this guide helped you:
 - KernelSU provides kernel-level root management
 
 ---
-
-# 📌 Quick Summary
