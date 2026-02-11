@@ -6,8 +6,6 @@
 ![Module](https://img.shields.io/badge/Module-SUSFS-orange)
 ![Risk](https://img.shields.io/badge/Risk-Unlock%20Bootloader-red)
 
----
-
 ## ⚠️ Disclaimer
 
 Rooting your device may:
@@ -20,7 +18,6 @@ Rooting your device may:
 👉 Proceed only if you understand the risks  
 👉 Always keep firmware backups.
 
----
 
 ## 📖 Overview
 
@@ -36,7 +33,6 @@ This method provides:
 ✅ Kernel-based root (more stealth than Magisk in some cases)  
 ✅ Advanced detection bypass via SUSFS  
 
----
 
 ## 📌 Requirements
 
@@ -54,17 +50,11 @@ This method provides:
 - SUSFS module
 -`init_boot.img` of your current firmware
 
----
-
 ## 🔄 Reverting to Stock
 
 If you want to remove root or fix boot issues, flash stock boot.img and init_boot.img.
 
----
-
 ## 🚀 Rooting Steps
-
----
 
 ### Step 1 – Obtain `init_boot.img`
 
