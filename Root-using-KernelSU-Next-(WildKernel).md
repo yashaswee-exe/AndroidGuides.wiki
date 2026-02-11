@@ -154,13 +154,13 @@ Recommended: **Enabled**
 
 ---
 
-## 🧪 Advanced SUSFS Configuration
+#### 🧪 Advanced SUSFS Configuration
 
 Advanced users can manually hide or unmount system paths.
 
 ---
 
-### ❌ Not booting after flashing Kernel
+## ❌ Not booting after flashing Kernel
 
 - Verify device compatibility
 - Ensure correct kernel build, check OOS15/16 compatibility and download accordingly.
