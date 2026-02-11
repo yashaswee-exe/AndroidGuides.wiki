@@ -112,9 +112,6 @@ Download correct kernel for your device:
 ---
 
 ### Step 5 – Flash WildKernel
-
-Flash using any kernel flasher.
-
 #### Option A – Horizon Kernel Flasher
 👉 https://github.com/libxzr/HorizonKernelFlasher
 
