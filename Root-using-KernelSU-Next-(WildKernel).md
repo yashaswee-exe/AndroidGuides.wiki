@@ -107,10 +107,15 @@ Download correct kernel for your device:
 ---
 
 ### Step 5 – Flash WildKernel
-#### Option A – Horizon Kernel Flasher
+* Option A – Horizon Kernel Flasher
 👉 https://github.com/libxzr/HorizonKernelFlasher
+* Option B - TWRP/Ofox
 
-#### Option B - TWRP/Ofox
+
+#### ❌ Not booting after flashing Kernel
+
+- Verify device compatibility
+- Ensure correct kernel build, check OOS15/16 compatibility and download accordingly.
 
 ---
 
@@ -160,13 +165,6 @@ Recommended: **Enabled**
 #### 🧪 Advanced SUSFS Configuration
 
 Advanced users can manually hide or unmount system paths.
-
----
-
-## ❌ Not booting after flashing Kernel
-
-- Verify device compatibility
-- Ensure correct kernel build, check OOS15/16 compatibility and download accordingly.
 
 ---
 
