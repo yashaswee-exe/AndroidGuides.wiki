@@ -112,7 +112,7 @@ Download correct kernel for your device:
 * Option B - TWRP/Ofox
 
 
-#### ❌ Not booting after flashing Kernel
+#### ❌ Not booting after flashing Kernel?
 - Flash both stock/unpatched boot.img and init_boot.img.
 - Verify device compatibility.
 - Ensure correct kernel build, check OOS15/16 compatibility and download accordingly.
