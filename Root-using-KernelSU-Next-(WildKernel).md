@@ -113,8 +113,8 @@ Download correct kernel for your device:
 
 
 #### ❌ Not booting after flashing Kernel
-
-- Verify device compatibility
+- Flash both stock/unpatched boot.img and init_boot.img.
+- Verify device compatibility.
 - Ensure correct kernel build, check OOS15/16 compatibility and download accordingly.
 
 ---
@@ -165,6 +165,12 @@ Recommended: **Enabled**
 #### 🧪 Advanced SUSFS Configuration
 
 Advanced users can manually hide or unmount system paths.
+
+---
+
+## Fix integrity and hide root detections
+👉 https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection
+👉 https://github.com/yashaswee-exe/AndroidGuides/wiki/Hide-root-detections
 
 ---
 
