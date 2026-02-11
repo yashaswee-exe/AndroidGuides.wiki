@@ -146,24 +146,16 @@ Reboot after installation.
 #### ✅ Enable Hide
 Activates primary root hiding functionality.
 
----
-
 #### ✅ Hide when SC Policy
 Used to bypass advanced detection.
-
 Recommended: **Enabled**
 
----
 
 #### ✅ Spoof Kernel Build
 Fakes kernel version to prevent custom kernel detection.
-
 Recommended: **Enabled**
 
----
-
 #### 🧪 Advanced SUSFS Configuration
-
 Advanced users can manually hide or unmount system paths.
 
 ---
