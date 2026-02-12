@@ -111,7 +111,7 @@ Download correct kernel for your device:
 
 
 #### ❌ Not booting after flashing Kernel?
-- Flash both stock/unpatched boot.img and init_boot.img.
+- Flash both stock/unpatched boot.img and init_boot.img to recover.
 - Verify device compatibility.
 - Ensure correct kernel build, check OOS15/16 compatibility and download accordingly.
 
@@ -136,8 +136,6 @@ Reboot after installation.
 1. Open **KernelSU App**
 2. Navigate to **Modules**
 3. Tap **SUSFS Module**
-
----
 
 ### Enable Core Options
 
