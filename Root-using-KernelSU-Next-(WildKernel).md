@@ -85,8 +85,6 @@ Download latest release:
 4. Wait for patched file creation
 5. Rename to patched_init_boot.img
 
----
-
 #### Flash Patched Image
 
 Reboot device to bootloader:
