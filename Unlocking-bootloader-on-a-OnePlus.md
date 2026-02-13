@@ -1,6 +1,7 @@
 This repository contains the installation procedures for LineageOS on the **OnePlus 13R (giulia)**, based on the official LineageOS Wiki.
 
-> **⚠️ Warning:** Unlocking the bootloader and installing a custom ROM will void your warranty and wipe all user data. Proceed with caution.
+> [!Warning]
+> Unlocking the bootloader and installing a custom ROM will void your warranty and wipe all user data. Proceed with caution.
 
 ---
 
@@ -11,7 +12,7 @@ This repository contains the installation procedures for LineageOS on the **OneP
 
 ---
 
-## Unlocking the Bootloader
+## Let's start
 
 1.  Enable **Developer Options** (Settings > About Phone > Tap 'Build Number' 7 times).
 2.  Enable **OEM Unlocking** and **USB Debugging** in Developer Options.
@@ -28,18 +29,5 @@ This repository contains the installation procedures for LineageOS on the **OneP
     fastboot flashing unlock
     ```
 6.  Follow the on-screen prompts on the device to confirm the unlock. The device will factory reset and reboot.
-7.  **Re-enable USB Debugging** once the device reboots into the stock OS.
 
 ---
-
-## 🎉 Step 6: Reboot
-
-1.  Go back to the main menu.
-2.  Select **Reboot system now**.
-3.  The first boot may take up to 15 minutes. Enjoy!
-
----
-
-**Resources:**
-* [Official LineageOS Wiki - giulia](https://wiki.lineageos.org/devices/giulia/)
-* [LineageOS Downloads](https://download.lineageos.org/devices/giulia/)
