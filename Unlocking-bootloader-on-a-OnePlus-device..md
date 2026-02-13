@@ -7,8 +7,9 @@
 
 ## 📋 Prerequisites
 
-1. **Tools:** Ensure `adb` and `fastboot` are installed and added to your system path.
-42  **Drivers:** Windows users should ensure the device is recognized in Device Manager without errors.
+👉 **Tools:** Ensure `adb` and `fastboot` are installed and added to your system path.
+
+👉 **Drivers:** Windows users should ensure the device is recognized in Device Manager without errors.
 
 ---
 
