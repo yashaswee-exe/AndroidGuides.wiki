@@ -1,7 +1,7 @@
 
 
 > [!Warning]
-> Unlocking the bootloader and installing a custom ROM will void your warranty and wipe all user data. Proceed with caution.
+> Unlocking the bootloader will wipe all user data. Proceed with caution and make backup of all important files.
 
 ---
 
