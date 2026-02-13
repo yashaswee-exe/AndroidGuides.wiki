@@ -1,4 +1,4 @@
-This repository contains the installation procedures for LineageOS on the **OnePlus 13R (giulia)**, based on the official LineageOS Wiki.
+
 
 > [!Warning]
 > Unlocking the bootloader and installing a custom ROM will void your warranty and wipe all user data. Proceed with caution.
