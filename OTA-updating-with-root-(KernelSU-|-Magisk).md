@@ -17,7 +17,7 @@ Here's how to do it:
 2. (a) You should see the full update, probably around 5-6GB+ in phone's ota updater.
 (b) Or, you can download the full ota update zip using an app like Oxygen Updater or by finding direct download links.
 
-3. Once you have it, either install it directly or choose the "Local Install" option if you downloaded the zip manually (depends on how you're updating).
+3. Depends on how you are updating, either download the update or select the "Local Install" option if you downloaded the zip manually.
 
 4. 
 > [!Important]
