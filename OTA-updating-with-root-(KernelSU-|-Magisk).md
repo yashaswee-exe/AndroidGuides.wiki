@@ -1,11 +1,12 @@
 
 ## Notes
+> [!Warning]
+> I wont be reponsible, if you cannot follow this guide and ends up without root or a bootloop.
+
 * When rooted you can't do an incrementat update. Always use the full update.zip
 * Disable all the modules from the root manager.
 * SOTA/Patch updates do not need thes steps to update, you can just download and reboot.
 * Additional Tip: Make sure you have disabled auto-update from phone's settings.
-
-> I wont be reponsible, if you cannot follow this guide and ends up without root or a bootloop.
 
 > If these steps are too complicated for you, just unroot > OTA update > root again.
 
