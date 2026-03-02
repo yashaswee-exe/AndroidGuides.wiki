@@ -23,8 +23,10 @@ Here's how to do it:
 > You'll then see a "Restart" button, DON'T PRESS IT YET.
 
 5. Head over to your root manager:
-> (a) Pick "Install."
+> (a) Pick "Install." </br>
+
 > (b) Then choose "Install to inactive slot (after OTA update)."
+
 > (c) DO NOT REBOOT from the root manager. Seriously, don't.
 
 6. Finally, go back to your phone's updater and hit that reboot button.
