@@ -18,7 +18,9 @@ Here's how to do it:
 
 3. Once you have it, either install it directly or choose the "Local Install" option if you downloaded the zip manually (depends on how you're updating).
 
-4. You'll then see a "Restart" button. Whatever you do, DON'T hit it yet.
+4. 
+> [!Important]
+> You'll then see a "Restart" button. Whatever you do, DON'T hit it yet.
 
 5. Head over to your root manager:
 > (a) Pick "Install."
