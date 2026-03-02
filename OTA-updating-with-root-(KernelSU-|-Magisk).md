@@ -20,7 +20,7 @@ Here's how to do it:
 
 4. 
 > [!Important]
-> You'll then see a "Restart" button. Whatever you do, DON'T hit it yet.
+> You'll then see a "Restart" button, DON'T PRESS IT YET.
 
 5. Head over to your root manager:
 > (a) Pick "Install."
