@@ -1,5 +1,5 @@
 > [!Note]
-> Having susfs beforehand would be helpful.
+> Having susfs beforehand would be helpful but regardless you can follow this guide, it should be enough for most apps.
 
 ## 1. Add apps to Denylist:
 ### Magisk
