@@ -1,4 +1,5 @@
 > [!Note]
+> Follow [this guide ](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection) to fix integrity first.
 > Having susfs beforehand would be helpful but regardless you can follow this guide, it should be enough for most apps.
 
 ## 1. Add apps to Denylist:
