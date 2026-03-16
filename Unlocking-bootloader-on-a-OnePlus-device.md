@@ -7,9 +7,11 @@
 
 ## 📋 Prerequisites
 
-👉 **Tools:** Ensure `adb` and `fastboot` are installed and added to your system path.
+👉 **Tools:** Download latest [platform-tools](https://developer.android.com/tools/releases/platform-tools).
 
 👉 **Drivers:** Windows users should ensure the device is recognized in Device Manager without errors.
+
+👉 Make sure to remove PIN/password and logout if all google accounts.
 
 ---
 
@@ -19,7 +21,7 @@
 2.  Enable **OEM Unlocking** and **USB Debugging** in Developer Options.
 3.  Connect the device to your PC and run:
     ```bash
-    adb -d reboot bootloader
+    adb reboot bootloader
     ```
 4.  Once in fastboot mode, verify connection:
     ```bash
