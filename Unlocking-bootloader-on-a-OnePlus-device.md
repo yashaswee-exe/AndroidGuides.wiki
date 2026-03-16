@@ -15,7 +15,7 @@
 
 ---
 
-## Let's start
+## 🏁 Let's start
 
 1.  Enable **Developer Options** (Settings > About Phone > Tap 'Build Number' 7 times).
 2.  Enable **OEM Unlocking** and **USB Debugging** in Developer Options.
