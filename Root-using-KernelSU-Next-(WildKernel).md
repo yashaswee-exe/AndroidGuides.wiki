@@ -98,7 +98,7 @@ Reboot device.
 
 ### Step 4 – Download WildKernel
 
-Download correct kernel for your device:
+Download correct kernel zip based your device & OxygenOS version:
 
 👉 https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/releases
 
