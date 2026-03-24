@@ -3,7 +3,7 @@
 ## FIXING INTEGRITY
 ### Installing required modules:
 * [ReZygisk](https://github.com/PerformanC/ReZygisk/releases) (If failing, try [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext/releases))
-* [Play Integrity Fix Fork](https://github.com/KOWX712/PlayIntegrityFix/releases)
+* [Play Integrity Fix Fork](https://github.com/osm0sis/PlayIntegrityFork/releases)
 * [Tricky Store](https://github.com/5ec1cff/TrickyStore)
 * [Tricky Store Add-On](https://github.com/KOWX712/Tricky-Addon-Update-Target-List)
 
