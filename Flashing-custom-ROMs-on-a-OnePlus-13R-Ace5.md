@@ -39,7 +39,7 @@ fastboot wipe-super super_empty.img
 ```bash
 adb sideload 
 ```
-And then <drag-&-drop-rom.zip>
+And then <drag-&-drop-rom.zip> on the cmd window.
 
 8. Select Wipe Data/factory Reset & Confirm
 9. After Installation Complete, Reboot to System.
@@ -90,7 +90,7 @@ If not,
 ```bash
 adb sideload 
 ```
-<drag-&-drop-rom.zip>
+<drag-&-drop-rom.zip> on the cmd window.
 
 4. Reboot.
 
