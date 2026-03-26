@@ -37,8 +37,10 @@ fastboot wipe-super super_empty.img
 6. Select Wipe Data/factory Reset & Confirm
 7. Select 'apply Update' From Adb and execute
 ```bash
-adb sideload <drag-&-drop-rom.zip>
+adb sideload 
 ```
+And then <drag-&-drop-rom.zip>
+
 8. Select Wipe Data/factory Reset & Confirm
 9. After Installation Complete, Reboot to System.
 
@@ -86,8 +88,10 @@ If not,
 2. Apply update > Apply from ADB
 3. Open command prompt & sideload rom using command <br/>
 ```bash
-adb sideload <drag-&-drop-rom.zip>
+adb sideload 
 ```
+<drag-&-drop-rom.zip>
+
 4. Reboot.
 
 ***
