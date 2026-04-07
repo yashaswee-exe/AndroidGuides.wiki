@@ -99,6 +99,8 @@ Reboot device.
 ### Step 4 – Download WildKernel
 
 Download correct kernel zip based your device & OxygenOS version:
+> [!IMPORTANT]
+> Only flash the AnyKernel zip if it's updated after your device received your current update. Or else it might bootloop.
 
 👉 https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/releases
 
