@@ -4,8 +4,6 @@
 ### Installing required modules:
 * [ReZygisk](https://github.com/PerformanC/ReZygisk/releases) (If failing, try [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext/releases))
 * [Play Integrity Fix Fork](https://github.com/osm0sis/PlayIntegrityFork/releases)
-* [Tricky Store](https://github.com/5ec1cff/TrickyStore)
-* [Tricky Store Add-On](https://github.com/KOWX712/Tricky-Addon-Update-Target-List)
 
 ### Configuring PlayIntegrityFix
 * Open Modules tab in KernelSU/Magisk manager.
@@ -16,6 +14,9 @@
 
 ### Configuring TrickyStore:
 > If your integrity is not fixed using above mentioned PIF Module follow this.
+* Install these modules:
+  * [Tricky Store](https://github.com/5ec1cff/TrickyStore)
+  * [Tricky Store Add-On](https://github.com/KOWX712/Tricky-Addon-Update-Target-List)
 * Open Modules tab in KernelSU/Magisk manager.
 * Find Tricky Store in the modules list.
 * Tap on Open/Action button.
