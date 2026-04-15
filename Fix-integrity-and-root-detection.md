@@ -1,6 +1,19 @@
 
+> [!Important]
+> If you are using any custom ROMs, make sure to disable any integrity fix spoof that comes with the ROM (if any). (Assuming you have already tried this and it is not fixing the integrity.)
+
+### Checking integrity:
+
+1. Open Play Store.
+2. Tap on your profile and open Settings.
+3. Open About.
+4. Tap multiple times on Play Store Version
+5. Open General.
+6. Open Developer Options.
+7. Click on "Check Integrity".
+
 ***
-## FIXING INTEGRITY
+
 ### Installing required modules:
 * [ReZygisk](https://github.com/PerformanC/ReZygisk/releases) (If failing, try [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext/releases))
 * [Play Integrity Fix Fork](https://github.com/osm0sis/PlayIntegrityFork/releases)
@@ -28,9 +41,6 @@
 4. Set Security Patch > get security patch date.
 ```
 * Done ✅
-
-> [!Important]
-> If you are using any custom ROMs, make sure to disable any integrity fix spoof that comes with the ROM (if any).
 
 Your integrity should be fixed now. You can check integrity using [this app](https://play.google.com/store/apps/details?id=gr.nikolasspyr.integritycheck).
 
