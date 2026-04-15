@@ -42,7 +42,7 @@
 ```
 * Done ✅
 
-Your integrity should be fixed now. You can check integrity using [this app](https://play.google.com/store/apps/details?id=gr.nikolasspyr.integritycheck).
+Your integrity should be fixed now.
 
 ***
 
