@@ -11,9 +11,8 @@
 Rooting your device may:
 
 - Void warranty.
-- Break OTA updates (varies from device to device / region / configuration. Check device specific groups for more info.)
-- Cause bootloops or bricks.
-- Trip safety protections and banking app detection.
+- Might break OTA updates (varies from device to device / region / configuration. Check device specific groups for more info.)
+- Might trip safety protections and banking app detection. 
 
 > [!Important]
 > Proceed only if you understand the risks. 
