@@ -48,14 +48,7 @@ This method provides:
 ### PC Requirements
 - ADB & Fastboot installed.
 
-### Files Required
-- KernelSU Next APK
-- WildKernel build for your device
-- SUSFS module
--`init_boot.img` of your current firmware
-
 ## 🔄 Reverting to Stock
-
 If you want to remove root or fix boot issues, flash stock boot.img and init_boot.img.
 
 ## 🚀 Rooting Steps
