@@ -3,8 +3,9 @@
 
 ## Notes
 You can use these flasher script to 
-* Restore the system in case of a bootloop/soft-brick.
-* Update a converted CN device.
+* Switch region.
+* Restore the system in case of a soft-brick/bootloop.
+* Update an unlocked device. (Recently, Oppo has blocked local install on unlocked devices)
 * Revert back to Stock ROM from a custom /international ROM.
 
 ## Getting started
