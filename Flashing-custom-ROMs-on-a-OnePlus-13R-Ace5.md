@@ -11,7 +11,8 @@
 6. Make sure you are using the [latest platform tools](https://developer.android.com/tools/releases/platform-tools) for running adb/fastboot commands.
 
 ## ⚠️ Recovery Builds
-### Fresh install/ Clean flashing:
+### Method #1: adb sideload
+#### Fresh install/ Clean flashing:
 1. Get the boot, init_boot, vendor_boot and recovery.img (& super_empty for Ace5 users - [here](https://sourceforge.net/projects/giulia/files/images/super_empty.img/download)) from the dumped img files.
 2. Connect to PC.
 3. Reboot to Fastboot - Press Both Power_button_key + Vol_down_key
@@ -43,6 +44,44 @@ And then <drag-&-drop-rom.zip> on the cmd window.
 
 8. Select Wipe Data/factory Reset & Confirm
 9. After Installation Complete, Reboot to System.
+
+### Method #2: Via a flashing tool
+
+* Download and set up the flashing tool from [here](https://t.me/gt3neo5hub/521/358384)
+
+* Video Tutorial: [Here](https://youtu.be/A64FokEjBmo?si=8ebX7RUUFYqlUT2v)
+
+* Video Tutorial in Hindi: [Here](https://youtu.be/SPYDUkDz078?si=Ynk2BYH5--Gt8Wan)
+
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250217_021417_780.jpg)
+
+1. Connect the phone in the fastboot mode:
+``` bash
+adb reboot bootloader
+```
+
+2. Verify that your device is recognized in fastboot by checking for its serial number.
+``` bash
+fastboot devices
+```
+
+3. Open the tool and navigate to the `Firmware Unpacker` section.
+
+4. Select the custom ROM zip / full stock ROM ZIP file (not an incremental update) that you want to flash.
+
+5. In the Mode section, select Full, and then click Press to Unpack to extract the firmware.
+
+6. After unpacking, go to the `Firmware Flasher` section.
+
+7. Click on Press to Flash and carefully follow the on-screen instructions during the flashing process.
+
+8. You should see a `Flashing Complete` prompt.
+
+9. If you are doing a dirty flash(updating ROM), click on the reboot button. If you are doing a clean flash, on your phone select English and format data.
+
+10. Reboot and you are done.
+
+---
 
 ## ⚠️ Fastboot Builds
 ### Fresh install/ Clean flashing:
