@@ -47,7 +47,7 @@ And then <drag-&-drop-rom.zip> on the cmd window.
 
 ### Method #2: Via a flashing tool
 
-* Download and set up the flashing tool from [here](https://t.me/gt3neo5hub/521/358384)
+* Download and set up the flashing tool from [here](https://t.me/gt3neo5hub/521/432865) (Always check if there is a newer version of the tool available)
 
 * Video Tutorial: [Here](https://youtu.be/A64FokEjBmo?si=8ebX7RUUFYqlUT2v)
 
