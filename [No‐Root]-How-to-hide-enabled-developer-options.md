@@ -7,7 +7,7 @@
 ``` bash
 adb shell pm grant com.android.geto android.permission.WRITE_SECURE_SETTINGS
 ```
-> If you don't have a PC, you can also give the above permission using Shizuku and [ashell](https://github.com/yashaswee-exe/AndroidGuides/blob/main/aShell.You.v3.7.0.apk) app. Google/YT how to use.
+> If you don't have a PC, you can also give the above permission using Shizuku and [ashell](https://f-droid.org/en/packages/in.sunilpaulmathew.ashell/) app. Google/YT how to use.
 >But then the command will be
 ``` bash
 pm grant com.android.geto android.permission.WRITE_SECURE_SETTINGS
