@@ -15,7 +15,7 @@
 ----
 ## Using only phone and root.
 ### Requirements:
-- Root access ([GhostLofk](https://github.com/YuKongA/ghostlock-app) or KernelSu/Magisk)
+- Root access - [GhostLock](https://github.com/YuKongA/ghostlock-app) (You will have to check if your device supports this) or KernelSu/Magisk
 - Termux
 - `abl.img` and `engineering_cdt.img`. You need to extract these from the last stable version that had fastboot mode working.
 
