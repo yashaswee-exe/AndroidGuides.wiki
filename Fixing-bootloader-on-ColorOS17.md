@@ -44,3 +44,9 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 - `dd if=/sdcard/engineering_cdt.img of=/dev/block/by-name/engineering_cdt_* bs=4M conv=fsync` <br/> 
 - `sync` <br/> 
 - `reboot bootloader` <br/> 
+
+----
+
+#### Credits:
+- 你的救星9008
+- And other people who confirmed this is working.
