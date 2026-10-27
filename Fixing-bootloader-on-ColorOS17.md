@@ -28,7 +28,7 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 - Termux
 
 #### Steps:
-1. Identify the active slot and make a note of whether it is `_a` or `_b`.<br/> 
+1. Identify the active slot and make a note of whether it is `_a` or `_b`. Replace x with a/b. <br/> 
 `su` <br/>
 `getprop ro.boot.slot_suffix`<br/> 
 
@@ -38,9 +38,9 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 3. Flash the files using following commands, one by one <br/> 
 
 - `su` <br/> 
-- `blockdev --setrw /dev/block/by-name/abl_a` <br/> 
-- `blockdev --setrw /dev/block/by-name/engineering_cdt_a` <br/> 
-- `dd if=/sdcard/abl.img of=/dev/block/by-name/abl_a bs=4M conv=fsync` <br/> 
-- `dd if=/sdcard/engineering_cdt.img of=/dev/block/by-name/engineering_cdt_a bs=4M conv=fsync` <br/> 
+- `blockdev --setrw /dev/block/by-name/abl_*` <br/> 
+- `blockdev --setrw /dev/block/by-name/engineering_cdt_*` <br/> 
+- `dd if=/sdcard/abl.img of=/dev/block/by-name/abl_* bs=4M conv=fsync` <br/> 
+- `dd if=/sdcard/engineering_cdt.img of=/dev/block/by-name/engineering_cdt_* bs=4M conv=fsync` <br/> 
 - `sync` <br/> 
 - `reboot bootloader` <br/> 
