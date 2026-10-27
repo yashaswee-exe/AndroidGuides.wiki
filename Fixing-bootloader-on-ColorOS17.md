@@ -8,6 +8,7 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 - Hit "Resolve OTA link"
 - Scroll down, select the above mentioned img in the dropdown and "download image"
 
+---- 
 
 ### Using fastbootD and PC:
 #### Steps:
