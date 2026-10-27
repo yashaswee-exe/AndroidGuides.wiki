@@ -3,7 +3,7 @@
 
 https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 
-- Ho to above link.
+- Go to above link.
 - Select device, last OOS/COS16 version.
 - Hit "Resolve OTA link"
 - Scroll down, select the above mentioned img in the dropdown and "download image"
