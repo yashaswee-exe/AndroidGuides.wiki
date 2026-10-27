@@ -38,12 +38,12 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 `su` <br/>
 `getprop ro.boot.slot_suffix`<br/> 
 
-> [!Important]
-> Replace * with a/b while running commands. <br/> 
-
 2. Rename the .img files as per your active slot by removing .img and adding _a/_b. So the files become, abl_a or abl_b and engineering_cdt_a or engineering_cdt_b.
 3. Transfer these files to your phone to `/sdcard/`.
 4. Flash the files using following commands, one by one <br/> 
+
+> [!Important]
+> Replace _* with _a/_b (as per Step 1) while running commands. <br/> 
 
 - `su` <br/> 
 - `blockdev --setrw /dev/block/by-name/abl_*` <br/> 
