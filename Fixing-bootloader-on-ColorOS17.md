@@ -16,7 +16,7 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 1. Reboot your phone in fastbootD using adb, by using <br/>
 `adb reboot fastboot`
 
-2. Flash the img files <br/>
+2. Flash the img files, one by one <br/>
 - `fastboot flash abl <drag-&-drop-img-file>`<br/>
 - `fastboot flash engineering_cdt <drag-&-drop-img-file>`<br/>
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20261028_024608_676.jpg)
@@ -39,7 +39,7 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 - `getprop ro.boot.slot_suffix`<br/> 
 
 2. Rename the .img files as per your active slot by removing .img and adding _a/_b. So the files become, abl_a or abl_b and engineering_cdt_a or engineering_cdt_b.
-3. Transfer these files to your phone to `/sdcard/`.
+3. Move the files to `/sdcard/`.
 4. Flash the files using following commands, one by one <br/> 
 
 > [!Important]
