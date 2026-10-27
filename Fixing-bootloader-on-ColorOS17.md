@@ -1,5 +1,16 @@
 ## Using fastbootD and PC.
+### Requirements:
+- PC
+- `abl.img` and `engineering_cdt.img`. You need to extract these from the last stable version that had fastboot mode working.
 
+## Steps:
+1. Reboot your phone in fastbootD using adb, by using <br/>
+`adb reboot fastboot`
+
+2. Flash the img files <br/>
+`fastboot flash abl <drag-&-drop-abl-img>`<br/>
+
+3. `fastboot reboot` <br/>
 
 ----
 ## Using only phone and root.
