@@ -36,16 +36,10 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 3. Transfer these files to your phone to `/sdcard/`.
 3. Flash the files using following commands, one by one <br/> 
 
-`su` <br/> 
- <br/> 
-`blockdev --setrw /dev/block/by-name/abl_a` <br/> 
- <br/> 
-`blockdev --setrw /dev/block/by-name/engineering_cdt_a` <br/> 
- <br/> 
-`dd if=/sdcard/abl.img of=/dev/block/by-name/abl_a bs=4M conv=fsync` <br/> 
- <br/> 
-`dd if=/sdcard/engineering_cdt.img of=/dev/block/by-name/engineering_cdt_a bs=4M conv=fsync` <br/> 
- <br/> 
-`sync` <br/> 
- <br/> 
-`reboot bootloader` <br/> 
+- `su` <br/> 
+- `blockdev --setrw /dev/block/by-name/abl_a` <br/> 
+- `blockdev --setrw /dev/block/by-name/engineering_cdt_a` <br/> 
+- `dd if=/sdcard/abl.img of=/dev/block/by-name/abl_a bs=4M conv=fsync` <br/> 
+- `dd if=/sdcard/engineering_cdt.img of=/dev/block/by-name/engineering_cdt_a bs=4M conv=fsync` <br/> 
+- `sync` <br/> 
+- `reboot bootloader` <br/> 
