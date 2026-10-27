@@ -1,9 +1,16 @@
-## Using fastbootD and PC.
-### Requirements:
-- PC
-- `abl.img` and `engineering_cdt.img`. You need to extract these from the last stable version that had fastboot mode working.
+## Perquisite:
+> `abl.img` and `engineering_cdt.img`. You need to extract these from the last stable version that had fastboot mode working.
 
-## Steps:
+https://roms.danielspringer.at/index.php?view=ota#ota-downloader
+
+- Ho to above link.
+- Select device, last OOS/COS16 version.
+- Hit "Resolve OTA link"
+- Scroll down, select the above mentioned img in the dropdown and "download image"
+
+
+### Using fastbootD and PC:
+#### Steps:
 1. Reboot your phone in fastbootD using adb, by using <br/>
 `adb reboot fastboot`
 
@@ -14,13 +21,13 @@
 3. `fastboot reboot` <br/>
 
 ----
-## Using only phone and root.
-### Requirements:
+### Using only phone and root.
+#### Requirements:
 - Root access - [GhostLock](https://github.com/YuKongA/ghostlock-app) (You will have to check if your device supports this) or KernelSu/Magisk
 - Termux
 - `abl.img` and `engineering_cdt.img`. You need to extract these from the last stable version that had fastboot mode working.
 
-### Steps:
+#### Steps:
 1. Identify the active slot and make a note of whether it is `_a` or `_b`.<br/> 
 `su` <br/>
 `getprop ro.boot.slot_suffix`<br/> 
