@@ -8,7 +8,8 @@
 `adb reboot fastboot`
 
 2. Flash the img files <br/>
-`fastboot flash abl <drag-&-drop-abl-img>`<br/>
+`fastboot flash abl <drag-&-drop-img-file>`<br/>
+`fastboot flash engineering_cdt <drag-&-drop-img-file>`<br/>
 
 3. `fastboot reboot` <br/>
 
@@ -21,7 +22,7 @@
 
 ### Steps:
 1. Identify the active slot and make a note of whether it is `_a` or `_b`.<br/> 
-`su` <br/> 
+`su` <br/>
 `getprop ro.boot.slot_suffix`<br/> 
 
 
@@ -30,9 +31,15 @@
 3. Flash the files using following commands, one by one <br/> 
 
 `su` <br/> 
+ <br/> 
 `blockdev --setrw /dev/block/by-name/abl_a` <br/> 
+ <br/> 
 `blockdev --setrw /dev/block/by-name/engineering_cdt_a` <br/> 
+ <br/> 
 `dd if=/sdcard/abl.img of=/dev/block/by-name/abl_a bs=4M conv=fsync` <br/> 
+ <br/> 
 `dd if=/sdcard/engineering_cdt.img of=/dev/block/by-name/engineering_cdt_a bs=4M conv=fsync` <br/> 
+ <br/> 
 `sync` <br/> 
+ <br/> 
 `reboot bootloader` <br/> 
