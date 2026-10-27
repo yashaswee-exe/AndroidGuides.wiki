@@ -15,8 +15,8 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 `adb reboot fastboot`
 
 2. Flash the img files <br/>
-`fastboot flash abl <drag-&-drop-img-file>`<br/>
-`fastboot flash engineering_cdt <drag-&-drop-img-file>`<br/>
+- `fastboot flash abl <drag-&-drop-img-file>`<br/>
+- `fastboot flash engineering_cdt <drag-&-drop-img-file>`<br/>
 
 3. `fastboot reboot` <br/>
 
