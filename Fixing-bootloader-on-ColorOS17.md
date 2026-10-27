@@ -34,7 +34,7 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 `getprop ro.boot.slot_suffix`<br/> 
 
 > [!Important]
-> Replace x with a/b while running commands. <br/> 
+> Replace * with a/b while running commands. <br/> 
 
 2. Rename the .img files as per your active slot by removing .img and adding _a/_b. So the files become, abl_a or abl_b and engineering_cdt_a or engineering_cdt_b.
 3. Transfer these files to your phone to `/sdcard/`.
