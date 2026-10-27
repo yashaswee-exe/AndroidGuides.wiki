@@ -1,5 +1,5 @@
 ## Perquisite:
-> 1. You had Unlocked Bootloader, before updating to COS17.
+> 1. You had Unlocked Bootloader, before updating to COS17. If you don't have an unlocked bootloader, refer Option #2.
 > 2. `abl.img` and `engineering_cdt.img`. You need to extract these from the last stable version that had fastboot mode working.
 
 https://roms.danielspringer.at/index.php?view=ota#ota-downloader
@@ -11,7 +11,7 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 
 ---- 
 
-### Using fastbootD and PC:
+### Option #1: Using fastbootD and PC:
 #### Steps:
 1. Reboot your phone in fastbootD using adb, by using <br/>
 `adb reboot fastboot`
@@ -27,7 +27,7 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20261028_024600_854.jpg)
 
 ----
-### Using only phone and root.
+### Option#2: Using only phone and root.
 #### Requirements:
 - Root access - [GhostLock](https://github.com/YuKongA/ghostlock-app) (You will have to check if your device supports this) or KernelSu/Magisk
 - Termux
