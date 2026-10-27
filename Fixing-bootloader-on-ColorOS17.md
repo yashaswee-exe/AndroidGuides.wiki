@@ -25,7 +25,6 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 #### Requirements:
 - Root access - [GhostLock](https://github.com/YuKongA/ghostlock-app) (You will have to check if your device supports this) or KernelSu/Magisk
 - Termux
-- `abl.img` and `engineering_cdt.img`. You need to extract these from the last stable version that had fastboot mode working.
 
 #### Steps:
 1. Identify the active slot and make a note of whether it is `_a` or `_b`.<br/> 
