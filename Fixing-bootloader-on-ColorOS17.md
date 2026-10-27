@@ -19,8 +19,12 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 2. Flash the img files <br/>
 - `fastboot flash abl <drag-&-drop-img-file>`<br/>
 - `fastboot flash engineering_cdt <drag-&-drop-img-file>`<br/>
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20261028_024608_676.jpg)
 
 3. `fastboot reboot` <br/>
+
+#### Result:
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20261028_024600_854.jpg)
 
 ----
 ### Using only phone and root.
