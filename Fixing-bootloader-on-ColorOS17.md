@@ -1,5 +1,5 @@
 ## Perquisite:
-> 1. You had Unlocked Bootloader, before updating to COS17. If you don't have an unlocked bootloader, refer Option #2.
+> 1. You had Unlocked Bootloader, before updating to COS17. If you don't have an unlocked bootloader, and already on COA17 CN refer Option #2.
 > 2. `abl.img` and `engineering_cdt.img`. You need to extract these from the last stable version that had fastboot mode working.
 
 https://roms.danielspringer.at/index.php?view=ota#ota-downloader
