@@ -33,7 +33,7 @@ https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 - Termux
 
 #### Steps:
-1. Identify the active slot and make a note of whether it is `_a` or `_b`. 
+1. Identify the active slot and make a note of whether it is `_a` or `_b`. Run the following commands in Termux:
 
 - `su` <br/>
 - `getprop ro.boot.slot_suffix`<br/> 
