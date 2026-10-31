@@ -1,17 +1,21 @@
-## Fastboot OTA Flasher
+### Fastboot OTA Flasher
 
 A tool for flashing OTA zip packages (both **stock** and **custom ROMs**) via **fastboot**.
 
+> [!Note]
+> This tool only for Windows.
+Linux/mac users can try [this tool](https://github.com/mrFrok/LibreFastbootFirmwareFlasher), steps should be fairly similar.
+
 ---
 
-## Disclaimer
+### Disclaimer
 
 > [!Important]
-> Flashing firmware carries risk. This tool is an UNOFFICIAL method. You are solely responsible for any damage, data loss, or bricked devices. Back up your data and double-check ARB values before flashing.
+> This tool is an UNOFFICIAL method and carries risk. You are solely responsible for any damage, data loss, or bricked devices. Back up your data and double-check ARB values before flashing.
 
 ---
 
-### Important: Anti-Rollback Protection (ARB)
+#### Important: Anti-Rollback Protection (ARB)
 
 > [!Important]
 > Stock ROMs ship with **Anti-Rollback (ARB)** protection. Each OTA carries an ARB index, and your device will brick with packages with an index lower than what it has already burned in.
@@ -68,5 +72,5 @@ fastboot devices
 
 ---
 
-## Credits
+### Credits
 Tool shared via the [gt3neo5hub](https://t.me/gt3neo5hub) Telegram community.
