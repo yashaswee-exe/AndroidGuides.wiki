@@ -1,6 +1,15 @@
+> [!Note]
+> Oppo has broken fastboot mode on CN devices running COS17, global (non CN) devices are fine.
+
+> [!Warning]
+> If you are yet to update and keep bootloader unlocked for future, better unlock and then update to COS17.
+
+> [!Note]
+> If you don't have an unlocked bootloader, and already on COS17 CN refer Option #2.
+
 ## Perquisite:
-> 1. You had unlocked bootloader, before updating to COS17. If you don't have an unlocked bootloader, and already on COS17 CN refer Option #2.
-> 2. `abl.img` and `engineering_cdt.img`. You need to extract these from the last stable version that had fastboot mode working.
+1. You had unlocked bootloader, before updating to COS17. 
+2. `abl.img` and `engineering_cdt.img`. You need to extract these from the last stable version that had fastboot mode working.
 
 https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 
