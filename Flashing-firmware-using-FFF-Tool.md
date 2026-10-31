@@ -4,15 +4,22 @@ A tool for flashing OTA zip packages (both **stock** and **custom ROMs**) via **
 
 ---
 
-### ⚠️ Important: Anti-Rollback Protection (ARB)
+## Disclaimer
 
-> **Read this before flashing a stock ROM.**
+> [!Important]
+> Flashing firmware carries risk. This tool is an UNOFFICIAL method. You are solely responsible for any damage, data loss, or bricked devices. Back up your data and double-check ARB values before flashing.
 
-Stock ROMs ship with **Anti-Rollback (ARB)** protection. Each OTA carries an ARB index, and your device will refuse (or brick on) packages with an index lower than what it has already burned in.
+---
 
-- ✅ **Only flash OTAs with `arb=1`.**
-- ❌ Flashing an OTA with a different ARB value can **permanently brick your device**.
-- Research how ARB works on your device and verify the OTA's ARB value *before* you flash.
+### Important: Anti-Rollback Protection (ARB)
+
+> [!Important]
+> Stock ROMs ship with **Anti-Rollback (ARB)** protection. Each OTA carries an ARB index, and your device will brick with packages with an index lower than what it has already burned in.
+
+- `arb=1`: You can only flash other arb=1 firmwares.
+- `arb=0`: If the status of your latest firmware is arb=0, you can free to flash any firmware you choose.
+
+[Find arb status for your device here](https://bartixxx32.github.io/OnePlus-antirollchecker/)
 
 Custom ROMs are also affected with this, do your due diligence before proceeding ahead.
 
@@ -61,13 +68,5 @@ fastboot devices
 
 ---
 
-## Disclaimer
-
-Flashing firmware carries risk. This tool is provided **as is**, without warranty of any kind. You are solely responsible for any damage, data loss, or bricked devices. Back up your data and double-check ARB values before flashing.
-
----
-
 ## Credits
-
-- Tool shared via the [gt3neo5hub](https://t.me/gt3neo5hub) Telegram community.
-- Video tutorial credit: see the link above.
+Tool shared via the [gt3neo5hub](https://t.me/gt3neo5hub) Telegram community.
