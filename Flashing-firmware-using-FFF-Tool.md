@@ -26,7 +26,8 @@ Linux/mac users can try [this tool](https://github.com/mrFrok/LibreFastbootFirmw
 
 [Find arb status for your device here](https://bartixxx32.github.io/OnePlus-antirollchecker/)
 
-Custom ROMs are also affected with this, do your due diligence before proceeding ahead.
+> [!Note]
+> Custom ROMs are also affected with this, do your due diligence before proceeding ahead.
 
 ---
 
