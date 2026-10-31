@@ -1,4 +1,4 @@
-# Fastboot Firmware Flasher
+## Fastboot Firmware Flasher
 
 A tool for flashing OTA zip packages (both **stock** and **custom ROMs**) via **fastboot**.
 
