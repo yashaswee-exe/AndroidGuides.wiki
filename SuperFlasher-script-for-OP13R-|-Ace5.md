@@ -1,3 +1,7 @@
+> [! Warning]
+> This method is dead and reached EOL. Instead use FFF Tool.
+
+
 ## Credits
 > All credits goes to Jonas/docnok63/danielspringer.
 
