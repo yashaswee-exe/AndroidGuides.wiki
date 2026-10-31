@@ -35,6 +35,7 @@ Custom ROMs are also affected with this, do your due diligence before proceeding
 | Resource | Link |
 |---|---|
 | 📄 Tool download | [Here](https://t.me/gt3neo5hub/521/490635) |
+| ⚙️ OTA zip | [Here](https://roms.danielspringer.at/ota.php) |
 | 🎥 Video tutorial | [Here](https://t.me/gt3neo5hub/521/343021) |
 | 🇮🇳 Hindi tutorial | [Here](https://youtu.be/SPYDUkDz078?si=Ynk2BYH5--Gt8Wan) |
 | 📚 Another tutorial | [Here](https://youtu.be/A64FokEjBmo?si=8ebX7RUUFYqlUT2v) |
