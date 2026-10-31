@@ -75,3 +75,5 @@ fastboot devices
 
 ### Credits
 Tool shared via the [gt3neo5hub](https://t.me/gt3neo5hub) Telegram community.
+
+---
