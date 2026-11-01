@@ -35,12 +35,10 @@
 ---
 
 ## Locking the bootloader 
-1. 
-(a) Make sure you are completely stock, if not, flash the modified partition like boot, init_boot, recovery etc first. <br/>
+1. (a) Make sure you are completely stock, if not, flash the modified partition like boot, init_boot, recovery etc first. <br/>
 (b) If you are not sure what partitions are modified, flash the complete firmware using [FFF tool with OTA zip](https://github.com/yashaswee-exe/AndroidGuides/wiki/Flashing-firmware-using-FFF-Tool) <br/>
 
-2. 
-(a) You should have the same firmware on both slots. To make this happen, local install your current firmware once again. <br/>
+2. (a) You should have the same firmware on both slots. To make this happen, local install your current firmware once again. <br/>
 (b) You can download the full ota zip from [here](https://roms.danielspringer.at/ota.php) <br/>
 
 3. Once you are absolutely sure about the above 2 points, then boot into fastboot and execute:
