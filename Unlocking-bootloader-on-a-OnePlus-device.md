@@ -6,11 +6,11 @@
 
 ### 📋 Prerequisites
 
-👉 **Tools:** Download latest [platform-tools](https://developer.android.com/tools/releases/platform-tools).
+- **Tools:** Download latest [platform-tools](https://developer.android.com/tools/releases/platform-tools).
+- **Drivers:** Windows users should ensure the device is recognized in Device Manager without errors.
 
-👉 **Drivers:** Windows users should ensure the device is recognized in Device Manager without errors.
-
-👉 Make sure to remove PIN/password and logout if all google accounts.
+> [!Tip]
+> Make sure to remove PIN/password and logout of all google accounts.
 
 ---
 
@@ -18,19 +18,20 @@
 
 1.  Enable **Developer Options** (Settings > About Phone > Tap 'Build Number' 7 times).
 2.  Enable **OEM Unlocking** and **USB Debugging** in Developer Options.
-3.  Connect the device to your PC and run:
+3.  Download and extract platform tools from above. Open cmd window in the extracted platform tools folder.
+4. Connect the device to your PC and run:
     ```bash
     adb reboot bootloader
     ```
-4.  Once in fastboot mode, verify connection:
+5.  Once in fastboot mode, verify connection:
     ```bash
     fastboot devices
     ```
-5.  Unlock the bootloader:
+6.  Unlock the bootloader:
     ```bash
     fastboot flashing unlock
     ```
-6.  Follow the on-screen prompts on the device to confirm the unlock. The device will factory reset and reboot.
+7.  Follow the on-screen prompts on the device to confirm the unlock. The device will factory reset and reboot.
 
 ---
 
@@ -42,6 +43,9 @@
 (b) You can download the full ota zip from [here](https://roms.danielspringer.at/ota.php) <br/>
 
 3. Once you are absolutely sure about the above 2 points, then boot into fastboot and execute:
+
+> [!Warning]
+> Executing this command will wipe your data.
 ```
 fastboot flashing lock
 ```
