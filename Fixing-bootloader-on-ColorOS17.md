@@ -7,7 +7,7 @@
 > [!Note]
 > If you don't have an unlocked bootloader, and already on COS17 CN, refer Option #2.
 
-## Perquisite:
+## Perquisites:
 1. You had unlocked bootloader, before updating to COS17. 
 2. `abl.img` and `engineering_cdt.img`. You need to extract these from the last stable version that had fastboot mode working.
 
