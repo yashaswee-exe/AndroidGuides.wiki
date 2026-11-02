@@ -41,12 +41,15 @@
 |---|---|
 | 📄 FFF Tool | [Here](https://t.me/gt3neo5hub/492871) |
 | ⚙️ OTA zip | [Here](https://roms.danielspringer.at/ota.php) |
+
+### 📋 Prerequisites
 1. (a) Make sure you are completely stock, partition like boot, init_boot, recovery etc should be unmodified. <br/>
 (b) If you are not sure what partitions are modified, just flash the complete firmware using [FFF tool with OTA zip](https://github.com/yashaswee-exe/AndroidGuides/wiki/Flashing-firmware-using-FFF-Tool) <br/>
 
 2. You should have the same firmware on both slots. To make this happen, local install your current firmware once again. <br/>
 
-3. Once you are absolutely sure about the above 2 points, then boot into fastboot and execute:
+#### Steps
+Once you are absolutely sure about the above 2 points, then boot into fastboot and execute:
 
 > [!Warning]
 > Executing this command will wipe your data.
