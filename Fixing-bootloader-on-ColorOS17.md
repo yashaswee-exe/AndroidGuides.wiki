@@ -1,5 +1,5 @@
 > [!Warning]
-> Oppo broke fastboot mode on CN devices running COS17, global (non CN) devices are fine.
+> Oppo broke fastboot mode on CN devices running COS17, global (non CN) devices are fine. DON'T TRY TO LOCK THE BOOTLOADER AFTER FOLLOWING THIS, YOU'LL PROBABLY BRICK.
 
 > [!Tip]
 > If you are yet to update and planning on unlocking in the future, better unlock and then update to COS17.
