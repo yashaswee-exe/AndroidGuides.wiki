@@ -1,5 +1,6 @@
 ## Fastboot Firmware Flasher
-![Platform](https://img.shields.io/badge/Platform-OxygenOS/ColorOS-blue) <br/>
+![Firmware](https://img.shields.io/badge/Firmware-OxygenOS/ColorOS-blue)
+![Platform](https://img.shields.io/badge/Platform-Windows-Yellow)
 ![Requirement](https://img.shields.io/badge/Requirement-Unlocked%20Bootloader-red)
 
 A tool for flashing OTA zip packages (both **stock** and **custom ROMs**) via **fastboot**.
