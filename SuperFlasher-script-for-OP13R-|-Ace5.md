@@ -1,5 +1,5 @@
 > [!Warning]
-> This method is dead and reached EOL. Instead use FFF Tool.
+> This method is dead and reached EOL. Instead use [FFF Tool](https://github.com/yashaswee-exe/AndroidGuides/wiki/Flashing-firmware-using-FFF-Tool).
 
 
 ## Credits
