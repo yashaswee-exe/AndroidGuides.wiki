@@ -9,12 +9,11 @@
 
 ## Perquisites:
 1. You had unlocked bootloader, before updating to COS17. 
-2. `abl.img` and `engineering_cdt.img`. You need to extract these from the CN COS16 OTA.
+2. `abl.img` and `engineering_cdt.img`.
 
-https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 
-- Go to above link.
-- Select device, very last OOS/COS16 version.
+- Go to https://roms.danielspringer.at/index.php?view=ota#ota-downloader.
+- Select device, very last COS16 version.
 - Hit "Resolve OTA link"
 - Scroll down, select the above mentioned img in the dropdown and "download image"
 
