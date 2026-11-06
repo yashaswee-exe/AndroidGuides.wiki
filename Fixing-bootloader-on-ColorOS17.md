@@ -9,7 +9,7 @@
 
 ## Perquisites:
 1. You had unlocked bootloader, before updating to COS17. 
-2. `abl.img` and `engineering_cdt.img`. You need to extract these from the last stable version that had fastboot mode working.
+2. `abl.img` and `engineering_cdt.img`. You need to extract these from the CN COS16 OTA.
 
 https://roms.danielspringer.at/index.php?view=ota#ota-downloader
 
