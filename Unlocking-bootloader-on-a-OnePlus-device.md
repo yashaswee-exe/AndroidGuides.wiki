@@ -1,5 +1,5 @@
 ## Unlocking the bootloader 
-> [!Warning]
+> [!Caution]
 > Unlocking/locking the bootloader will wipe all user data. Proceed with caution and make backup of all important files.
 
 ---
