@@ -13,7 +13,7 @@ Linux/mac users can try [this tool](https://github.com/mrFrok/LibreFastbootFirmw
 
 ### Disclaimer
 
-> [!Warning]
+> [!Caution]
 > Bootloader must be unlocked.
 > This tool is an UNOFFICIAL method and carries risk. You are solely responsible for any damage, data loss, or bricked devices. Back up your data and double-check ARB values before flashing.
 
