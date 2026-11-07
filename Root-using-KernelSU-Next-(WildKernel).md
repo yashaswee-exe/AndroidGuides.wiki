@@ -57,6 +57,11 @@ If you want to remove root or fix boot issues, flash stock boot.img and init_boo
 
 You must obtain the `init_boot.img` matching your exact OxygenOS version.
 
+- Go to https://roms.danielspringer.at/index.php?view=ota#ota-downloader.
+- Select device, version etc.
+- Hit "Resolve OTA link"
+Scroll down, select init_boot in the dropdown and "download image"
+
 ---
 
 ### Step 2 – Install KernelSU Next
