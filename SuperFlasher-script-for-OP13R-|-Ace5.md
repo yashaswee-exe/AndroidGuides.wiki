@@ -1,20 +1,15 @@
-> [!Warning]
-> This method is dead and reached EOL. Instead use [FFF Tool](https://github.com/yashaswee-exe/AndroidGuides/wiki/Flashing-firmware-using-FFF-Tool).
-
-
 ## Credits
-> All credits goes to Jonas/docnok63/danielspringer.
+> All credits goes to Jonas.
 
 ## Notes
 You can use these flasher script to 
 * Switch region.
 * Restore the system in case of a soft-brick/bootloop.
 * Update an unlocked device. (Recently, Oppo has blocked local install on unlocked devices)
-* Revert back to Stock ROM from a custom /international ROM.
+* Revert back to Stock ROM from a custom /different region firmware.
 
 ## Getting started
-* Download super flasher according to your device configuration: [Oneplus 13R](https://roms.danielspringer.at/index.php?dir=Oneplus+13R%2FSuper+Flashers) | [Ace5](https://roms.danielspringer.at/index.php?dir=Oneplus+Ace+5%2FSuper+Flashers)
-* If you want to switch ColorOS to OxygenOS on Ace 5 download [this super flasher](https://roms.danielspringer.at/index.php?dir=Oneplus+Ace+5%2FOxygenOS%2FSuper+Flashers) instead.
+* If you don't already have the flasher. Go through this [Flasher Builder Tool](https://github.com/koaaN/Flasher_Builder) and generate the flasher.
 * At any point if it's saying "waiting for devices", you need to update your drivers.
 
 ## Lets start
@@ -40,7 +35,7 @@ adb reboot bootloader
 
 7. Wait for the flasher to do it's job, and your phone should reboot on its own.
 
-> [!Important]
+> [!Caution]
 > If you are planning to lock the bootloader, make sure to local install the exact same version after booting into system. Then only run the following command:
 ```bash
 fastboot flashing lock
