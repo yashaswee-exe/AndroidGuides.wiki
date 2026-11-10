@@ -43,8 +43,14 @@
 #### Steps:
 1. Identify the active slot and make a note of whether it is `_a` or `_b`. Run the following commands in Termux:
 
-- `su` <br/>
-- `getprop ro.boot.slot_suffix`<br/> 
+```
+su
+```
+
+```
+getprop ro.boot.slot_suffix
+```
+
 
 2. Rename the .img files as per your active slot by removing .img and adding _a/_b. So the files become, abl_a or abl_b and engineering_cdt_a or engineering_cdt_b.
 3. Move the files to `/sdcard/`.
@@ -53,13 +59,27 @@
 > [!Important]
 > Replace _* with _a/_b (as per Step 1) while running commands. <br/> 
 
-- `su` <br/> 
-- `blockdev --setrw /dev/block/by-name/abl_*` <br/> 
-- `blockdev --setrw /dev/block/by-name/engineering_cdt_*` <br/> 
-- `dd if=/sdcard/abl.img of=/dev/block/by-name/abl_* bs=4M conv=fsync` <br/> 
-- `dd if=/sdcard/engineering_cdt.img of=/dev/block/by-name/engineering_cdt_* bs=4M conv=fsync` <br/> 
-- `sync` <br/> 
-- `reboot bootloader` <br/> 
+```
+su
+```
+```
+blockdev --setrw /dev/block/by-name/abl_*
+```
+```
+blockdev --setrw /dev/block/by-name/engineering_cdt_*
+``` 
+```
+dd if=/sdcard/abl.img of=/dev/block/by-name/abl_* bs=4M conv=fsync
+``` 
+```
+dd if=/sdcard/engineering_cdt.img of=/dev/block/by-name/engineering_cdt_* bs=4M conv=fsync
+```
+```
+sync
+``` 
+```
+reboot bootloader
+``` 
 
 ----
 
