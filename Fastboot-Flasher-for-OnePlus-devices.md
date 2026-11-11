@@ -28,6 +28,7 @@
 * Verify the `save package` location in the very bottom and hit `Build package`.
 * Wait for the build to complete.
 * Once `package complete` > Open Output folder.
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot%202026-11-11%20221812.jpg)
 
 ---
 ### Executing the Flasher
