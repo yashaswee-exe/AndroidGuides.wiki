@@ -7,7 +7,7 @@
 * Update an unlocked device. (Recently, Oppo has blocked local install on unlocked devices)
 * Revert back to Stock ROM from a custom /different region firmware.
 ---
-### Generating the Flasher
+### Building the Flasher
 * If you already have a flasher, skip this step. If not, download the [Flasher Builder Tool from here](https://github.com/koaaN/Flasher_Builder/releases).
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/image.png)
 
@@ -55,7 +55,7 @@ adb reboot bootloader
 7. Wait for the flasher to do its job, and your phone should reboot on its own.
 
 > [!Caution]
-> If you are planning to lock the bootloader, make sure to `local install` the exact same version after booting into system. Then only run the following command. Also, if you have a CN device, locking bootloader with international firmware will break OTA.
+> If you are planning to lock the bootloader, make sure to `local install` the exact same version after booting into system. Then only run the following command. Also, if you have a CN device, locking bootloader with international firmware will break the OTA.
 ```bash
 fastboot flashing lock
 ```
