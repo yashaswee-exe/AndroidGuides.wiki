@@ -7,10 +7,8 @@
 > [!Note]
 > If you don't have an unlocked bootloader, and already on COS17 CN, refer Option #2.
 
-## Perquisites:
-1. You had unlocked bootloader, before updating to COS17. 
-2. `abl.img` and `engineering_cdt.img`.
-
+## Files required:
+`abl.img` and `engineering_cdt.img`.
 
 - Go to https://roms.danielspringer.at/index.php?view=ota#ota-downloader.
 - Select device, very last COS16 version.
