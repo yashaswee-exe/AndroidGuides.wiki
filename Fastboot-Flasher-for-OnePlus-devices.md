@@ -1,5 +1,5 @@
 ### Credits 🫡
-> All credits go to Jonas.
+> All credits go to Jonas .
 --- 
 ### You can use these flashers to 
 * Switch region.
