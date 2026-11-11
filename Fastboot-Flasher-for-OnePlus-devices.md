@@ -54,7 +54,7 @@ adb reboot bootloader
 7. Wait for the flasher to do it's job, and your phone should reboot on its own.
 
 > [!Caution]
-> If you are planning to lock the bootloader, make sure to local install the exact same version after booting into system. Then only run the following command. Also, if you have a CN device, locking b ootload with internation firmware will break OTA.
+> If you are planning to lock the bootloader, make sure to `local install` the exact same version after booting into system. Then only run the following command. Also, if you have a CN device, locking bootloader with international firmware will break OTA.
 ```bash
 fastboot flashing lock
 ```
