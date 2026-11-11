@@ -20,7 +20,8 @@ If don't have, download the [Flasher Builder Tool from here](https://github.com/
 #### Step 2: Downloading bloats
 * The tool will automatically decide & download what all bloats are required based on device's configuration you selected in Step 1 _(so select it correctly)_.
 * Click on `Download bloat`.
-* Wait for the download to complete, and you should see `Already downloaded`.
+* Wait for the download to complete. ⌛ 
+* Once completed, you should see `Already downloaded`.
 
 #### Step 3: Provide OTA.zip of the firmware version you want to install
 * Go to https://roms.danielspringer.at/ota.php
