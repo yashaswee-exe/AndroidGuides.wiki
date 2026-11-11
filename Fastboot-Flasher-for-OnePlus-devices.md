@@ -16,7 +16,7 @@
 > 1. You need to select the device, like Ace 5, 13R etc and NOT the firmware region you are on.
 > 2. Flasher Type:  If you are switching region, then you need to select "Super Flasher"; if you are already on your device's stock region, you have to select "Regional Flasher".
 
-#### Step 2: Downloading blots
+#### Step 2: Downloading bloats
 * Tool will automatically decide what all bloats are required based on device's configuration you selected in Step 1 _(so select it correctly)_.
 * Click on `Download bloat`.
 * Wait for the download to complete, and you should see `Already downloaded`.
