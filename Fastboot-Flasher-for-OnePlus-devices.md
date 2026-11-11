@@ -24,14 +24,14 @@
 #### Step 3: Provide OTA.zip of the firmware version you want to install
 * Go to https://roms.danielspringer.at/ota.php
 * Select `Device`, `Region` & `Version` correctly > Open Firmware > Copy OTA link.
-* Come back to Flasher Builder tool > 03 > Select `Download URl` > Paste the OTA link you just copied.
+* Come back to Flasher Builder tool > 03 > Select `Download URL` tab > Paste the OTA link you just copied.
 * Verify the `save package` location in the very bottom and hit `Build package`.
 * Wait for the build to complete.
-* Once `package complete` > Open Output folder > Extract the zip.
+* Once `package complete` > Open Output folder.
 
 ---
 ### Executing the Flasher
-1. Extract the super flasher zip. 
+1. Extract the flasher zip. 
 
 2. Reboot your phone into Fastboot mode:
 ```bash
@@ -41,7 +41,7 @@ adb reboot bootloader
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250809_155832_881.jpg)
 
-4. When Prompted select "English" as the language on phone, do not press any button after that.
+4. When prompted select "English" as the language on the phone, do not press any button after that.
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-154127-display-18.png)
 
@@ -51,7 +51,7 @@ adb reboot bootloader
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-154643-display-18.png)
 
-7. Wait for the flasher to do it's job, and your phone should reboot on its own.
+7. Wait for the flasher to do its job, and your phone should reboot on its own.
 
 > [!Caution]
 > If you are planning to lock the bootloader, make sure to `local install` the exact same version after booting into system. Then only run the following command. Also, if you have a CN device, locking bootloader with international firmware will break OTA.
