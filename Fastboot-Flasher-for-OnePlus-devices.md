@@ -8,16 +8,16 @@
 * Revert back to Stock ROM from a custom /different region firmware.
 ---
 ### Generating the Flasher
-* If you already have a flasher, skip this step, if not, download the [Flasher Builder Tool from here](https://github.com/koaaN/Flasher_Builder/releases).
+* If you already have a flasher, skip this step. If not, download the [Flasher Builder Tool from here](https://github.com/koaaN/Flasher_Builder/releases).
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/image.png)
 
 #### Step 1: Select the `device`, `region` and `flasher type` you are generating
 > [!Note]
 > 1. You need to select the device, like Ace 5, 13R etc and NOT the firmware region you are on.
-> 2. Flasher Type:  if you are switching regions then you need to select "Super Flasher"; if you are already on your device's stock region, you have to selct "Regional Flasher".
+> 2. Flasher Type:  If you are switching region, then you need to select "Super Flasher"; if you are already on your device's stock region, you have to select "Regional Flasher".
 
 #### Step 2: Downloading blots
-* Tool will automatically decide what all bloats are required based on device configuration you selected in Step 1 _(so select it correctly)_.
+* Tool will automatically decide what all bloats are required based on device's configuration you selected in Step 1 _(so select it correctly)_.
 * Click on `Download bloat`.
 * Wait for the download to complete, and you should see `Already downloaded`.
 
@@ -26,7 +26,9 @@
 * Select `Device`, `Region` & `Version` correctly > Open Firmware > Copy OTA link.
 * Come back to Flasher Builder tool > 03 > Select `Download URl` > Paste the OTA link you just copied.
 * Verify the `save package` location in the very bottom and hit `Build package`.
-* Wait for the build to complete, you ccan check the f
+* Wait for the build to complete.
+* Once `package complete` > Open Output folder > Extract the zip.
+
 ---
 ### Executing the Flasher
 1. Extract the super flasher zip. 
