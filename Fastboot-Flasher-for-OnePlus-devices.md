@@ -26,8 +26,8 @@ If don't have, download the [Flasher Builder Tool from here](https://github.com/
 * Go to https://roms.danielspringer.at/ota.php
 * Select `Device`, `Region` & `Version` correctly > Open Firmware > Copy OTA link.
 * Come back to Flasher Builder tool > 03 > Select `Download URL` tab > Paste the OTA link you just copied.
-* Verify the `save package` location in the very bottom and hit `Build package`.
-* Wait for the build to complete.
+* Hit `Build package`.
+* Wait for the build to complete. ⌛
 * Once `package complete` > `Open Output folder`.
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot%202026-11-11%20221812.jpg)
 
