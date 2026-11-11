@@ -1,5 +1,5 @@
-### Credits
-> All credits goes to Jonas.
+### Credits 🫡
+> All credits go to Jonas.
 --- 
 ### You can use these flashers to 
 * Switch region.
@@ -14,10 +14,10 @@
 #### Step 1: Select the `device`, `region` and `flasher type` you are generating
 > [!Note]
 > 1. You need to select the device, like Ace 5, 13R etc and NOT the firmware region you are on.
-> 2. Flasher Type:  If you are switching region, then you need to select "Super Flasher"; if you are already on your device's stock region, you have to select "Regional Flasher".
+> 2. Flasher Type:  If you are switching region, you need to select "Super Flasher"; if you are already on your device's stock region, you have to select "Regional Flasher".
 
 #### Step 2: Downloading bloats
-* Tool will automatically decide what all bloats are required based on device's configuration you selected in Step 1 _(so select it correctly)_.
+* The tool will automatically decide & download what all bloats are required based on device's configuration you selected in Step 1 _(so select it correctly)_.
 * Click on `Download bloat`.
 * Wait for the download to complete, and you should see `Already downloaded`.
 
@@ -27,7 +27,7 @@
 * Come back to Flasher Builder tool > 03 > Select `Download URL` tab > Paste the OTA link you just copied.
 * Verify the `save package` location in the very bottom and hit `Build package`.
 * Wait for the build to complete.
-* Once `package complete` > Open Output folder.
+* Once `package complete` > `Open Output folder`.
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot%202026-11-11%20221812.jpg)
 
 ---
@@ -38,11 +38,11 @@
 ```bash
 adb reboot bootloader
 ```
-3. Run the bat file Super_Flasher13R.bat
+3. Run the .bat file xxxxx.bat
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250809_155832_881.jpg)
 
-4. When prompted select "English" as the language on the phone, do not press any button after that.
+4. When prompted, select "English" as the language on the phone, do not press any button after that.
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-154127-display-18.png)
 
