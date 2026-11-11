@@ -1,18 +1,34 @@
-## Credits
+### Credits
 > All credits goes to Jonas.
-
-## Notes
-You can use these flasher script to 
+--- 
+### You can use these flashers to 
 * Switch region.
 * Restore the system in case of a soft-brick/bootloop.
 * Update an unlocked device. (Recently, Oppo has blocked local install on unlocked devices)
 * Revert back to Stock ROM from a custom /different region firmware.
+---
+### Generating the Flasher
+* If you already have a flasher, skip this step, if not, download the [Flasher Builder Tool from here](https://github.com/koaaN/Flasher_Builder/releases).
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/image.png)
 
-## Getting started
-* If you don't already have the flasher. Go through this [Flasher Builder Tool](https://github.com/koaaN/Flasher_Builder) and generate the flasher.
-* At any point if it's saying "waiting for devices", you need to update your drivers.
+#### Step 1: Select the `device`, `region` and `flasher type` you are generating
+> [!Note]
+> 1. You need to select the device, like Ace 5, 13R etc and NOT the firmware region you are on.
+> 2. Flasher Type:  if you are switching regions then you need to select "Super Flasher"; if you are already on your device's stock region, you have to selct "Regional Flasher".
 
-## Lets start
+#### Step 2: Downloading blots
+* Tool will automatically decide what all bloats are required based on device configuration you selected in Step 1 _(so select it correctly)_.
+* Click on `Download bloat`.
+* Wait for the download to complete, and you should see `Already downloaded`.
+
+#### Step 3: Provide OTA.zip of the firmware version you want to install
+* Go to https://roms.danielspringer.at/ota.php
+* Select `Device`, `Region` & `Version` correctly > Open Firmware > Copy OTA link.
+* Come back to Flasher Builder tool > 03 > Select `Download URl` > Paste the OTA link you just copied.
+* Verify the `save package` location in the very bottom and hit `Build package`.
+* Wait for the build to complete, you ccan check the f
+---
+### Executing the Flasher
 1. Extract the super flasher zip. 
 
 2. Reboot your phone into Fastboot mode:
@@ -36,7 +52,9 @@ adb reboot bootloader
 7. Wait for the flasher to do it's job, and your phone should reboot on its own.
 
 > [!Caution]
-> If you are planning to lock the bootloader, make sure to local install the exact same version after booting into system. Then only run the following command:
+> If you are planning to lock the bootloader, make sure to local install the exact same version after booting into system. Then only run the following command. Also, if you have a CN device, locking b ootload with internation firmware will break OTA.
 ```bash
 fastboot flashing lock
 ```
+
+---
