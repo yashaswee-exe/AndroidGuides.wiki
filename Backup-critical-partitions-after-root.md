@@ -41,7 +41,8 @@ su -c dd if=/dev/block/bootdevice/by-name/persist of=/sdcard/Download/persist.im
 
 The files are saved to your **Downloads** folder.
 
-> ⚠️ **Move these files to your PC (and ideally a second location such as cloud storage) for safe keeping.** A backup that only lives on the phone is lost if the phone's storage gets wiped or damaged.
+> [!Note]
+> **Move these files to your PC (and ideally a second location such as cloud storage) for safe keeping.** A backup that only lives on the phone is lost if the phone's storage gets wiped or damaged.
 
 
 ### Restore
