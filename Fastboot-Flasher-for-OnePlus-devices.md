@@ -56,13 +56,15 @@ adb reboot bootloader
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-154127-display-18.png)
 
-5. Hit enter on the terminal screen to continue flashing and wait for the flasher to finish installation.
+5. Hit `Enter` on the terminal screen to continue flashing and wait for the flasher to finish installation.
 
-6. Select "Format" when prompted to format the device
+6. Select "Format" on the device, if prompted to format the device.
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-154643-display-18.png)
 
-7. Wait for the flasher to do its job, and your phone should reboot on its own.
+7. Wait for the flasher to do its job. ⌛ Follow on-screen instructions and your phone should reboot on its own, once completed.
+
+---
 
 > [!Caution]
 > If you are planning to lock the bootloader, and you have a CN device, locking bootloader with international firmware will break the OTA.
