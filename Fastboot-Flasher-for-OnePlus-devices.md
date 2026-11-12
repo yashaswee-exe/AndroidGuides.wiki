@@ -36,13 +36,19 @@ If don't have, download the [Flasher Builder Tool from here](https://github.com/
 
 ---
 ### Executing the Flasher
+> [!Important]
+> Once the flashing has started, pay attention, it will instruct you the things you need to do during the flashing process on the phone. Follow the instructions as it is, do not do anything extra/ahead.
+
+> [!Note]
+> If it is saying "waiting for device", you need to update drivers. [Here is a quick guide.](https://t.me/fix_fastboot_drivers/23) and the flashing process will resume on its own, you don't have to restart the process.
+
 1. Extract the flasher zip. 
 
 2. Reboot your phone into Fastboot mode:
 ```bash
 adb reboot bootloader
 ```
-3. Run the .bat file, if you are on Windows or  .sh if you are on Linux.
+3. Run the `.bat` file, if you are on Windows or `.sh` if you are on Linux.
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250809_155832_881.jpg)
 
