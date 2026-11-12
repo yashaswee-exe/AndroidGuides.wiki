@@ -42,7 +42,7 @@ If don't have, download the [Flasher Builder Tool from here](https://github.com/
 ```bash
 adb reboot bootloader
 ```
-3. Run the .bat file xxxxx.bat
+3. Run the .bat file, if you are on Windows or  .sh if you are on Linux.
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250809_155832_881.jpg)
 
