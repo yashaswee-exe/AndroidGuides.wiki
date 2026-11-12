@@ -24,7 +24,7 @@ If don't have, download the [Flasher Builder Tool from here](https://github.com/
 * Once completed, you should see `Already downloaded`.
 
 #### Step 3: Provide OTA.zip of the firmware version you want to install
-> [!Important]
+> [!Caution]
 > If you have a CN Ace 5 and you want to convert to 13R IN, you need the 13R IN firmware link.
 * Go to https://roms.danielspringer.at/ota.php
 * Select `Device`, `Region` & `Version` correctly > Open Firmware > Copy OTA link.
