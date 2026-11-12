@@ -8,7 +8,7 @@
 * Revert back to Stock ROM from a custom /different region firmware.
 ---
 ### Building the Flasher
-* If you already have a flasher, skip this step and [jump to this step](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fastboot-Flasher-for-OnePlus-devices#executing-the-flasher). <br/>
+If you already have a flasher, skip this step and [jump to this step](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fastboot-Flasher-for-OnePlus-devices#executing-the-flasher). <br/>
 If don't have, download the [Flasher Builder Tool from here](https://github.com/koaaN/Flasher_Builder/releases).
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/image.png)
 
