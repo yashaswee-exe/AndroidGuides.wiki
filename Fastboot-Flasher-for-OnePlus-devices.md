@@ -13,7 +13,7 @@ If don't have, download the [Flasher Builder Tool from here](https://github.com/
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/image.png)
 
 #### Step 1: Select the `device`, `region` and `flasher type` you are generating
-> [!Note]
+> [!Important]
 > 1. You need to select the device NOT the firmware region you are on. _Like if you have a CN Ace 5 running on GLO firmware, you need to select Ace5._
 > 2. Flasher Type:  If you are switching region, you need to select "Super Flasher"; if you are already on your device's stock region, you have to select "Regional Flasher".
 
@@ -24,6 +24,8 @@ If don't have, download the [Flasher Builder Tool from here](https://github.com/
 * Once completed, you should see `Already downloaded`.
 
 #### Step 3: Provide OTA.zip of the firmware version you want to install
+> [!Important]
+> If you have a CN Ace 5 and you want to convert to 13R IN, you need the 13R IN firmware link.
 * Go to https://roms.danielspringer.at/ota.php
 * Select `Device`, `Region` & `Version` correctly > Open Firmware > Copy OTA link.
 * Come back to Flasher Builder tool > 03 > Select `Download URL` tab > Paste the OTA link you just copied.
