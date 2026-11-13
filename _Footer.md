@@ -1,1 +1,1 @@
-If you have some doubts still or stuck somewhere, find me [on Telegram](https://t.me/yashaswee).
+If you have some doubts still or stuck somewhere, find me [on Telegram](https://t.me/AlphaHelpsChat).
