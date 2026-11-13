@@ -7,15 +7,6 @@
 
 ---
 
-## Requirements
-
-- A OnePlus phone with enough charge (**at least 60%**)
-- A USB cable, preferably the original one
-- A Windows, Linux or macOS PC
-- [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools) (contains `adb` and `fastboot`)
-- On Windows: a working USB driver (Google USB driver or the OnePlus/Qualcomm driver)
----
-
 ## Unlocking the bootloader
 
 ### 1. Enable Developer options
@@ -80,17 +71,18 @@ The result should say `unlocked: yes`.
 
 ---
 
-## Part 2: Re-lock the bootloader
+## Re-locking the bootloader
 
-> 🛑 **Read this first**
-> Only re-lock if the phone is running **100% stock, unmodified firmware** (stock boot, vendor_boot, recovery, vbmeta and so on).
-> Re-locking with a custom ROM, custom recovery, modified boot image or root can leave the phone **bricked or stuck in a boot loop**.
-> Re-locking also **wipes all data** again.
+> [!CAUTION]
+>- Only re-lock if the phone is running **100% stock, unmodified firmware** (stock boot, vendor_boot, recovery, vbmeta and so on).
+>- Re-locking with a custom ROM, custom recovery, modified boot image or root can leave the phone **bricked or stuck in a boot loop**.
+>- Re-locking also **wipes all data** again.
+>- Locking bootloader on CN devices running international firmware will break OTA updates.
 
 ### 1. Return to stock
 
-1. Flash the full official firmware for your exact model and region (via fastboot ROM, a full OTA package, or the manufacturer's flashing tool).
-2. Remove root and custom recovery. Boot into the system and confirm it starts normally.
+Flash the full official firmware for your exact model and region. 
+You can follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fastboot-Flasher-for-OnePlus-devices) to create fastboot flashable firmware. If your device is not supported, you can instead use [FFF Tool](https://github.com/yashaswee-exe/AndroidGuides/wiki/Flashing-firmware-using-FFF-Tool).
 
 ### 2. Reboot into bootloader
 
@@ -122,10 +114,6 @@ fastboot getvar unlocked
 
 The result should say `unlocked: no`.
 
-### 5. Optional: turn OEM unlocking off again
-
-Go to **Settings → System → Developer options → OEM unlocking** and turn it off.
-
 ---
 
 ## Troubleshooting
@@ -139,5 +127,3 @@ Go to **Settings → System → Developer options → OEM unlocking** and turn i
 | Boot loop after locking | You locked with non-stock firmware. Unlock again and flash the full stock ROM, or use EDL/unbrick tools |
 
 ---
-
-*Last updated: YYYY-MM-DD*
