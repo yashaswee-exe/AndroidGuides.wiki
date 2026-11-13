@@ -1,6 +1,4 @@
-# Back Up Critical Partitions Before Rooting
-
-If you are new to rooting, or you have a new device, you **NEED** to back up the critical partitions related to cellular signal and fingerprint **before making any changes**. If these partitions get corrupted, you can lose your IMEI, signal, fingerprint, and hardware attestation, and without a backup it may not be recoverable.
+You **SHOULD** back up the critical partitions related to cellular signal and fingerprint **before making any changes**. If these partitions get corrupted, you can lose your IMEI, signal, fingerprint, and hardware attestation, and without a backup it may not be recoverable.
 
 ## Partitions to Back Up
 
