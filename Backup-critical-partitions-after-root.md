@@ -16,7 +16,6 @@ If you are new to rooting, or you have a new device, you **NEED** to back up the
 - A **rooted** device
 - A terminal emulator such as [Termux](https://termux.dev)
 - Root permission granted to the terminal emulator
-- A PC with [ADB and Fastboot](https://developer.android.com/tools/releases/platform-tools) installed (for moving files and restoring)
 
 ## Backup
 
