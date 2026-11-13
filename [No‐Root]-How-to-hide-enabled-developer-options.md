@@ -20,6 +20,7 @@ pm grant com.android.geto android.permission.WRITE_SECURE_SETTINGS
 
 * To hide Wireless Debugging enabled, add the following configuration:
 
+
 -------
 - Scope / Settings Type: Global
 - Settings Label: Hide Wireless USB Debugging
