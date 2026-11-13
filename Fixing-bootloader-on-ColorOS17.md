@@ -25,12 +25,12 @@
 2. Flash the img files, one by one <br/>
 - `fastboot flash abl <drag-&-drop-img-file>`<br/>
 - `fastboot flash engineering_cdt <drag-&-drop-img-file>`<br/>
-![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20261028_024608_676.jpg)
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20261028_024608_676.jpg)
 
 3. `fastboot reboot` <br/>
 
 #### Result:
-![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20261028_024600_854.jpg)
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20261028_024600_854.jpg)
 
 ----
 ### Option#2: Using only phone and root.

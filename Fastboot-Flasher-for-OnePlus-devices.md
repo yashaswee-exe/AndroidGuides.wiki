@@ -10,7 +10,7 @@
 ### Building the Flasher
 If you already have a flasher, skip this step and [jump to this step](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fastboot-Flasher-for-OnePlus-devices#executing-the-flasher). <br/>
 If don't have, download the [Flasher Builder Tool from here](https://github.com/koaaN/Flasher_Builder/releases).
-![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/image.png)
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/image.png)
 
 #### Step 1: Select the `device`, `region` and `flasher type` you are generating
 > [!Caution]
@@ -32,7 +32,7 @@ If don't have, download the [Flasher Builder Tool from here](https://github.com/
 * Hit `Build package`.
 * Wait for the build to complete. ⌛
 * Once `package complete` > `Open Output folder`.
-![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot%202026-11-11%20221812.jpg)
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/Screenshot%202026-11-11%20221812.jpg)
 
 ---
 ### Executing the Flasher
@@ -50,17 +50,17 @@ adb reboot bootloader
 ```
 3. Run the `.bat` file, if you are on Windows or `.sh` if you are on Linux.
 
-![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250809_155832_881.jpg)
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20250809_155832_881.jpg)
 
 4. When prompted, select "English" as the language on the phone, do not press any button after that.
 
-![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-154127-display-18.png)
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/Screenshot_20250809-154127-display-18.png)
 
 5. Hit `Enter` on the terminal screen to continue flashing and wait for the flasher to finish installation.
 
 6. Select "Format" on the device, if prompted to format the device.
 
-![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_20250809-154643-display-18.png)
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/Screenshot_20250809-154643-display-18.png)
 
 7. Wait for the flasher to do its job. ⌛ Follow on-screen instructions and your phone should reboot on its own, once completed.
 

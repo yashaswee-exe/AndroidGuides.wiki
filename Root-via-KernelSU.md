@@ -4,16 +4,16 @@
 
 ## Let's start
 * Download & install KernelSU apk from [here](https://github.com/tiann/KernelSU/releases).
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250402_160541_917.jpg)
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20250402_160541_917.jpg)
 
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250402_160543_524.jpg)
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20250402_160543_524.jpg)
 
 
 * Get the boot.img or init_boot.img of your current custom/stock ROM.
 
 * Patch the boot.img using KSU app by clicking on "Click to install" and select the boot/init_boot.img.
 
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250402_161310_982.jpg)
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20250402_161310_982.jpg)
 
 * Move the patched boot.img from `Downloads` folder to PC and flash the patched it from fastboot, using the following commands: <br/>
 ``` bash

@@ -15,15 +15,15 @@
 ### KernelSU
 *  Install [ReZygisk](https://github.com/PerformanC/ReZygisk/releases).
 * Go to KernelSU settings and disable `Unmount modules by default`
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_753.jpg)
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20250228_120822_753.jpg)
 
 * In KernelSU now search for all the apps that detect root. Click on `Custom` and then enable `Unmount module`.
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_649.jpg)
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20250228_120822_649.jpg)
 
 > [!Note]
 > `Skip this if using ReZygisk, but if using Zygisk Next` Go to Zygisk Next and enable `Enfore Denylist` 
 
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250228_120822_404.jpg)
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20250228_120822_404.jpg)
 
 ***
 
@@ -76,13 +76,13 @@ Use this module: https://github.com/sidex15/deviceidchanger
 ## 6. Other app specific detections:
 ### WhatsApp 
 If you are unable to setup WhatsApp, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-WhatsApp-after-root-or-unlocking-bootloader).
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/12bedfb5eb2427fff7bf5.jpg)
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/12bedfb5eb2427fff7bf5.jpg)
 
 ### Rail One / IRCTC
 Make sure you have done all the above steps and then add `*.appsec.cris.org.in` to your dns filter/denylist/blocklist.
 
 Reference: Using NextDNS here
-![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/Screenshot_2026-11-05-21-59-22-51_3aea4af51f236e4932235fdada7d1643.jpg)
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/Screenshot_2026-11-05-21-59-22-51_3aea4af51f236e4932235fdada7d1643.jpg)
 
 ### KotakNEO, iPartner Pro, ICICI iMobile App
 Follow [this guide.](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-KotakNEO,-iPartner-Pro,-ICICI-iMobile-App-on-Rooted-Phone:).

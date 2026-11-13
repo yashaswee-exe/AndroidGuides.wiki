@@ -16,7 +16,7 @@ pm grant com.android.geto android.permission.WRITE_SECURE_SETTINGS
 * Go to Geto app, search & tap the app that is giving warning/error regarding enabled developer options.
 
 * Tap this "gear" icon on the bottom and click on all the + icons.
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20260117_190739_235.jpg)
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20260117_190739_235.jpg)
 
 * To hide Wireless Debugging enabled, add the following configuration:
 

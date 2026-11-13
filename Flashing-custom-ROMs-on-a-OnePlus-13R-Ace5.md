@@ -53,7 +53,7 @@ And then <drag-&-drop-rom.zip> on the cmd window.
 
 * Video Tutorial in Hindi: [Here](https://youtu.be/SPYDUkDz078?si=Ynk2BYH5--Gt8Wan)
 
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250217_021417_780.jpg)
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20250217_021417_780.jpg)
 
 1. Connect the phone in the fastboot mode:
 ``` bash

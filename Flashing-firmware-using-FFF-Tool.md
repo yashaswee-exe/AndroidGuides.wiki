@@ -48,7 +48,7 @@ Linux/mac users can try [this tool](https://github.com/mrFrok/LibreFastbootFirmw
 
 ### Usage
 
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/IMG_20250217_021417_780.jpg)
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20250217_021417_780.jpg)
 
 1. Connect the phone in the fastboot mode:
 ``` bash

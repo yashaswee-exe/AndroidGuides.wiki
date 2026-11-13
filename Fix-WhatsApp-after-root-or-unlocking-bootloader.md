@@ -1,6 +1,6 @@
 
 
-![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/12bedfb5eb2427fff7bf5.jpg)
+![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/12bedfb5eb2427fff7bf5.jpg)
 > You can fix this WhatsApp issue using other modules like WA Enhancer etc, but I personally don't recommend using mods on WhatsApp since they are very strict about it.
 
 ## Prerequisites:
