@@ -64,6 +64,8 @@ The phone wipes itself and reboots. The first boot can take several minutes.
 
 ```bash
 adb reboot bootloader
+```
+```
 fastboot getvar unlocked
 ```
 
@@ -112,6 +114,8 @@ The phone wipes and reboots into setup.
 
 ```bash
 adb reboot bootloader
+```
+```
 fastboot getvar unlocked
 ```
 
