@@ -11,7 +11,7 @@
 
 If not, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
 
-***
+---
 
 ## Let's start
 1. Make sure you have done all the things mentioned above.

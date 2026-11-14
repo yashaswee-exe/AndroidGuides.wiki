@@ -111,8 +111,13 @@ fastboot update -w <drag-&-drop-rom.zip>
 5. The phone should reboot into the OS when the installation is done.
 
 #### Troubleshooting:
-1. If You Get A Fastboot Flash Error:
-Try the fastboot update again.
+
+| Problem | What to try |
+|---|---|
+| `fastboot devices` shows nothing | Install or update the USB driver, try another cable or USB port, and use a USB 2.0 port if available |
+| `adb devices` shows `unauthorized` | Revoke USB debugging authorizations in Developer options, then reconnect and accept the prompt |
+| `waiting for any device` | Phone isn't in fastboot mode, or the driver is missing |
+| `FAILED (remote: 'Flashing Unlock is not allowed')` | OEM unlocking is off, greyed out, or blocked by the carrier |
 
 2. IF YOU GET A FASTBOOT FLASH ERROR AND A BLACK SCREEN:
 * Unplug your phone.
