@@ -83,7 +83,8 @@ The result should say `unlocked: yes`.
 
 Flash the full official firmware for your exact model and region. 
 > [!Important]
-> Doing this is necessary even if you have unrooted/ manually flashed all modified partitions because before locking you SHOULD have same firmware on both slots.
+> Doing this is necessary even if you have unrooted/ manually flashed all modified partitions because before locking you SHOULD have same firmware on both slots. <br/>
+
 You can follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fastboot-Flasher-for-OnePlus-devices) to create fastboot flashable firmware. If your device is not supported, you can instead use [FFF Tool](https://github.com/yashaswee-exe/AndroidGuides/wiki/Flashing-firmware-using-FFF-Tool).
 
 ### 2. Reboot into bootloader
