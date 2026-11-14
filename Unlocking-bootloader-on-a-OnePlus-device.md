@@ -71,7 +71,7 @@ The result should say `unlocked: yes`.
 
 ---
 
-## Re-locking the bootloader
+## Locking the bootloader
 
 > [!CAUTION]
 >- Only re-lock if the phone is running **100% stock, unmodified firmware** (stock boot, vendor_boot, recovery, vbmeta and so on).
