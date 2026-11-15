@@ -38,7 +38,7 @@ Linux/mac users can try [this tool](https://github.com/mrFrok/LibreFastbootFirmw
 
 | Resource | Link |
 |---|---|
-| 📄 Tool download | [Here](https://t.me/gt3neo5hub/492871) |
+| 📄 Tool download | [Here](https://t.me/fastbootfirmwareflasher/25) |
 | ⚙️ OTA zip | [Here](https://roms.danielspringer.at/ota.php) |
 | 🎥 Video tutorial | [Here](https://t.me/gt3neo5hub/521/343021) |
 | 🇮🇳 Hindi tutorial | [Here](https://youtu.be/SPYDUkDz078?si=Ynk2BYH5--Gt8Wan) |
