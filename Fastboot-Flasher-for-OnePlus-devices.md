@@ -9,12 +9,12 @@
 ---
 ### Building the Flasher
 If you already have a flasher, skip this step and [jump to this step](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fastboot-Flasher-for-OnePlus-devices#executing-the-flasher). <br/>
-If don't have, download the [Flasher Builder Tool from here](https://github.com/koaaN/Flasher_Builder/releases).
+If you don't, download the [Flasher Builder Tool from here](https://github.com/koaaN/Flasher_Builder/releases).
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/image.png)
 
 #### Step 1: Select the `device`, `region` and `flasher type` you are generating
 > [!Caution]
-> 1. You need to select the device NOT the firmware region you are on. _Like if you have a CN Ace 5 running on GLO firmware, you need to select Ace5._
+> 1. You need to select the device NOT the firmware region you are on. _Like if you have a CN Ace 5 running on GLO firmware, you need to select Ace5 - CN and NOT OP13R - GLO._
 > 2. Flasher Type:  If you are switching region, you need to select "Super Flasher"; if you are already on your device's stock region, you have to select "Regional Flasher".
 
 #### Step 2: Downloading bloats
