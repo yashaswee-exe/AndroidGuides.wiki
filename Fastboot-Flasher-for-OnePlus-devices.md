@@ -34,6 +34,8 @@ If you don't, download the [Flasher Builder Tool from here](https://github.com/k
 * Once `package complete` > `Open Output folder`.
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/Screenshot%202026-11-11%20221812.jpg)
 
+> If you are getting errors while building, try downloading the OTA first and then select the .zip instead of providing the ota URL in 03.
+
 ---
 ### Executing the Flasher
 > [!Important]
