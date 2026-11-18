@@ -2,7 +2,7 @@
 > Oppo broke fastboot mode on CN devices running COS17, global (non CN) devices are fine.
 
 > [!Tip]
-> If you are yet to update and planning on unlocking in the future, better unlock and then update to COS17.
+> If you are yet to update and planning on unlocking in the future, better unlock and then update to COS17. You can fix the bootloader using this guide and lock it back.
 
 > [!Note]
 > If you don't have an unlocked bootloader, and already on COS17 CN, refer Option #2.
