@@ -1,4 +1,5 @@
-You **SHOULD** back up the critical partitions related to cellular signal and fingerprint **before making any changes**. If these partitions get corrupted, you can lose your IMEI, signal, fingerprint, and hardware attestation, and without a backup it may not be recoverable.
+> [!Important]
+> You **SHOULD** back up the critical partitions related to cellular signal and fingerprint **before making any changes**. If these partitions get corrupted, you can lose your IMEI, signal, fingerprint, and hardware attestation, and without a backup it may not be recoverable.
 
 ## Partitions to Back Up
 
