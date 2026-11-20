@@ -1,4 +1,4 @@
-> [!Warning]
+> [!Caution]
 > Oppo broke fastboot mode on CN devices running COS17, global (non CN) devices are fine.
 
 > [!Tip]
