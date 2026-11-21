@@ -76,7 +76,7 @@ The result should say `unlocked: yes`.
 ## Locking the bootloader
 
 > [!CAUTION]
->- Only re-lock if the phone is running **100% stock, unmodified firmware** (stock boot, vendor_boot, recovery, vbmeta and so on).
+>- Only re-lock if the phone is running **100% stock, unmodified firmware** (stock boot, vendor_boot, recovery, vbmeta and so on). You should have exact same firmware on both slotsm
 >- Re-locking with a custom ROM, custom recovery, modified boot image or root can leave the phone **bricked or stuck in a boot loop**.
 >- Re-locking also **wipes all data** again.
 >- Locking bootloader on CN devices running international firmware will break OTA updates.
