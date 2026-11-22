@@ -28,3 +28,7 @@ You should have a Zygisk implementation ([Zygisk Next](https://github.com/Dr-TSN
 > There is no proper source for a key box, there are a few telegram channel which shares them like [this](https://t.me/keyboxstrong).
 
 ---
+
+## Follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Hide-root-detections) to hide root detections.
+
+---
