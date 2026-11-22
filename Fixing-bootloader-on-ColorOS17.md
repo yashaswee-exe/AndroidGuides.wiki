@@ -5,7 +5,7 @@
 > If you are yet to update and planning on unlocking in the future, better unlock and then update to COS17. You can fix the bootloader using this guide and lock it back.
 
 > [!Note]
-> If you don't have an unlocked bootloader, and already on COS17 CN, refer Option #2.
+> If you don't have an unlocked bootloader, and already on COS17 CN, refer [Option #2](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fixing-bootloader-on-ColorOS17#option2-using-only-phone-and-root).
 
 ## Files required:
 `abl.img` and `engineering_cdt.img`.
