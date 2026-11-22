@@ -80,7 +80,7 @@ The result should say `unlocked: yes`.
 >- You should have exact same firmware on both slots. 
 >- Re-locking with a custom ROM, custom recovery, modified boot image or root can leave the phone **bricked or stuck in a boot loop**.
 >- Re-locking also **wipes all data** again.
->- Locking bootloader on CN devices running international firmware will break OTA updates.
+>- Locking bootloader on CN devices running international firmware will break OTA updates / other drawbacks, check device specific groups.
 
 ### 1. Return to stock
 
