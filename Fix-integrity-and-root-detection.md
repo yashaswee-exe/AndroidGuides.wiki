@@ -11,15 +11,15 @@
 Alternatively you can use 3rd party apps like `Play Integrity API Checker, YASNAC, Simple PIC`.
 
 ---
-## Let's start
-You should have a Zygisk implementation ([Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext/releases) / ReZygisk / NeoZygisk).
+## Fixing integrity 
+You should have a Zygisk implementation ([Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext/releases) / [ReZygisk](https://github.com/PerformanC/ReZygisk) / NeoZygisk).
 
-### Using a PIF module.
+### Option 1: Using a PIF module.
 - Download the latest [AlwaysStrong module](https://gitlab.com/Evokerr/AlwaysStrong/-/releases).
 - Flash it in your root manager and reboot.
 - Open the module and tap Action.
 
-### You can also try loading a valid keybox
+### Option 2: You can also try loading a valid keybox instead 
 
 - Download and install [Tricky Store Addon](https://github.com/KOWX712/Tricky-Addon-Update-Target-List/releases)
 - Go to options and select `custom` keybox.
