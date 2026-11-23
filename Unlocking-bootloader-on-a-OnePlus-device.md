@@ -1,13 +1,11 @@
 
-> [!Warning]
+
+## Unlocking the bootloader
+> [!Caution]
 > - Unlocking the bootloader **erases all data** on the phone. Back up everything first.
 > - It may affect your warranty, Play Integrity results, and some banking or DRM-dependent apps.
 > - With every passing day Google is making fixing integrity difficult.
 > - You do this at your own risk. I am not responsible for bricked devices.
-
----
-
-## Unlocking the bootloader
 
 ### 1. Enable Developer options
 
