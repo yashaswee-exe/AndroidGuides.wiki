@@ -1,5 +1,3 @@
-
-
 ## Unlocking the bootloader
 > [!Caution]
 > - Unlocking the bootloader **erases all data** on the phone. Back up everything first.
@@ -68,6 +66,8 @@ fastboot getvar unlocked
 ```
 
 The result should say `unlocked: yes`.
+
+---
 
 ---
 
