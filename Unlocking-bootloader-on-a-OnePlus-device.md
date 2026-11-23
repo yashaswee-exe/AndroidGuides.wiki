@@ -1,6 +1,6 @@
 ## Unlocking the bootloader
 > [!Caution]
-> - Unlocking the bootloader **erases all data** on the phone. Back up everything first.
+> - Unlocking the bootloader **erases all data** on the phone. Back up everything first & logout of Google accounts.
 > - It may affect your warranty, Play Integrity results, and some banking or DRM-dependent apps.
 > - With every passing day Google is making fixing integrity difficult.
 > - You do this at your own risk. I am not responsible for bricked devices.
@@ -77,7 +77,7 @@ The result should say `unlocked: yes`.
 >- Only re-lock if the phone is running **100% stock, unmodified firmware** (stock boot, vendor_boot, recovery, vbmeta and so on).
 >- You should have exact same firmware on both slots. 
 >- Re-locking with a custom ROM, custom recovery, modified boot image or root can leave the phone **bricked or stuck in a boot loop**.
->- Re-locking also **wipes all data** again.
+>- Re-locking also **wipes all data**. Take a backup and logout of Google accounts.
 >- Locking bootloader on CN devices running international firmware will break OTA updates / other drawbacks, check device specific groups.
 
 ### 1. Return to stock
