@@ -75,7 +75,7 @@ The result should say `unlocked: yes`.
 
 > [!CAUTION]
 >- Only re-lock if the phone is running **100% stock, unmodified firmware** (stock boot, vendor_boot, recovery, vbmeta and so on).
->- You should have exact same firmware on both slots. 
+>- You should have exact same firmware on both slots. _(Explained below)_
 >- Re-locking with a custom ROM, custom recovery, modified boot image or root can leave the phone **bricked or stuck in a boot loop**.
 >- Re-locking also **wipes all data**. Take a backup and logout of Google accounts.
 >- Locking bootloader on CN devices running international firmware will break OTA updates / other drawbacks, check device specific groups.
