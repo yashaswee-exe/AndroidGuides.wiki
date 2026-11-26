@@ -70,10 +70,13 @@ adb reboot bootloader
 
 7. Wait for the flasher to do its job. ⌛ Follow on-screen instructions and your phone should reboot on its own, once completed.
 
----
+> If you are seeing `FAILED` in the logs, DO NOT reboot, try flashing once again.
 
+---
+### Locking the bootloader
 > [!Caution]
-> If you are planning to lock the bootloader, and you have a CN device, locking bootloader with international firmware will break the OTA.
+> If you are planning to lock the bootloader, and you have a CN device, locking bootloader with international firmware will break the OTA/ other drawbacks, check in device specific groups first. [Telegram Communities](https://t.me/oneplusarchive)
+
 ```bash
 fastboot flashing lock
 ```
