@@ -7,6 +7,10 @@
 * Update an unlocked device. (Recently, Oppo has blocked local install on unlocked devices)
 * Revert back to Stock ROM from a custom /different region firmware.
 ---
+> [!Note]
+> If you PC/laptop CPU architecture is not supported or if you want to build the flasher your your phone itself, you can checkout this: <br/>
+https://github.com/Senan521/FlasherBuilderAndroid
+---
 ### Building the Flasher
 If you already have a flasher, skip this step and [jump to this step](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fastboot-Flasher-for-OnePlus-devices#executing-the-flasher). <br/>
 If you don't, download the [Flasher Builder Tool from here](https://github.com/koaaN/Flasher_Builder/releases).
