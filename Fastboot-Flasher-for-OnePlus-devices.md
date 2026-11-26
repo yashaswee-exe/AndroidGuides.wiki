@@ -8,7 +8,7 @@
 * Revert back to Stock ROM from a custom /different region firmware.
 ---
 > [!Note]
-> If you PC/laptop CPU architecture is not supported or if you want to build the flasher your your phone itself, you can checkout this: <br/>
+> If your PC/laptop CPU architecture is not supported for the builder tool to run or if you want to build the flasher using your phone itself, you can checkout this: <br/>
 https://github.com/Senan521/FlasherBuilderAndroid
 ---
 ### Building the Flasher
