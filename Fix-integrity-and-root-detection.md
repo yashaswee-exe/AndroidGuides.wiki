@@ -12,7 +12,7 @@ Alternatively you can use 3rd party apps like `Play Integrity API Checker, YASNA
 
 ---
 ## Fixing integrity 
-You should have a Zygisk implementation like  [ReZygisk](https://github.com/PerformanC/ReZygisk) /([Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext/releases) / NeoZygisk).
+You should have a Zygisk implementation like  [ReZygisk](https://github.com/PerformanC/ReZygisk) /[Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext/releases) / NeoZygisk.
 
 ### Option 1: Using a PIF module.
 - Download the latest [AlwaysStrong module](https://gitlab.com/Evokerr/AlwaysStrong/-/releases).
