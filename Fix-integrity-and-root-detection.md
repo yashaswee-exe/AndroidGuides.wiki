@@ -12,12 +12,12 @@ Alternatively you can use 3rd party apps like `Play Integrity API Checker, YASNA
 
 ---
 ## Fixing integrity 
-You should have a Zygisk implementation ([Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext/releases) / [ReZygisk](https://github.com/PerformanC/ReZygisk) / NeoZygisk).
+You should have a Zygisk implementation like  [ReZygisk](https://github.com/PerformanC/ReZygisk) /([Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext/releases) / NeoZygisk).
 
 ### Option 1: Using a PIF module.
 - Download the latest [AlwaysStrong module](https://gitlab.com/Evokerr/AlwaysStrong/-/releases).
 - Flash it in your root manager and reboot.
-- Open the module and tap Action.
+- Open the module and tap `Action` button.
 
 ### Option 2: You can also try loading a valid keybox instead 
 
