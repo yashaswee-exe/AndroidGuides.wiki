@@ -35,7 +35,7 @@
 ----
 ### Option#2: Using only phone and root.
 #### Requirements:
-- Root access - KernelSu/Magisk OR [GhostLock](https://github.com/YuKongA/ghostlock-app)/other temporary root solution. (You will have to check if your device supports this, unfortunately not many devices support this.)
+- Root access - KernelSu/Magisk OR temp root like [this](https://github.com/YuKongA/ghostlock-app) or [this](https://github.com/kpgc10kai/Shark-en)/other temporary root solution. (You will have to check if your device supports this, unfortunately not many devices support this.)
 - Termux
 
 #### Steps:
