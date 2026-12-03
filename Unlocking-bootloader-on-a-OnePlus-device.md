@@ -19,9 +19,9 @@
 
 > If **OEM unlocking** is greyed out, connect to Wi-Fi, make sure no work or school account or device-management policy is active, restart, and check again. On some devices it can take a short while to become available.
 
-### 3. Check that the PC sees the phone
+### 3. Check that the PC detects the phone
 
-Open a terminal in your platform-tools folder:
+Open a terminal in your [platform-tools](https://developer.android.com/studio/releases/platform-tools) folder:
 
 ```bash
 adb devices
