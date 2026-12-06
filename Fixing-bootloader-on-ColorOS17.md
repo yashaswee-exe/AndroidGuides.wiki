@@ -11,7 +11,7 @@
 `abl.img` and `engineering_cdt.img`.
 
 - Go to https://roms.danielspringer.at/index.php?view=ota#ota-downloader.
-- Select device, very last COS16 version.
+- Select device, very last CN COS16 version.
 - Hit "Resolve OTA link"
 - Scroll down, select the above mentioned img in the dropdown and "download image"
 
