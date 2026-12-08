@@ -18,8 +18,19 @@ If you don't, download the [Flasher Builder Tool from here](https://github.com/k
 
 #### Step 1: Select the `device`, `region` and `flasher type` you are generating
 > [!Caution]
-> 1. You need to select the device NOT the firmware region you are on. _Like if you have a CN Ace 5 running on GLO firmware, you need to select Ace5 - CN and NOT OP13R - GLO._
-> 2. Flasher Type:  If you are switching region, you need to select "Super Flasher"; if you are already on your device's stock region, you have to select "Regional Flasher".
+> Read this carefully.
+
+1. Device 
+- If you have Ace5, but running/converting to 13R, still you need to select Ace5.
+
+2. Flasher Type: 
+- If you have a Chinese variant, it is SuperFlasher always.
+- If you are switching region, you need to select "Super Flasher".
+- If you are already on your device's stock region, you have to select "Regional Flasher".
+
+3. Region
+- Select your target region; if you are converting, select whatever region you want to convert to.
+- If you are updating, just select whatever region you are already on.
 
 #### Step 2: Downloading bloats
 * The tool will automatically decide & download what all bloats are required based on device's configuration you selected in Step 1 _(so select it correctly)_.
