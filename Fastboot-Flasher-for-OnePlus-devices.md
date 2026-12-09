@@ -21,19 +21,21 @@ If you don't, download the [Flasher Builder Tool from here](https://github.com/k
 > Read this carefully.
 
 1. Device 
-- You need to select the device you have. For example, if you have Ace5, but running/converting to 13R, still you need to select Ace5.
+- You need to select the device you have.     
+  - For example, if you have Ace5, but running/converting to 13R, still you need to select Ace5.
 
 2. Flasher Type: 
-CN device:
-- It will be always `Super Flasher`.
+- CN device:
+  - It will be always `Super Flasher`.
 
-IN/GLO/EU/NA device:
-- If you are switching region, you need to select `Super Flasher`.
-- If you are already on your device's stock region, you have to select `Regional Flasher`.
+- IN/GLO/EU/NA device:
+  - If you are switching region, you need to select `Super Flasher`.
+  - If you are already on your device's stock region, you have to select `Regional Flasher`.
 
 3. Region
-- Select your target region; if you are converting, select whatever region you want to convert to.
-- If you are updating, just select whatever region you are already on.
+- Select your target region.
+  - If you are converting, select whatever region you want to convert to.
+  - If you are updating, just select whatever region you are already on.
 
 #### Step 2: Downloading bloats
 * The tool will automatically decide & download what all bloats are required based on device's configuration you selected in Step 1 _(so select it correctly)_.
