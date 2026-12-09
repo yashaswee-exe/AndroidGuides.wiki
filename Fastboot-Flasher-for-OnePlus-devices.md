@@ -22,7 +22,8 @@ If you don't, download the [Flasher Builder Tool from here](https://github.com/k
 
 1. Device 
 - You need to select the device you have.     
-  - For example, if you have Ace5, but running/converting to 13R, still you need to select Ace5.
+  - If you have a CN device but running/converting to international, still you need to select the CN device here.
+  - Example, if you have an Ace5, running OxygenOS IN/GLO, you still need to select Ace5 (CN device).
 
 2. Flasher Type: 
 - CN device:
