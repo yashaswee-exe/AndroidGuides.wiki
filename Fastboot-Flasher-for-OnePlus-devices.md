@@ -8,8 +8,8 @@
 * Revert back to Stock ROM from a custom /different region firmware.
 ---
 > [!Note]
-> If your [PC/laptop CPU architecture is not supported](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20261126_174609_388.jpg) for the builder tool to run or you have a mac 🙂 or just if you want to build the flasher using your phone itself, you can checkout this: <br/>
-https://github.com/Senan521/FlasherBuilderAndroid
+> If your [PC/laptop CPU architecture is not supported](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20261126_174609_388.jpg) for the builder tool to run or you have a mac 🙂 or just if you want to build the flasher using your phone itself, you can checkout the `flasher` tab in this application: <br/>
+https://github.com/WajahatNaeem056/OnePlus_Updater
 ---
 ### Building the Flasher
 If you already have a flasher, skip this step and [jump to this step](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fastboot-Flasher-for-OnePlus-devices#executing-the-flasher). <br/>
