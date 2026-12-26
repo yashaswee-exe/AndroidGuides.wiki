@@ -1,7 +1,9 @@
 
 
 ![](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/12bedfb5eb2427fff7bf5.jpg)
-> You can fix this WhatsApp issue using other modules like WA Enhancer etc, but I personally don't recommend using mods on WhatsApp since they are very strict about it.
+
+> [!Caution]
+> You can fix this WhatsApp issue using other modules like WA Enhancer etc, but I personally don't recommend using mods on WhatsApp since they are very strict about it and accounts get banned.
 
 ## Prerequisites:
 - Root.
@@ -17,7 +19,7 @@ If not, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/
 - Open tricky store.
 - Manage target apps.
 - Locate `WhatsApp`.
-- Change the mode from `Auto` to `Leaf Hack`.
+- Change the mode from `Auto` to `Leaf Hack` > Save > Apply
 
 ![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20261226_135643_355.jpg)
 
