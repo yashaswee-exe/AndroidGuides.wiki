@@ -5,15 +5,23 @@
 
 ## Prerequisites:
 - Root.
+- Tricky Store Addon Module
 - Atleast device integrity.
 - Root manager hidden.
-- Unlocked bootloader status spoofed for Whatsapp.
 
 If not, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-integrity-and-root-detection).
 
 ---
 
-## Let's start
+## Follow this
+- Open tricky store.
+- Manage target apps.
+- Locate `WhatsApp`
+- Set the mode to `Leaf Hack`
+
+![alt](url)
+
+<!-- ## Let's start
 1. Make sure you have done all the things mentioned above.
 2. Clear Play Store and Play Services data.
 3. Reboot once.
@@ -22,4 +30,4 @@ If not, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/
 > If these versions are saying to "update WhatsApp", then try the next version from Apkmirror.
 6. Try to setup WhatsApp now.😎
 
-> Once setup successfully you can update WhatsApp from the playstore as usual.
+> Once setup successfully you can update WhatsApp from the playstore as usual. -->
