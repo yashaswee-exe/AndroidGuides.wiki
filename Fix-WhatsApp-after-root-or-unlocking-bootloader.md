@@ -16,10 +16,10 @@ If not, follow [this guide](https://github.com/yashaswee-exe/AndroidGuides/wiki/
 ## Follow this
 - Open tricky store.
 - Manage target apps.
-- Locate `WhatsApp`
-- Set the mode to `Leaf Hack`
+- Locate `WhatsApp`.
+- Change the mode from `Auto` to `Leaf Hack`.
 
-![alt](url)
+![alt](https://github.com/yashaswee-exe/AndroidGuides/blob/main/screenshots/IMG_20261226_135643_355.jpg)
 
 <!-- ## Let's start
 1. Make sure you have done all the things mentioned above.
